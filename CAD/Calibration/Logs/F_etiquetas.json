@@ -1,0 +1,1017 @@
+[
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "label_y",
+      "expression": "5.6 mm"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "4*stroke",
+      "width": "1*stroke",
+      "height": "label_h",
+      "corner": [
+        "-2*pitch + -5.5*stroke",
+        "label_y + 6*stroke",
+        "base_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "FC"
+      ],
+      "name": "Etiqueta_F1_2.8_segmento1"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "1*stroke",
+      "width": "4*stroke",
+      "height": "label_h",
+      "corner": [
+        "-2*pitch + -2.5*stroke",
+        "label_y + 3*stroke",
+        "base_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "FC"
+      ],
+      "name": "Etiqueta_F1_2.8_segmento2"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "4*stroke",
+      "width": "1*stroke",
+      "height": "label_h",
+      "corner": [
+        "-2*pitch + -5.5*stroke",
+        "label_y + 0*stroke",
+        "base_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "FC"
+      ],
+      "name": "Etiqueta_F1_2.8_segmento3"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "1*stroke",
+      "width": "4*stroke",
+      "height": "label_h",
+      "corner": [
+        "-2*pitch + -5.5*stroke",
+        "label_y + 0*stroke",
+        "base_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "FC"
+      ],
+      "name": "Etiqueta_F1_2.8_segmento4"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "4*stroke",
+      "width": "1*stroke",
+      "height": "label_h",
+      "corner": [
+        "-2*pitch + -5.5*stroke",
+        "label_y + 3*stroke",
+        "base_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "FC"
+      ],
+      "name": "Etiqueta_F1_2.8_segmento5"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "4*stroke",
+      "width": "1*stroke",
+      "height": "label_h",
+      "corner": [
+        "-2*pitch + 1.5*stroke",
+        "label_y + 6*stroke",
+        "base_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "FC"
+      ],
+      "name": "Etiqueta_F1_2.8_segmento6"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "1*stroke",
+      "width": "4*stroke",
+      "height": "label_h",
+      "corner": [
+        "-2*pitch + 4.5*stroke",
+        "label_y + 3*stroke",
+        "base_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "FC"
+      ],
+      "name": "Etiqueta_F1_2.8_segmento7"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "1*stroke",
+      "width": "4*stroke",
+      "height": "label_h",
+      "corner": [
+        "-2*pitch + 4.5*stroke",
+        "label_y + 0*stroke",
+        "base_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "FC"
+      ],
+      "name": "Etiqueta_F1_2.8_segmento8"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "4*stroke",
+      "width": "1*stroke",
+      "height": "label_h",
+      "corner": [
+        "-2*pitch + 1.5*stroke",
+        "label_y + 0*stroke",
+        "base_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "FC"
+      ],
+      "name": "Etiqueta_F1_2.8_segmento9"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "1*stroke",
+      "width": "4*stroke",
+      "height": "label_h",
+      "corner": [
+        "-2*pitch + 1.5*stroke",
+        "label_y + 0*stroke",
+        "base_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "FC"
+      ],
+      "name": "Etiqueta_F1_2.8_segmento10"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "1*stroke",
+      "width": "4*stroke",
+      "height": "label_h",
+      "corner": [
+        "-2*pitch + 1.5*stroke",
+        "label_y + 3*stroke",
+        "base_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "FC"
+      ],
+      "name": "Etiqueta_F1_2.8_segmento11"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "4*stroke",
+      "width": "1*stroke",
+      "height": "label_h",
+      "corner": [
+        "-2*pitch + 1.5*stroke",
+        "label_y + 3*stroke",
+        "base_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "FC"
+      ],
+      "name": "Etiqueta_F1_2.8_segmento12"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "1*stroke",
+      "width": "1*stroke",
+      "height": "label_h",
+      "corner": [
+        "-2*pitch + -0.5*stroke",
+        "label_y + 0*stroke",
+        "base_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "FC"
+      ],
+      "name": "Etiqueta_F1_2.8_segmento13"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "4*stroke",
+      "width": "1*stroke",
+      "height": "label_h",
+      "corner": [
+        "-1*pitch + -5.5*stroke",
+        "label_y + 6*stroke",
+        "base_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "FC"
+      ],
+      "name": "Etiqueta_F2_2.9_segmento1"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "1*stroke",
+      "width": "4*stroke",
+      "height": "label_h",
+      "corner": [
+        "-1*pitch + -2.5*stroke",
+        "label_y + 3*stroke",
+        "base_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "FC"
+      ],
+      "name": "Etiqueta_F2_2.9_segmento2"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "4*stroke",
+      "width": "1*stroke",
+      "height": "label_h",
+      "corner": [
+        "-1*pitch + -5.5*stroke",
+        "label_y + 0*stroke",
+        "base_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "FC"
+      ],
+      "name": "Etiqueta_F2_2.9_segmento3"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "1*stroke",
+      "width": "4*stroke",
+      "height": "label_h",
+      "corner": [
+        "-1*pitch + -5.5*stroke",
+        "label_y + 0*stroke",
+        "base_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "FC"
+      ],
+      "name": "Etiqueta_F2_2.9_segmento4"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "4*stroke",
+      "width": "1*stroke",
+      "height": "label_h",
+      "corner": [
+        "-1*pitch + -5.5*stroke",
+        "label_y + 3*stroke",
+        "base_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "FC"
+      ],
+      "name": "Etiqueta_F2_2.9_segmento5"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "4*stroke",
+      "width": "1*stroke",
+      "height": "label_h",
+      "corner": [
+        "-1*pitch + 1.5*stroke",
+        "label_y + 6*stroke",
+        "base_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "FC"
+      ],
+      "name": "Etiqueta_F2_2.9_segmento6"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "1*stroke",
+      "width": "4*stroke",
+      "height": "label_h",
+      "corner": [
+        "-1*pitch + 4.5*stroke",
+        "label_y + 3*stroke",
+        "base_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "FC"
+      ],
+      "name": "Etiqueta_F2_2.9_segmento7"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "1*stroke",
+      "width": "4*stroke",
+      "height": "label_h",
+      "corner": [
+        "-1*pitch + 4.5*stroke",
+        "label_y + 0*stroke",
+        "base_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "FC"
+      ],
+      "name": "Etiqueta_F2_2.9_segmento8"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "4*stroke",
+      "width": "1*stroke",
+      "height": "label_h",
+      "corner": [
+        "-1*pitch + 1.5*stroke",
+        "label_y + 0*stroke",
+        "base_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "FC"
+      ],
+      "name": "Etiqueta_F2_2.9_segmento9"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "1*stroke",
+      "width": "4*stroke",
+      "height": "label_h",
+      "corner": [
+        "-1*pitch + 1.5*stroke",
+        "label_y + 3*stroke",
+        "base_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "FC"
+      ],
+      "name": "Etiqueta_F2_2.9_segmento10"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "4*stroke",
+      "width": "1*stroke",
+      "height": "label_h",
+      "corner": [
+        "-1*pitch + 1.5*stroke",
+        "label_y + 3*stroke",
+        "base_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "FC"
+      ],
+      "name": "Etiqueta_F2_2.9_segmento11"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "1*stroke",
+      "width": "1*stroke",
+      "height": "label_h",
+      "corner": [
+        "-1*pitch + -0.5*stroke",
+        "label_y + 0*stroke",
+        "base_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "FC"
+      ],
+      "name": "Etiqueta_F2_2.9_segmento12"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "4*stroke",
+      "width": "1*stroke",
+      "height": "label_h",
+      "corner": [
+        "0*pitch + -5.5*stroke",
+        "label_y + 6*stroke",
+        "base_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "FC"
+      ],
+      "name": "Etiqueta_F3_3.0_segmento1"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "1*stroke",
+      "width": "4*stroke",
+      "height": "label_h",
+      "corner": [
+        "0*pitch + -2.5*stroke",
+        "label_y + 3*stroke",
+        "base_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "FC"
+      ],
+      "name": "Etiqueta_F3_3.0_segmento2"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "1*stroke",
+      "width": "4*stroke",
+      "height": "label_h",
+      "corner": [
+        "0*pitch + -2.5*stroke",
+        "label_y + 0*stroke",
+        "base_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "FC"
+      ],
+      "name": "Etiqueta_F3_3.0_segmento3"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "4*stroke",
+      "width": "1*stroke",
+      "height": "label_h",
+      "corner": [
+        "0*pitch + -5.5*stroke",
+        "label_y + 0*stroke",
+        "base_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "FC"
+      ],
+      "name": "Etiqueta_F3_3.0_segmento4"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "4*stroke",
+      "width": "1*stroke",
+      "height": "label_h",
+      "corner": [
+        "0*pitch + -5.5*stroke",
+        "label_y + 3*stroke",
+        "base_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "FC"
+      ],
+      "name": "Etiqueta_F3_3.0_segmento5"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "4*stroke",
+      "width": "1*stroke",
+      "height": "label_h",
+      "corner": [
+        "0*pitch + 1.5*stroke",
+        "label_y + 6*stroke",
+        "base_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "FC"
+      ],
+      "name": "Etiqueta_F3_3.0_segmento6"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "1*stroke",
+      "width": "4*stroke",
+      "height": "label_h",
+      "corner": [
+        "0*pitch + 4.5*stroke",
+        "label_y + 3*stroke",
+        "base_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "FC"
+      ],
+      "name": "Etiqueta_F3_3.0_segmento7"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "1*stroke",
+      "width": "4*stroke",
+      "height": "label_h",
+      "corner": [
+        "0*pitch + 4.5*stroke",
+        "label_y + 0*stroke",
+        "base_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "FC"
+      ],
+      "name": "Etiqueta_F3_3.0_segmento8"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "4*stroke",
+      "width": "1*stroke",
+      "height": "label_h",
+      "corner": [
+        "0*pitch + 1.5*stroke",
+        "label_y + 0*stroke",
+        "base_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "FC"
+      ],
+      "name": "Etiqueta_F3_3.0_segmento9"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "1*stroke",
+      "width": "4*stroke",
+      "height": "label_h",
+      "corner": [
+        "0*pitch + 1.5*stroke",
+        "label_y + 0*stroke",
+        "base_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "FC"
+      ],
+      "name": "Etiqueta_F3_3.0_segmento10"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "1*stroke",
+      "width": "4*stroke",
+      "height": "label_h",
+      "corner": [
+        "0*pitch + 1.5*stroke",
+        "label_y + 3*stroke",
+        "base_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "FC"
+      ],
+      "name": "Etiqueta_F3_3.0_segmento11"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "1*stroke",
+      "width": "1*stroke",
+      "height": "label_h",
+      "corner": [
+        "0*pitch + -0.5*stroke",
+        "label_y + 0*stroke",
+        "base_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "FC"
+      ],
+      "name": "Etiqueta_F3_3.0_segmento12"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "4*stroke",
+      "width": "1*stroke",
+      "height": "label_h",
+      "corner": [
+        "1*pitch + -5.5*stroke",
+        "label_y + 6*stroke",
+        "base_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "FC"
+      ],
+      "name": "Etiqueta_F4_3.1_segmento1"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "1*stroke",
+      "width": "4*stroke",
+      "height": "label_h",
+      "corner": [
+        "1*pitch + -2.5*stroke",
+        "label_y + 3*stroke",
+        "base_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "FC"
+      ],
+      "name": "Etiqueta_F4_3.1_segmento2"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "1*stroke",
+      "width": "4*stroke",
+      "height": "label_h",
+      "corner": [
+        "1*pitch + -2.5*stroke",
+        "label_y + 0*stroke",
+        "base_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "FC"
+      ],
+      "name": "Etiqueta_F4_3.1_segmento3"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "4*stroke",
+      "width": "1*stroke",
+      "height": "label_h",
+      "corner": [
+        "1*pitch + -5.5*stroke",
+        "label_y + 0*stroke",
+        "base_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "FC"
+      ],
+      "name": "Etiqueta_F4_3.1_segmento4"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "4*stroke",
+      "width": "1*stroke",
+      "height": "label_h",
+      "corner": [
+        "1*pitch + -5.5*stroke",
+        "label_y + 3*stroke",
+        "base_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "FC"
+      ],
+      "name": "Etiqueta_F4_3.1_segmento5"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "1*stroke",
+      "width": "4*stroke",
+      "height": "label_h",
+      "corner": [
+        "1*pitch + 4.5*stroke",
+        "label_y + 3*stroke",
+        "base_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "FC"
+      ],
+      "name": "Etiqueta_F4_3.1_segmento6"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "1*stroke",
+      "width": "4*stroke",
+      "height": "label_h",
+      "corner": [
+        "1*pitch + 4.5*stroke",
+        "label_y + 0*stroke",
+        "base_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "FC"
+      ],
+      "name": "Etiqueta_F4_3.1_segmento7"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "1*stroke",
+      "width": "1*stroke",
+      "height": "label_h",
+      "corner": [
+        "1*pitch + -0.5*stroke",
+        "label_y + 0*stroke",
+        "base_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "FC"
+      ],
+      "name": "Etiqueta_F4_3.1_segmento8"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "4*stroke",
+      "width": "1*stroke",
+      "height": "label_h",
+      "corner": [
+        "2*pitch + -5.5*stroke",
+        "label_y + 6*stroke",
+        "base_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "FC"
+      ],
+      "name": "Etiqueta_F5_3.2_segmento1"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "1*stroke",
+      "width": "4*stroke",
+      "height": "label_h",
+      "corner": [
+        "2*pitch + -2.5*stroke",
+        "label_y + 3*stroke",
+        "base_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "FC"
+      ],
+      "name": "Etiqueta_F5_3.2_segmento2"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "1*stroke",
+      "width": "4*stroke",
+      "height": "label_h",
+      "corner": [
+        "2*pitch + -2.5*stroke",
+        "label_y + 0*stroke",
+        "base_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "FC"
+      ],
+      "name": "Etiqueta_F5_3.2_segmento3"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "4*stroke",
+      "width": "1*stroke",
+      "height": "label_h",
+      "corner": [
+        "2*pitch + -5.5*stroke",
+        "label_y + 0*stroke",
+        "base_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "FC"
+      ],
+      "name": "Etiqueta_F5_3.2_segmento4"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "4*stroke",
+      "width": "1*stroke",
+      "height": "label_h",
+      "corner": [
+        "2*pitch + -5.5*stroke",
+        "label_y + 3*stroke",
+        "base_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "FC"
+      ],
+      "name": "Etiqueta_F5_3.2_segmento5"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "4*stroke",
+      "width": "1*stroke",
+      "height": "label_h",
+      "corner": [
+        "2*pitch + 1.5*stroke",
+        "label_y + 6*stroke",
+        "base_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "FC"
+      ],
+      "name": "Etiqueta_F5_3.2_segmento6"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "1*stroke",
+      "width": "4*stroke",
+      "height": "label_h",
+      "corner": [
+        "2*pitch + 4.5*stroke",
+        "label_y + 3*stroke",
+        "base_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "FC"
+      ],
+      "name": "Etiqueta_F5_3.2_segmento7"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "4*stroke",
+      "width": "1*stroke",
+      "height": "label_h",
+      "corner": [
+        "2*pitch + 1.5*stroke",
+        "label_y + 0*stroke",
+        "base_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "FC"
+      ],
+      "name": "Etiqueta_F5_3.2_segmento8"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "1*stroke",
+      "width": "4*stroke",
+      "height": "label_h",
+      "corner": [
+        "2*pitch + 1.5*stroke",
+        "label_y + 0*stroke",
+        "base_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "FC"
+      ],
+      "name": "Etiqueta_F5_3.2_segmento9"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "4*stroke",
+      "width": "1*stroke",
+      "height": "label_h",
+      "corner": [
+        "2*pitch + 1.5*stroke",
+        "label_y + 3*stroke",
+        "base_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "FC"
+      ],
+      "name": "Etiqueta_F5_3.2_segmento10"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "1*stroke",
+      "width": "1*stroke",
+      "height": "label_h",
+      "corner": [
+        "2*pitch + -0.5*stroke",
+        "label_y + 0*stroke",
+        "base_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "FC"
+      ],
+      "name": "Etiqueta_F5_3.2_segmento11"
+    }
+  }
+]

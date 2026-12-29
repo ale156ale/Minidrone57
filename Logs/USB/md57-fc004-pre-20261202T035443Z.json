@@ -1,0 +1,55 @@
+{
+  "captured_at_utc": "20261202T035443Z",
+  "port": "/dev/ttyACM0",
+  "usb_identity": {
+    "idVendor": "0483",
+    "idProduct": "5740",
+    "serial": "0x8000000",
+    "manufacturer": "Betaflight",
+    "product": "Betaflight STM32F411"
+  },
+  "physical_safety_confirmed_by_operator": true,
+  "read_only": true,
+  "commands": [
+    "version",
+    "dump all",
+    "diff all",
+    "get",
+    "status"
+  ],
+  "checks": {
+    "usb_identity": true,
+    "bf_4_4_3": true,
+    "target": true,
+    "mcu_id": false,
+    "known_no_config_warning": true
+  },
+  "captures": [
+    {
+      "name": "version-pre.txt",
+      "bytes": 193,
+      "sha256": "83237edcb3d0224b4c25ea12e04722523ebe8974058cda8e27c28977477b1da1"
+    },
+    {
+      "name": "dump-all-pre.txt",
+      "bytes": 36624,
+      "sha256": "151feac0677f0fda2c5f09080557fe3e5dbe3a947e9f0f5a1d1f98f17f8e98ce"
+    },
+    {
+      "name": "diff-all-pre.txt",
+      "bytes": 2304,
+      "sha256": "9e68da411cc49df011149c77512e427def4562eeec46cb2892aa982a6013713a"
+    },
+    {
+      "name": "get-pre.txt",
+      "bytes": 36603,
+      "sha256": "c753abab65f3f8c40d3ac688f7c94f21dc13436df7e9b6fdf4c628324aa3a288"
+    },
+    {
+      "name": "status-pre.txt",
+      "bytes": 591,
+      "sha256": "645bb17e4ccae4050faa9a12f6a00126039ede776be94c1b221668b28a7fd94e"
+    }
+  ],
+  "writes_sent": false
+}

@@ -1,0 +1,41 @@
+{
+  "classification": "PROJETO PRELIMINAR — inspeção humana apenas",
+  "primary_native": "~/Minidrone57-Windows/Chassis V2/MD57_V2D_T60_M72.sc",
+  "delivered_session": "~/Minidrone57-Windows/Chassis V2/CAD/V2D/20261201_161059",
+  "files_checked_including_Git": 516,
+  "all_delivery_hashes_match": true,
+  "quick_access_files": [
+    {
+      "path": "~/Minidrone57-Windows/Chassis V2/MD57_V2D_T60_M72.sc",
+      "sha256": "3f9962ad34c442ea05606c2285adc41877dc78c48c178d4ae99ffeff4bd9c7c4"
+    },
+    {
+      "path": "~/Minidrone57-Windows/Chassis V2/MD57_V2D_T60_M72.step",
+      "sha256": "8641f097b052b6a9eb987a57ab4c75223bb066e4f51d93d5283c021114a2af5c"
+    },
+    {
+      "path": "~/Minidrone57-Windows/Chassis V2/MD57_V2D_T60_M72.stl",
+      "sha256": "8aa176c171e63ec363a9d5d19d3f4cfdc4fb5b50119aff2d53bda9256a286d6f"
+    },
+    {
+      "path": "~/Minidrone57-Windows/Chassis V2/MD57_V2D_T60_M72.pdf",
+      "sha256": "6d3be08fc715b931e1d37da7ff5f3e5ac89c9646e05ac3b401762e572f5dd906"
+    },
+    {
+      "path": "~/Minidrone57-Windows/Chassis V2/MD57_V2D_T60_M72_vistas.png",
+      "sha256": "37c5f96d0fadb5d40a3e3156898249e6b9c96b3e8994168e5fe612e217022eb9"
+    },
+    {
+      "path": "~/Minidrone57-Windows/Chassis V2/MD57-CAD-003_resultado.md",
+      "sha256": "b5f1c2534854b46f57eabbfbeafb6bd03528e135b1550839871cd88d6c077538"
+    }
+  ],
+  "commit": "5212c55879972c40fcd753a937f93f20536b69b1",
+  "backup": "~/Minidrone57-Windows/Disaster-Recovery/MD57-CAD-003_V2D_20261201_161059.tar.gz",
+  "backup_sha256": "81828471e7b53ea172e06d0b393261758a4eec8163c2807f816518eed0c91a0f",
+  "restore_directory": "/tmp/opencode/MD57-V2D_restore_vhl1nfon",
+  "restore_all_hashes_match": true,
+  "git_fsck_exit": 0,
+  "printer_upload": false,
+  "printing_started": false
+}

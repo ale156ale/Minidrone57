@@ -1,0 +1,76 @@
+{
+  "units": "mm",
+  "wheelbase": 95,
+  "motor_centers_abs": 33.58757210636101,
+  "adjacent_centers": 67.17514421272202,
+  "ring_ID": 60,
+  "ring_OD": 62.4,
+  "ring_wall": 1.2,
+  "ring_height": 5,
+  "propeller_diameter_operator": 57,
+  "radial_clearance_nominal": 1.5,
+  "ring_gap_adjacent": 4.775144212722019,
+  "frame_XY": 129.57514421272202,
+  "motor_bore_operator": 7.2,
+  "motor_outer": 9.5,
+  "motor_mount_height": 6,
+  "motor_base_Z": 3,
+  "foot_base_Z": 0,
+  "lower_open_bore": 5.5,
+  "wire_exit_width": 3,
+  "wire_exit_Z": [
+    1,
+    4.5
+  ],
+  "arm_root_mid_Z": 20.5,
+  "arm_tip_mid_Z": 3.5,
+  "arm_drop": 17,
+  "arm_slope_degrees": 35.93039465294194,
+  "arm_width": 5,
+  "root_width": 8,
+  "arm_normal_thickness_A_T": 2.4,
+  "arm_normal_thickness_L": 2,
+  "truss_chord_width": 1.2,
+  "truss_web_width": 1.2,
+  "truss_local_diagonal_angle_degrees": 45,
+  "truss_corner_radius": 0.4,
+  "truss_cells_per_arm": 3,
+  "platform_size": 34,
+  "platform_opening": 20,
+  "platform_thickness": 1.6,
+  "FC_pitch": 25.5,
+  "FC_hole_provisional": 3,
+  "FC_standoff_diameter": 6.5,
+  "FC_standoff_height": 3.5,
+  "FC_mounting_plane_under_Z": 16.2,
+  "propeller_plane_assumed_Z": 24,
+  "propeller_axial_envelope_assumed_Z": [
+    23.3,
+    24.7
+  ],
+  "ring_Z": [
+    21.5,
+    26.5
+  ],
+  "battery_envelope_placeholder": [
+    30,
+    18,
+    8
+  ],
+  "battery_placeholder_Z": [
+    3,
+    11
+  ],
+  "ABS_density_g_cm3": 1.04,
+  "CAD_volumes_mm3": {
+    "A60_M72": 8851.781090599668,
+    "L60_M72": 8615.82662294493,
+    "T60_M72": 8704.914730132723
+  },
+  "CAD_center_of_mass_Z": {
+    "A60_M72": 19.088900492431694,
+    "L60_M72": 19.20292506148037,
+    "T60_M72": 19.217557884827368
+  },
+  "fixed_truss_plane_note": "O plano do sketch Warren tem a orientação nominal 35.9304 graus. Alterar drop/span exige reorientar esse plano e revalidar. As posições e espessuras restantes usam expressões nativas."
+}

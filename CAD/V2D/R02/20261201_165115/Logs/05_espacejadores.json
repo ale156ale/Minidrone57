@@ -1,0 +1,205 @@
+[
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "diameter": "r02_riser_od",
+      "height": "r02_riser_lower_top-(root_z+fc_t/2)",
+      "base": [
+        "r02_riser_x",
+        "r02_riser_y",
+        "root_z+fc_t/2"
+      ],
+      "operation": "new",
+      "body_name": "Espacador_FC",
+      "name": "R02_Espacador_base"
+    }
+  },
+  {
+    "command": "sketch.create",
+    "params": {
+      "name": "R02_Travessa_inicio",
+      "plane": {
+        "origin": [
+          "r02_riser_x",
+          "r02_riser_y",
+          "r02_riser_lower_top-r02_riser_link_t/2"
+        ],
+        "x_dir": [
+          -0.9916004111862218,
+          0.12933918406776806,
+          0
+        ],
+        "y_dir": [
+          0,
+          0,
+          1
+        ]
+      }
+    }
+  },
+  {
+    "command": "sketch.rectangle.two_point",
+    "params": {
+      "p0": [
+        "-r02_riser_link_w/2",
+        "-r02_riser_link_t/2"
+      ],
+      "p1": [
+        "r02_riser_link_w/2",
+        "r02_riser_link_t/2"
+      ]
+    }
+  },
+  {
+    "command": "sketch.solve",
+    "params": {}
+  },
+  {
+    "command": "sketch.finish",
+    "params": {}
+  },
+  {
+    "command": "sketch.create",
+    "params": {
+      "name": "R02_Travessa_fim",
+      "plane": {
+        "origin": [
+          "fc_pitch/2",
+          "fc_pitch/2",
+          "r02_fc_mount_z-r02_upper_boss_h/2"
+        ],
+        "x_dir": [
+          -0.9916004111862218,
+          0.12933918406776806,
+          0
+        ],
+        "y_dir": [
+          0,
+          0,
+          1
+        ]
+      }
+    }
+  },
+  {
+    "command": "sketch.rectangle.two_point",
+    "params": {
+      "p0": [
+        "-r02_riser_link_w/2",
+        "-r02_riser_link_t/2"
+      ],
+      "p1": [
+        "r02_riser_link_w/2",
+        "r02_riser_link_t/2"
+      ]
+    }
+  },
+  {
+    "command": "sketch.solve",
+    "params": {}
+  },
+  {
+    "command": "sketch.finish",
+    "params": {}
+  },
+  {
+    "command": "solid.loft",
+    "params": {
+      "sections": [
+        {
+          "sketch": "R02_Travessa_inicio"
+        },
+        {
+          "sketch": "R02_Travessa_fim"
+        }
+      ],
+      "operation": "join",
+      "targets": [
+        "Espacador_FC"
+      ],
+      "name": "R02_Travessa_FC_deslocada"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "diameter": "r02_upper_boss_d",
+      "height": "r02_upper_boss_h",
+      "base": [
+        "fc_pitch/2",
+        "fc_pitch/2",
+        "r02_fc_mount_z-r02_upper_boss_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "Espacador_FC"
+      ],
+      "name": "R02_Boss_superior_FC"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "diameter": "r02_riser_id",
+      "height": "r02_riser_lower_top-(root_z+fc_t/2)+0.1 mm",
+      "base": [
+        "r02_riser_x",
+        "r02_riser_y",
+        "root_z+fc_t/2"
+      ],
+      "operation": "cut",
+      "targets": [
+        "Espacador_FC"
+      ],
+      "name": "R02_Fixacao_inferior_M2"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "diameter": "fc_hole",
+      "height": "r02_upper_boss_h",
+      "base": [
+        "fc_pitch/2",
+        "fc_pitch/2",
+        "r02_fc_mount_z-r02_upper_boss_h"
+      ],
+      "operation": "cut",
+      "targets": [
+        "Espacador_FC"
+      ],
+      "name": "R02_Furo_FC_elevado"
+    }
+  },
+  {
+    "command": "solid.pattern.circular",
+    "params": {
+      "bodies": [
+        "Espacador_FC"
+      ],
+      "axis": "Z",
+      "count": 4,
+      "name": "R02_Quatro_espacadores_independentes"
+    }
+  },
+  {
+    "command": "material.assign",
+    "params": {
+      "bodies": [
+        "Espacador_FC",
+        "Espacador_FC (2)",
+        "Espacador_FC (3)",
+        "Espacador_FC (4)"
+      ],
+      "material": "ABS_MD57"
+    }
+  },
+  {
+    "command": "measure",
+    "params": {}
+  },
+  {
+    "command": "edit.checkpoint",
+    "params": {}
+  }
+]

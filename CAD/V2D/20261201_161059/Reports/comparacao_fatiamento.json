@@ -1,0 +1,1772 @@
+[
+  {
+    "experiment": "A60_M72_invertido_sem_suporte",
+    "execution": {
+      "variant": "A60_M72",
+      "orientation": "invertido",
+      "experiment": "sem_suporte",
+      "command": [
+        "~/bin/creality-print",
+        "--cli",
+        "--slice",
+        "0",
+        "--load-settings",
+        "~/Minidrone57/CAD/V2D/20261201_161059/Slice/Perfis/Machine.json;~/Minidrone57/CAD/V2D/20261201_161059/Slice/Perfis/Minidrone57.json",
+        "--load-filaments",
+        "~/Minidrone57/CAD/V2D/20261201_161059/Slice/Perfis/Minidrone57_ABS_filamento.json",
+        "--need-gcode-file",
+        "--need-business-report",
+        "--outputdir",
+        "~/Minidrone57/CAD/V2D/20261201_161059/Slice/A60_M72_invertido_sem_suporte",
+        "--debug",
+        "3",
+        "--logfile",
+        "~/Minidrone57/CAD/V2D/20261201_161059/Slice/A60_M72_invertido_sem_suporte/debug.log",
+        "--datadir",
+        "~/Minidrone57/CAD/V2D/20261201_161059/Slice/A60_M72_invertido_sem_suporte/cli-datadir",
+        "~/Minidrone57/CAD/V2D/20261201_161059/STL/MD57_V2D_A60_M72_invertido.stl"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "timeout_seconds": 900,
+      "duration_s": 3.489089046999652,
+      "user_cpu_s": 8.222176,
+      "system_cpu_s": 1.754963,
+      "max_rss_kib": 197264,
+      "business_report": false
+    },
+    "total_mass_g_from_gcode": 9.64,
+    "filament_mm": 3851.79,
+    "estimated_time": "1h 40m 57s",
+    "layer_changes": 165,
+    "header_layers": 165,
+    "configured_layer_height": "0.16",
+    "z_max_deposited": 26.44,
+    "mass_estimate_by_deposition_role_g": {
+      "adhesion": 1.13005736037619,
+      "part": 8.505179322679965
+    },
+    "mass_estimate_method": "Soma E positivo em movimentos de deposição XY/arcos, excluindo retração pura; área de filamento 1.75 e densidade1.04. Não é pesagem ou estatística business.",
+    "business_report_exists": false,
+    "slice_warnings": [
+      "It seems object MD57_V2D_A60_M72_invertido.stl has floating regions. Please re-orient the object or enable support generation."
+    ],
+    "machine": "Creality K1C 0.4 nozzle",
+    "bed_type": "Cool Plate",
+    "temperature_commands": [
+      "M104 S250",
+      "M140 S100",
+      "START_PRINT EXTRUDER_TEMP=250 BED_TEMP=105"
+    ],
+    "fan_first_5_layers_zero": true,
+    "explicit_motion_bbox": {
+      "min": [
+        37.466,
+        37.466,
+        0.2
+      ],
+      "max": [
+        182.535,
+        182.533,
+        26.84
+      ]
+    },
+    "motion_inside_machine": true,
+    "validity_checks_enabled": true,
+    "mismatches": [],
+    "observed_speed_mm_s": [
+      {
+        "first": true,
+        "role": "Brim",
+        "min": 20.0,
+        "max": 20.0
+      },
+      {
+        "first": true,
+        "role": "Outer wall",
+        "min": 20.0,
+        "max": 20.0
+      },
+      {
+        "first": false,
+        "role": "Outer wall",
+        "min": 10.0,
+        "max": 30.0
+      },
+      {
+        "first": false,
+        "role": "Inner wall",
+        "min": 10.0,
+        "max": 45.0
+      },
+      {
+        "first": false,
+        "role": "Overhang wall",
+        "min": 16.0,
+        "max": 25.0
+      },
+      {
+        "first": false,
+        "role": "Bridge",
+        "min": 20.0,
+        "max": 20.0
+      },
+      {
+        "first": false,
+        "role": "Internal solid infill",
+        "min": 21.35,
+        "max": 50.0
+      },
+      {
+        "first": false,
+        "role": "Top surface",
+        "min": 30.0,
+        "max": 30.0
+      },
+      {
+        "first": false,
+        "role": "Gap infill",
+        "min": 25.0,
+        "max": 25.0
+      }
+    ],
+    "status": "REPROVADO SEM SUPORTES: regioes flutuantes"
+  },
+  {
+    "experiment": "A60_M72_invertido_suporte45",
+    "execution": {
+      "variant": "A60_M72",
+      "orientation": "invertido",
+      "experiment": "suporte45",
+      "command": [
+        "~/bin/creality-print",
+        "--cli",
+        "--slice",
+        "0",
+        "--load-settings",
+        "~/Minidrone57/CAD/V2D/20261201_161059/Slice/Perfis/Machine.json;~/Minidrone57/CAD/V2D/20261201_161059/Slice/Perfis/Minidrone57_suportes45.json",
+        "--load-filaments",
+        "~/Minidrone57/CAD/V2D/20261201_161059/Slice/Perfis/Minidrone57_ABS_filamento.json",
+        "--need-gcode-file",
+        "--need-business-report",
+        "--outputdir",
+        "~/Minidrone57/CAD/V2D/20261201_161059/Slice/A60_M72_invertido_suporte45",
+        "--debug",
+        "3",
+        "--logfile",
+        "~/Minidrone57/CAD/V2D/20261201_161059/Slice/A60_M72_invertido_suporte45/debug.log",
+        "--datadir",
+        "~/Minidrone57/CAD/V2D/20261201_161059/Slice/A60_M72_invertido_suporte45/cli-datadir",
+        "~/Minidrone57/CAD/V2D/20261201_161059/STL/MD57_V2D_A60_M72_invertido.stl"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "timeout_seconds": 900,
+      "duration_s": 4.2285379180002565,
+      "user_cpu_s": 8.992723,
+      "system_cpu_s": 2.5670450000000002,
+      "max_rss_kib": 214132,
+      "business_report": false
+    },
+    "total_mass_g_from_gcode": 14.99,
+    "filament_mm": 5993.38,
+    "estimated_time": "2h 5m 59s",
+    "layer_changes": 293,
+    "header_layers": 293,
+    "configured_layer_height": "0.16",
+    "z_max_deposited": 26.44,
+    "mass_estimate_by_deposition_role_g": {
+      "support": 5.503458284401556,
+      "adhesion": 0.9837563827869841,
+      "part": 8.505179322679965
+    },
+    "mass_estimate_method": "Soma E positivo em movimentos de deposição XY/arcos, excluindo retração pura; área de filamento 1.75 e densidade1.04. Não é pesagem ou estatística business.",
+    "business_report_exists": false,
+    "slice_warnings": [],
+    "machine": "Creality K1C 0.4 nozzle",
+    "bed_type": "Cool Plate",
+    "temperature_commands": [
+      "M104 S250",
+      "M140 S100",
+      "START_PRINT EXTRUDER_TEMP=250 BED_TEMP=105"
+    ],
+    "fan_first_5_layers_zero": true,
+    "explicit_motion_bbox": {
+      "min": [
+        37.466,
+        37.466,
+        0.2
+      ],
+      "max": [
+        182.535,
+        182.533,
+        26.84
+      ]
+    },
+    "motion_inside_machine": true,
+    "validity_checks_enabled": true,
+    "mismatches": [],
+    "observed_speed_mm_s": [
+      {
+        "first": true,
+        "role": "Support",
+        "min": 20.0,
+        "max": 20.0
+      },
+      {
+        "first": true,
+        "role": "Brim",
+        "min": 20.0,
+        "max": 20.0
+      },
+      {
+        "first": true,
+        "role": "Outer wall",
+        "min": 20.0,
+        "max": 20.0
+      },
+      {
+        "first": false,
+        "role": "Outer wall",
+        "min": 10.0,
+        "max": 30.0
+      },
+      {
+        "first": false,
+        "role": "Inner wall",
+        "min": 10.0,
+        "max": 45.0
+      },
+      {
+        "first": false,
+        "role": "Support",
+        "min": 120.05,
+        "max": 150.0
+      },
+      {
+        "first": false,
+        "role": "Support transition",
+        "min": 20.0,
+        "max": 20.0
+      },
+      {
+        "first": false,
+        "role": "Support interface",
+        "min": 80.0,
+        "max": 80.0
+      },
+      {
+        "first": false,
+        "role": "Overhang wall",
+        "min": 16.0,
+        "max": 25.0
+      },
+      {
+        "first": false,
+        "role": "Bridge",
+        "min": 20.0,
+        "max": 20.0
+      },
+      {
+        "first": false,
+        "role": "Internal solid infill",
+        "min": 50.0,
+        "max": 50.0
+      },
+      {
+        "first": false,
+        "role": "Top surface",
+        "min": 30.0,
+        "max": 30.0
+      },
+      {
+        "first": false,
+        "role": "Gap infill",
+        "min": 25.0,
+        "max": 25.0
+      }
+    ],
+    "status": "EXPERIMENTAL COM SUPORTES: inspecao humana pendente"
+  },
+  {
+    "experiment": "A60_M72_voo_sem_suporte",
+    "execution": {
+      "variant": "A60_M72",
+      "orientation": "voo",
+      "experiment": "sem_suporte",
+      "command": [
+        "~/bin/creality-print",
+        "--cli",
+        "--slice",
+        "0",
+        "--load-settings",
+        "~/Minidrone57/CAD/V2D/20261201_161059/Slice/Perfis/Machine.json;~/Minidrone57/CAD/V2D/20261201_161059/Slice/Perfis/Minidrone57.json",
+        "--load-filaments",
+        "~/Minidrone57/CAD/V2D/20261201_161059/Slice/Perfis/Minidrone57_ABS_filamento.json",
+        "--need-gcode-file",
+        "--need-business-report",
+        "--outputdir",
+        "~/Minidrone57/CAD/V2D/20261201_161059/Slice/A60_M72_voo_sem_suporte",
+        "--debug",
+        "3",
+        "--logfile",
+        "~/Minidrone57/CAD/V2D/20261201_161059/Slice/A60_M72_voo_sem_suporte/debug.log",
+        "--datadir",
+        "~/Minidrone57/CAD/V2D/20261201_161059/Slice/A60_M72_voo_sem_suporte/cli-datadir",
+        "~/Minidrone57/CAD/V2D/20261201_161059/STL/MD57_V2D_A60_M72.stl"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "timeout_seconds": 900,
+      "duration_s": 3.4817242250001073,
+      "user_cpu_s": 7.62025,
+      "system_cpu_s": 2.219954,
+      "max_rss_kib": 206892,
+      "business_report": false
+    },
+    "total_mass_g_from_gcode": 8.88,
+    "filament_mm": 3551.88,
+    "estimated_time": "1h 33m 35s",
+    "layer_changes": 165,
+    "header_layers": 165,
+    "configured_layer_height": "0.16",
+    "z_max_deposited": 26.44,
+    "mass_estimate_by_deposition_role_g": {
+      "adhesion": 0.3409101405111369,
+      "part": 8.544088397649253
+    },
+    "mass_estimate_method": "Soma E positivo em movimentos de deposição XY/arcos, excluindo retração pura; área de filamento 1.75 e densidade1.04. Não é pesagem ou estatística business.",
+    "business_report_exists": false,
+    "slice_warnings": [
+      "It seems object MD57_V2D_A60_M72.stl has floating regions. Please re-orient the object or enable support generation."
+    ],
+    "machine": "Creality K1C 0.4 nozzle",
+    "bed_type": "Cool Plate",
+    "temperature_commands": [
+      "M104 S250",
+      "M140 S100",
+      "START_PRINT EXTRUDER_TEMP=250 BED_TEMP=105"
+    ],
+    "fan_first_5_layers_zero": true,
+    "explicit_motion_bbox": {
+      "min": [
+        45.40843075162964,
+        45.41181522285189,
+        0.2
+      ],
+      "max": [
+        174.59004552923426,
+        174.58912787334594,
+        26.84
+      ]
+    },
+    "motion_inside_machine": true,
+    "validity_checks_enabled": true,
+    "mismatches": [],
+    "observed_speed_mm_s": [
+      {
+        "first": true,
+        "role": "Brim",
+        "min": 20.0,
+        "max": 20.0
+      },
+      {
+        "first": true,
+        "role": "Outer wall",
+        "min": 20.0,
+        "max": 20.0
+      },
+      {
+        "first": true,
+        "role": "Inner wall",
+        "min": 20.0,
+        "max": 20.0
+      },
+      {
+        "first": false,
+        "role": "Inner wall",
+        "min": 10.0,
+        "max": 45.0
+      },
+      {
+        "first": false,
+        "role": "Outer wall",
+        "min": 10.0,
+        "max": 30.0
+      },
+      {
+        "first": false,
+        "role": "Top surface",
+        "min": 30.0,
+        "max": 30.0
+      },
+      {
+        "first": false,
+        "role": "Gap infill",
+        "min": 25.0,
+        "max": 25.0
+      },
+      {
+        "first": false,
+        "role": "Overhang wall",
+        "min": 20.0,
+        "max": 25.0
+      },
+      {
+        "first": false,
+        "role": "Internal solid infill",
+        "min": 21.433333333333334,
+        "max": 50.0
+      },
+      {
+        "first": false,
+        "role": "Bridge",
+        "min": 20.0,
+        "max": 20.0
+      }
+    ],
+    "status": "REPROVADO SEM SUPORTES: regioes flutuantes"
+  },
+  {
+    "experiment": "A60_M72_voo_suporte45",
+    "execution": {
+      "variant": "A60_M72",
+      "orientation": "voo",
+      "experiment": "suporte45",
+      "command": [
+        "~/bin/creality-print",
+        "--cli",
+        "--slice",
+        "0",
+        "--load-settings",
+        "~/Minidrone57/CAD/V2D/20261201_161059/Slice/Perfis/Machine.json;~/Minidrone57/CAD/V2D/20261201_161059/Slice/Perfis/Minidrone57_suportes45.json",
+        "--load-filaments",
+        "~/Minidrone57/CAD/V2D/20261201_161059/Slice/Perfis/Minidrone57_ABS_filamento.json",
+        "--need-gcode-file",
+        "--need-business-report",
+        "--outputdir",
+        "~/Minidrone57/CAD/V2D/20261201_161059/Slice/A60_M72_voo_suporte45",
+        "--debug",
+        "3",
+        "--logfile",
+        "~/Minidrone57/CAD/V2D/20261201_161059/Slice/A60_M72_voo_suporte45/debug.log",
+        "--datadir",
+        "~/Minidrone57/CAD/V2D/20261201_161059/Slice/A60_M72_voo_suporte45/cli-datadir",
+        "~/Minidrone57/CAD/V2D/20261201_161059/STL/MD57_V2D_A60_M72.stl"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "timeout_seconds": 900,
+      "duration_s": 4.9850187689999075,
+      "user_cpu_s": 9.752758,
+      "system_cpu_s": 2.582474,
+      "max_rss_kib": 257556,
+      "business_report": false
+    },
+    "total_mass_g_from_gcode": 32.71,
+    "filament_mm": 13076.61,
+    "estimated_time": "3h 7m 1s",
+    "layer_changes": 279,
+    "header_layers": 279,
+    "configured_layer_height": "0.16",
+    "z_max_deposited": 26.44,
+    "mass_estimate_by_deposition_role_g": {
+      "support": 23.991580412187606,
+      "adhesion": 0.17533243157039438,
+      "part": 8.544130472764003
+    },
+    "mass_estimate_method": "Soma E positivo em movimentos de deposição XY/arcos, excluindo retração pura; área de filamento 1.75 e densidade1.04. Não é pesagem ou estatística business.",
+    "business_report_exists": false,
+    "slice_warnings": [],
+    "machine": "Creality K1C 0.4 nozzle",
+    "bed_type": "Cool Plate",
+    "temperature_commands": [
+      "M104 S250",
+      "M140 S100",
+      "START_PRINT EXTRUDER_TEMP=250 BED_TEMP=105"
+    ],
+    "fan_first_5_layers_zero": true,
+    "explicit_motion_bbox": {
+      "min": [
+        42.107,
+        42.107,
+        0.2
+      ],
+      "max": [
+        177.893,
+        177.893,
+        26.84
+      ]
+    },
+    "motion_inside_machine": true,
+    "validity_checks_enabled": true,
+    "mismatches": [],
+    "observed_speed_mm_s": [
+      {
+        "first": true,
+        "role": "Support",
+        "min": 20.0,
+        "max": 20.0
+      },
+      {
+        "first": true,
+        "role": "Brim",
+        "min": 20.0,
+        "max": 20.0
+      },
+      {
+        "first": true,
+        "role": "Outer wall",
+        "min": 20.0,
+        "max": 20.0
+      },
+      {
+        "first": true,
+        "role": "Inner wall",
+        "min": 20.0,
+        "max": 20.0
+      },
+      {
+        "first": false,
+        "role": "Inner wall",
+        "min": 10.0,
+        "max": 45.0
+      },
+      {
+        "first": false,
+        "role": "Outer wall",
+        "min": 10.0,
+        "max": 30.0
+      },
+      {
+        "first": false,
+        "role": "Support",
+        "min": 150.0,
+        "max": 150.0
+      },
+      {
+        "first": false,
+        "role": "Top surface",
+        "min": 30.0,
+        "max": 30.0
+      },
+      {
+        "first": false,
+        "role": "Gap infill",
+        "min": 25.0,
+        "max": 25.0
+      },
+      {
+        "first": false,
+        "role": "Support interface",
+        "min": 80.0,
+        "max": 80.0
+      },
+      {
+        "first": false,
+        "role": "Support transition",
+        "min": 20.0,
+        "max": 20.0
+      },
+      {
+        "first": false,
+        "role": "Overhang wall",
+        "min": 20.0,
+        "max": 25.0
+      },
+      {
+        "first": false,
+        "role": "Internal solid infill",
+        "min": 50.0,
+        "max": 50.0
+      },
+      {
+        "first": false,
+        "role": "Bridge",
+        "min": 20.0,
+        "max": 20.0
+      }
+    ],
+    "status": "EXPERIMENTAL COM SUPORTES: inspecao humana pendente"
+  },
+  {
+    "experiment": "L60_M72_invertido_sem_suporte",
+    "execution": {
+      "variant": "L60_M72",
+      "orientation": "invertido",
+      "experiment": "sem_suporte",
+      "command": [
+        "~/bin/creality-print",
+        "--cli",
+        "--slice",
+        "0",
+        "--load-settings",
+        "~/Minidrone57/CAD/V2D/20261201_161059/Slice/Perfis/Machine.json;~/Minidrone57/CAD/V2D/20261201_161059/Slice/Perfis/Minidrone57.json",
+        "--load-filaments",
+        "~/Minidrone57/CAD/V2D/20261201_161059/Slice/Perfis/Minidrone57_ABS_filamento.json",
+        "--need-gcode-file",
+        "--need-business-report",
+        "--outputdir",
+        "~/Minidrone57/CAD/V2D/20261201_161059/Slice/L60_M72_invertido_sem_suporte",
+        "--debug",
+        "3",
+        "--logfile",
+        "~/Minidrone57/CAD/V2D/20261201_161059/Slice/L60_M72_invertido_sem_suporte/debug.log",
+        "--datadir",
+        "~/Minidrone57/CAD/V2D/20261201_161059/Slice/L60_M72_invertido_sem_suporte/cli-datadir",
+        "~/Minidrone57/CAD/V2D/20261201_161059/STL/MD57_V2D_L60_M72_invertido.stl"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "timeout_seconds": 900,
+      "duration_s": 3.5163283279998723,
+      "user_cpu_s": 7.806877,
+      "system_cpu_s": 1.9718930000000001,
+      "max_rss_kib": 195112,
+      "business_report": false
+    },
+    "total_mass_g_from_gcode": 9.41,
+    "filament_mm": 3760.65,
+    "estimated_time": "1h 38m 52s",
+    "layer_changes": 165,
+    "header_layers": 165,
+    "configured_layer_height": "0.16",
+    "z_max_deposited": 26.44,
+    "mass_estimate_by_deposition_role_g": {
+      "adhesion": 1.13005736037619,
+      "part": 8.277170448347615
+    },
+    "mass_estimate_method": "Soma E positivo em movimentos de deposição XY/arcos, excluindo retração pura; área de filamento 1.75 e densidade1.04. Não é pesagem ou estatística business.",
+    "business_report_exists": false,
+    "slice_warnings": [
+      "It seems object MD57_V2D_L60_M72_invertido.stl has floating regions. Please re-orient the object or enable support generation."
+    ],
+    "machine": "Creality K1C 0.4 nozzle",
+    "bed_type": "Cool Plate",
+    "temperature_commands": [
+      "M104 S250",
+      "M140 S100",
+      "START_PRINT EXTRUDER_TEMP=250 BED_TEMP=105"
+    ],
+    "fan_first_5_layers_zero": true,
+    "explicit_motion_bbox": {
+      "min": [
+        37.466,
+        37.466,
+        0.2
+      ],
+      "max": [
+        182.535,
+        182.533,
+        26.84
+      ]
+    },
+    "motion_inside_machine": true,
+    "validity_checks_enabled": true,
+    "mismatches": [],
+    "observed_speed_mm_s": [
+      {
+        "first": true,
+        "role": "Brim",
+        "min": 20.0,
+        "max": 20.0
+      },
+      {
+        "first": true,
+        "role": "Outer wall",
+        "min": 20.0,
+        "max": 20.0
+      },
+      {
+        "first": false,
+        "role": "Outer wall",
+        "min": 10.0,
+        "max": 30.0
+      },
+      {
+        "first": false,
+        "role": "Inner wall",
+        "min": 11.0,
+        "max": 45.0
+      },
+      {
+        "first": false,
+        "role": "Overhang wall",
+        "min": 16.0,
+        "max": 25.0
+      },
+      {
+        "first": false,
+        "role": "Bridge",
+        "min": 20.0,
+        "max": 20.0
+      },
+      {
+        "first": false,
+        "role": "Internal solid infill",
+        "min": 20.0,
+        "max": 50.0
+      },
+      {
+        "first": false,
+        "role": "Top surface",
+        "min": 30.0,
+        "max": 30.0
+      },
+      {
+        "first": false,
+        "role": "Gap infill",
+        "min": 25.0,
+        "max": 25.0
+      }
+    ],
+    "status": "REPROVADO SEM SUPORTES: regioes flutuantes"
+  },
+  {
+    "experiment": "L60_M72_invertido_suporte45",
+    "execution": {
+      "variant": "L60_M72",
+      "orientation": "invertido",
+      "experiment": "suporte45",
+      "command": [
+        "~/bin/creality-print",
+        "--cli",
+        "--slice",
+        "0",
+        "--load-settings",
+        "~/Minidrone57/CAD/V2D/20261201_161059/Slice/Perfis/Machine.json;~/Minidrone57/CAD/V2D/20261201_161059/Slice/Perfis/Minidrone57_suportes45.json",
+        "--load-filaments",
+        "~/Minidrone57/CAD/V2D/20261201_161059/Slice/Perfis/Minidrone57_ABS_filamento.json",
+        "--need-gcode-file",
+        "--need-business-report",
+        "--outputdir",
+        "~/Minidrone57/CAD/V2D/20261201_161059/Slice/L60_M72_invertido_suporte45",
+        "--debug",
+        "3",
+        "--logfile",
+        "~/Minidrone57/CAD/V2D/20261201_161059/Slice/L60_M72_invertido_suporte45/debug.log",
+        "--datadir",
+        "~/Minidrone57/CAD/V2D/20261201_161059/Slice/L60_M72_invertido_suporte45/cli-datadir",
+        "~/Minidrone57/CAD/V2D/20261201_161059/STL/MD57_V2D_L60_M72_invertido.stl"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "timeout_seconds": 900,
+      "duration_s": 4.171834775999741,
+      "user_cpu_s": 8.180322,
+      "system_cpu_s": 3.199376,
+      "max_rss_kib": 218204,
+      "business_report": false
+    },
+    "total_mass_g_from_gcode": 14.78,
+    "filament_mm": 5909.48,
+    "estimated_time": "2h 4m 24s",
+    "layer_changes": 294,
+    "header_layers": 294,
+    "configured_layer_height": "0.16",
+    "z_max_deposited": 26.44,
+    "mass_estimate_by_deposition_role_g": {
+      "support": 5.521601289027393,
+      "adhesion": 0.9837563827869841,
+      "part": 8.277170448347615
+    },
+    "mass_estimate_method": "Soma E positivo em movimentos de deposição XY/arcos, excluindo retração pura; área de filamento 1.75 e densidade1.04. Não é pesagem ou estatística business.",
+    "business_report_exists": false,
+    "slice_warnings": [],
+    "machine": "Creality K1C 0.4 nozzle",
+    "bed_type": "Cool Plate",
+    "temperature_commands": [
+      "M104 S250",
+      "M140 S100",
+      "START_PRINT EXTRUDER_TEMP=250 BED_TEMP=105"
+    ],
+    "fan_first_5_layers_zero": true,
+    "explicit_motion_bbox": {
+      "min": [
+        37.466,
+        37.466,
+        0.2
+      ],
+      "max": [
+        182.535,
+        182.533,
+        26.84
+      ]
+    },
+    "motion_inside_machine": true,
+    "validity_checks_enabled": true,
+    "mismatches": [],
+    "observed_speed_mm_s": [
+      {
+        "first": true,
+        "role": "Support",
+        "min": 20.0,
+        "max": 20.0
+      },
+      {
+        "first": true,
+        "role": "Brim",
+        "min": 20.0,
+        "max": 20.0
+      },
+      {
+        "first": true,
+        "role": "Outer wall",
+        "min": 20.0,
+        "max": 20.0
+      },
+      {
+        "first": false,
+        "role": "Outer wall",
+        "min": 10.0,
+        "max": 30.0
+      },
+      {
+        "first": false,
+        "role": "Inner wall",
+        "min": 11.0,
+        "max": 45.0
+      },
+      {
+        "first": false,
+        "role": "Support",
+        "min": 90.71666666666667,
+        "max": 150.0
+      },
+      {
+        "first": false,
+        "role": "Support transition",
+        "min": 20.0,
+        "max": 20.0
+      },
+      {
+        "first": false,
+        "role": "Support interface",
+        "min": 80.0,
+        "max": 80.0
+      },
+      {
+        "first": false,
+        "role": "Overhang wall",
+        "min": 16.0,
+        "max": 25.0
+      },
+      {
+        "first": false,
+        "role": "Bridge",
+        "min": 20.0,
+        "max": 20.0
+      },
+      {
+        "first": false,
+        "role": "Internal solid infill",
+        "min": 50.0,
+        "max": 50.0
+      },
+      {
+        "first": false,
+        "role": "Top surface",
+        "min": 30.0,
+        "max": 30.0
+      },
+      {
+        "first": false,
+        "role": "Gap infill",
+        "min": 25.0,
+        "max": 25.0
+      }
+    ],
+    "status": "EXPERIMENTAL COM SUPORTES: inspecao humana pendente"
+  },
+  {
+    "experiment": "L60_M72_voo_sem_suporte",
+    "execution": {
+      "variant": "L60_M72",
+      "orientation": "voo",
+      "experiment": "sem_suporte",
+      "command": [
+        "~/bin/creality-print",
+        "--cli",
+        "--slice",
+        "0",
+        "--load-settings",
+        "~/Minidrone57/CAD/V2D/20261201_161059/Slice/Perfis/Machine.json;~/Minidrone57/CAD/V2D/20261201_161059/Slice/Perfis/Minidrone57.json",
+        "--load-filaments",
+        "~/Minidrone57/CAD/V2D/20261201_161059/Slice/Perfis/Minidrone57_ABS_filamento.json",
+        "--need-gcode-file",
+        "--need-business-report",
+        "--outputdir",
+        "~/Minidrone57/CAD/V2D/20261201_161059/Slice/L60_M72_voo_sem_suporte",
+        "--debug",
+        "3",
+        "--logfile",
+        "~/Minidrone57/CAD/V2D/20261201_161059/Slice/L60_M72_voo_sem_suporte/debug.log",
+        "--datadir",
+        "~/Minidrone57/CAD/V2D/20261201_161059/Slice/L60_M72_voo_sem_suporte/cli-datadir",
+        "~/Minidrone57/CAD/V2D/20261201_161059/STL/MD57_V2D_L60_M72.stl"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "timeout_seconds": 900,
+      "duration_s": 3.5603848869996,
+      "user_cpu_s": 8.054379,
+      "system_cpu_s": 2.082378,
+      "max_rss_kib": 203940,
+      "business_report": false
+    },
+    "total_mass_g_from_gcode": 8.64,
+    "filament_mm": 3454.87,
+    "estimated_time": "1h 31m 35s",
+    "layer_changes": 165,
+    "header_layers": 165,
+    "configured_layer_height": "0.16",
+    "z_max_deposited": 26.44,
+    "mass_estimate_by_deposition_role_g": {
+      "adhesion": 0.3409071387193551,
+      "part": 8.301415970588911
+    },
+    "mass_estimate_method": "Soma E positivo em movimentos de deposição XY/arcos, excluindo retração pura; área de filamento 1.75 e densidade1.04. Não é pesagem ou estatística business.",
+    "business_report_exists": false,
+    "slice_warnings": [
+      "It seems object MD57_V2D_L60_M72.stl has floating regions. Please re-orient the object or enable support generation."
+    ],
+    "machine": "Creality K1C 0.4 nozzle",
+    "bed_type": "Cool Plate",
+    "temperature_commands": [
+      "M104 S250",
+      "M140 S100",
+      "START_PRINT EXTRUDER_TEMP=250 BED_TEMP=105"
+    ],
+    "fan_first_5_layers_zero": true,
+    "explicit_motion_bbox": {
+      "min": [
+        45.40843075162964,
+        45.411888914182434,
+        0.2
+      ],
+      "max": [
+        174.59004552923426,
+        174.58912787334594,
+        26.84
+      ]
+    },
+    "motion_inside_machine": true,
+    "validity_checks_enabled": true,
+    "mismatches": [],
+    "observed_speed_mm_s": [
+      {
+        "first": true,
+        "role": "Brim",
+        "min": 20.0,
+        "max": 20.0
+      },
+      {
+        "first": true,
+        "role": "Outer wall",
+        "min": 20.0,
+        "max": 20.0
+      },
+      {
+        "first": true,
+        "role": "Inner wall",
+        "min": 20.0,
+        "max": 20.0
+      },
+      {
+        "first": false,
+        "role": "Inner wall",
+        "min": 10.0,
+        "max": 45.0
+      },
+      {
+        "first": false,
+        "role": "Outer wall",
+        "min": 11.0,
+        "max": 30.0
+      },
+      {
+        "first": false,
+        "role": "Top surface",
+        "min": 30.0,
+        "max": 30.0
+      },
+      {
+        "first": false,
+        "role": "Gap infill",
+        "min": 25.0,
+        "max": 25.0
+      },
+      {
+        "first": false,
+        "role": "Overhang wall",
+        "min": 20.0,
+        "max": 25.0
+      },
+      {
+        "first": false,
+        "role": "Internal solid infill",
+        "min": 20.0,
+        "max": 50.0
+      },
+      {
+        "first": false,
+        "role": "Bridge",
+        "min": 20.0,
+        "max": 20.0
+      }
+    ],
+    "status": "REPROVADO SEM SUPORTES: regioes flutuantes"
+  },
+  {
+    "experiment": "L60_M72_voo_suporte45",
+    "execution": {
+      "variant": "L60_M72",
+      "orientation": "voo",
+      "experiment": "suporte45",
+      "command": [
+        "~/bin/creality-print",
+        "--cli",
+        "--slice",
+        "0",
+        "--load-settings",
+        "~/Minidrone57/CAD/V2D/20261201_161059/Slice/Perfis/Machine.json;~/Minidrone57/CAD/V2D/20261201_161059/Slice/Perfis/Minidrone57_suportes45.json",
+        "--load-filaments",
+        "~/Minidrone57/CAD/V2D/20261201_161059/Slice/Perfis/Minidrone57_ABS_filamento.json",
+        "--need-gcode-file",
+        "--need-business-report",
+        "--outputdir",
+        "~/Minidrone57/CAD/V2D/20261201_161059/Slice/L60_M72_voo_suporte45",
+        "--debug",
+        "3",
+        "--logfile",
+        "~/Minidrone57/CAD/V2D/20261201_161059/Slice/L60_M72_voo_suporte45/debug.log",
+        "--datadir",
+        "~/Minidrone57/CAD/V2D/20261201_161059/Slice/L60_M72_voo_suporte45/cli-datadir",
+        "~/Minidrone57/CAD/V2D/20261201_161059/STL/MD57_V2D_L60_M72.stl"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "timeout_seconds": 900,
+      "duration_s": 5.064834626000447,
+      "user_cpu_s": 9.703835,
+      "system_cpu_s": 3.067881,
+      "max_rss_kib": 252348,
+      "business_report": false
+    },
+    "total_mass_g_from_gcode": 32.47,
+    "filament_mm": 12978.41,
+    "estimated_time": "3h 5m 14s",
+    "layer_changes": 279,
+    "header_layers": 279,
+    "configured_layer_height": "0.16",
+    "z_max_deposited": 26.44,
+    "mass_estimate_by_deposition_role_g": {
+      "support": 23.988670275116014,
+      "adhesion": 0.17533110577902516,
+      "part": 8.301399911002804
+    },
+    "mass_estimate_method": "Soma E positivo em movimentos de deposição XY/arcos, excluindo retração pura; área de filamento 1.75 e densidade1.04. Não é pesagem ou estatística business.",
+    "business_report_exists": false,
+    "slice_warnings": [],
+    "machine": "Creality K1C 0.4 nozzle",
+    "bed_type": "Cool Plate",
+    "temperature_commands": [
+      "M104 S250",
+      "M140 S100",
+      "START_PRINT EXTRUDER_TEMP=250 BED_TEMP=105"
+    ],
+    "fan_first_5_layers_zero": true,
+    "explicit_motion_bbox": {
+      "min": [
+        42.107,
+        42.107,
+        0.2
+      ],
+      "max": [
+        177.893,
+        177.893,
+        26.84
+      ]
+    },
+    "motion_inside_machine": true,
+    "validity_checks_enabled": true,
+    "mismatches": [],
+    "observed_speed_mm_s": [
+      {
+        "first": true,
+        "role": "Support",
+        "min": 20.0,
+        "max": 20.0
+      },
+      {
+        "first": true,
+        "role": "Brim",
+        "min": 20.0,
+        "max": 20.0
+      },
+      {
+        "first": true,
+        "role": "Outer wall",
+        "min": 20.0,
+        "max": 20.0
+      },
+      {
+        "first": true,
+        "role": "Inner wall",
+        "min": 20.0,
+        "max": 20.0
+      },
+      {
+        "first": false,
+        "role": "Inner wall",
+        "min": 10.0,
+        "max": 45.0
+      },
+      {
+        "first": false,
+        "role": "Outer wall",
+        "min": 11.0,
+        "max": 30.0
+      },
+      {
+        "first": false,
+        "role": "Support",
+        "min": 150.0,
+        "max": 150.0
+      },
+      {
+        "first": false,
+        "role": "Top surface",
+        "min": 30.0,
+        "max": 30.0
+      },
+      {
+        "first": false,
+        "role": "Gap infill",
+        "min": 25.0,
+        "max": 25.0
+      },
+      {
+        "first": false,
+        "role": "Support interface",
+        "min": 80.0,
+        "max": 80.0
+      },
+      {
+        "first": false,
+        "role": "Support transition",
+        "min": 20.0,
+        "max": 20.0
+      },
+      {
+        "first": false,
+        "role": "Overhang wall",
+        "min": 20.0,
+        "max": 25.0
+      },
+      {
+        "first": false,
+        "role": "Internal solid infill",
+        "min": 50.0,
+        "max": 50.0
+      },
+      {
+        "first": false,
+        "role": "Bridge",
+        "min": 20.0,
+        "max": 20.0
+      }
+    ],
+    "status": "EXPERIMENTAL COM SUPORTES: inspecao humana pendente"
+  },
+  {
+    "experiment": "T60_M72_invertido_sem_suporte",
+    "execution": {
+      "variant": "T60_M72",
+      "orientation": "invertido",
+      "experiment": "sem_suporte",
+      "command": [
+        "~/bin/creality-print",
+        "--cli",
+        "--slice",
+        "0",
+        "--load-settings",
+        "~/Minidrone57/CAD/V2D/20261201_161059/Slice/Perfis/Machine.json;~/Minidrone57/CAD/V2D/20261201_161059/Slice/Perfis/Minidrone57.json",
+        "--load-filaments",
+        "~/Minidrone57/CAD/V2D/20261201_161059/Slice/Perfis/Minidrone57_ABS_filamento.json",
+        "--need-gcode-file",
+        "--need-business-report",
+        "--outputdir",
+        "~/Minidrone57/CAD/V2D/20261201_161059/Slice/T60_M72_invertido_sem_suporte",
+        "--debug",
+        "3",
+        "--logfile",
+        "~/Minidrone57/CAD/V2D/20261201_161059/Slice/T60_M72_invertido_sem_suporte/debug.log",
+        "--datadir",
+        "~/Minidrone57/CAD/V2D/20261201_161059/Slice/T60_M72_invertido_sem_suporte/cli-datadir",
+        "~/Minidrone57/CAD/V2D/20261201_161059/STL/MD57_V2D_T60_M72_invertido.stl"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "timeout_seconds": 900,
+      "duration_s": 3.7071831739995105,
+      "user_cpu_s": 8.15257,
+      "system_cpu_s": 1.997246,
+      "max_rss_kib": 202236,
+      "business_report": false
+    },
+    "total_mass_g_from_gcode": 9.5,
+    "filament_mm": 3796.62,
+    "estimated_time": "1h 41m 47s",
+    "layer_changes": 165,
+    "header_layers": 165,
+    "configured_layer_height": "0.16",
+    "z_max_deposited": 26.44,
+    "mass_estimate_by_deposition_role_g": {
+      "adhesion": 1.13005736037619,
+      "part": 8.367170144496106
+    },
+    "mass_estimate_method": "Soma E positivo em movimentos de deposição XY/arcos, excluindo retração pura; área de filamento 1.75 e densidade1.04. Não é pesagem ou estatística business.",
+    "business_report_exists": false,
+    "slice_warnings": [
+      "It seems object MD57_V2D_T60_M72_invertido.stl has floating regions. Please re-orient the object or enable support generation."
+    ],
+    "machine": "Creality K1C 0.4 nozzle",
+    "bed_type": "Cool Plate",
+    "temperature_commands": [
+      "M104 S250",
+      "M140 S100",
+      "START_PRINT EXTRUDER_TEMP=250 BED_TEMP=105"
+    ],
+    "fan_first_5_layers_zero": true,
+    "explicit_motion_bbox": {
+      "min": [
+        37.466,
+        37.466,
+        0.2
+      ],
+      "max": [
+        182.535,
+        182.533,
+        26.84
+      ]
+    },
+    "motion_inside_machine": true,
+    "validity_checks_enabled": true,
+    "mismatches": [],
+    "observed_speed_mm_s": [
+      {
+        "first": true,
+        "role": "Brim",
+        "min": 20.0,
+        "max": 20.0
+      },
+      {
+        "first": true,
+        "role": "Outer wall",
+        "min": 20.0,
+        "max": 20.0
+      },
+      {
+        "first": false,
+        "role": "Outer wall",
+        "min": 11.0,
+        "max": 30.0
+      },
+      {
+        "first": false,
+        "role": "Inner wall",
+        "min": 10.0,
+        "max": 45.0
+      },
+      {
+        "first": false,
+        "role": "Overhang wall",
+        "min": 16.0,
+        "max": 25.0
+      },
+      {
+        "first": false,
+        "role": "Bridge",
+        "min": 20.0,
+        "max": 20.0
+      },
+      {
+        "first": false,
+        "role": "Internal solid infill",
+        "min": 20.0,
+        "max": 50.0
+      },
+      {
+        "first": false,
+        "role": "Top surface",
+        "min": 30.0,
+        "max": 30.0
+      },
+      {
+        "first": false,
+        "role": "Gap infill",
+        "min": 25.0,
+        "max": 25.0
+      }
+    ],
+    "status": "REPROVADO SEM SUPORTES: regioes flutuantes"
+  },
+  {
+    "experiment": "T60_M72_invertido_suporte45",
+    "execution": {
+      "variant": "T60_M72",
+      "orientation": "invertido",
+      "experiment": "suporte45",
+      "command": [
+        "~/bin/creality-print",
+        "--cli",
+        "--slice",
+        "0",
+        "--load-settings",
+        "~/Minidrone57/CAD/V2D/20261201_161059/Slice/Perfis/Machine.json;~/Minidrone57/CAD/V2D/20261201_161059/Slice/Perfis/Minidrone57_suportes45.json",
+        "--load-filaments",
+        "~/Minidrone57/CAD/V2D/20261201_161059/Slice/Perfis/Minidrone57_ABS_filamento.json",
+        "--need-gcode-file",
+        "--need-business-report",
+        "--outputdir",
+        "~/Minidrone57/CAD/V2D/20261201_161059/Slice/T60_M72_invertido_suporte45",
+        "--debug",
+        "3",
+        "--logfile",
+        "~/Minidrone57/CAD/V2D/20261201_161059/Slice/T60_M72_invertido_suporte45/debug.log",
+        "--datadir",
+        "~/Minidrone57/CAD/V2D/20261201_161059/Slice/T60_M72_invertido_suporte45/cli-datadir",
+        "~/Minidrone57/CAD/V2D/20261201_161059/STL/MD57_V2D_T60_M72_invertido.stl"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "timeout_seconds": 900,
+      "duration_s": 4.396971168999698,
+      "user_cpu_s": 8.363498,
+      "system_cpu_s": 3.843737,
+      "max_rss_kib": 235760,
+      "business_report": false
+    },
+    "total_mass_g_from_gcode": 14.97,
+    "filament_mm": 5983.73,
+    "estimated_time": "2h 9m 11s",
+    "layer_changes": 293,
+    "header_layers": 293,
+    "configured_layer_height": "0.16",
+    "z_max_deposited": 26.44,
+    "mass_estimate_by_deposition_role_g": {
+      "support": 5.617335933387218,
+      "adhesion": 0.9837563827869841,
+      "part": 8.367170144496106
+    },
+    "mass_estimate_method": "Soma E positivo em movimentos de deposição XY/arcos, excluindo retração pura; área de filamento 1.75 e densidade1.04. Não é pesagem ou estatística business.",
+    "business_report_exists": false,
+    "slice_warnings": [],
+    "machine": "Creality K1C 0.4 nozzle",
+    "bed_type": "Cool Plate",
+    "temperature_commands": [
+      "M104 S250",
+      "M140 S100",
+      "START_PRINT EXTRUDER_TEMP=250 BED_TEMP=105"
+    ],
+    "fan_first_5_layers_zero": true,
+    "explicit_motion_bbox": {
+      "min": [
+        37.466,
+        37.466,
+        0.2
+      ],
+      "max": [
+        182.535,
+        182.533,
+        26.84
+      ]
+    },
+    "motion_inside_machine": true,
+    "validity_checks_enabled": true,
+    "mismatches": [],
+    "observed_speed_mm_s": [
+      {
+        "first": true,
+        "role": "Support",
+        "min": 20.0,
+        "max": 20.0
+      },
+      {
+        "first": true,
+        "role": "Brim",
+        "min": 20.0,
+        "max": 20.0
+      },
+      {
+        "first": true,
+        "role": "Outer wall",
+        "min": 20.0,
+        "max": 20.0
+      },
+      {
+        "first": false,
+        "role": "Outer wall",
+        "min": 11.0,
+        "max": 30.0
+      },
+      {
+        "first": false,
+        "role": "Inner wall",
+        "min": 10.0,
+        "max": 45.0
+      },
+      {
+        "first": false,
+        "role": "Support",
+        "min": 93.26666666666667,
+        "max": 150.0
+      },
+      {
+        "first": false,
+        "role": "Support transition",
+        "min": 20.0,
+        "max": 20.0
+      },
+      {
+        "first": false,
+        "role": "Support interface",
+        "min": 80.0,
+        "max": 80.0
+      },
+      {
+        "first": false,
+        "role": "Overhang wall",
+        "min": 16.0,
+        "max": 25.0
+      },
+      {
+        "first": false,
+        "role": "Bridge",
+        "min": 20.0,
+        "max": 20.0
+      },
+      {
+        "first": false,
+        "role": "Internal solid infill",
+        "min": 50.0,
+        "max": 50.0
+      },
+      {
+        "first": false,
+        "role": "Top surface",
+        "min": 30.0,
+        "max": 30.0
+      },
+      {
+        "first": false,
+        "role": "Gap infill",
+        "min": 25.0,
+        "max": 25.0
+      }
+    ],
+    "status": "EXPERIMENTAL COM SUPORTES: inspecao humana pendente"
+  },
+  {
+    "experiment": "T60_M72_voo_sem_suporte",
+    "execution": {
+      "variant": "T60_M72",
+      "orientation": "voo",
+      "experiment": "sem_suporte",
+      "command": [
+        "~/bin/creality-print",
+        "--cli",
+        "--slice",
+        "0",
+        "--load-settings",
+        "~/Minidrone57/CAD/V2D/20261201_161059/Slice/Perfis/Machine.json;~/Minidrone57/CAD/V2D/20261201_161059/Slice/Perfis/Minidrone57.json",
+        "--load-filaments",
+        "~/Minidrone57/CAD/V2D/20261201_161059/Slice/Perfis/Minidrone57_ABS_filamento.json",
+        "--need-gcode-file",
+        "--need-business-report",
+        "--outputdir",
+        "~/Minidrone57/CAD/V2D/20261201_161059/Slice/T60_M72_voo_sem_suporte",
+        "--debug",
+        "3",
+        "--logfile",
+        "~/Minidrone57/CAD/V2D/20261201_161059/Slice/T60_M72_voo_sem_suporte/debug.log",
+        "--datadir",
+        "~/Minidrone57/CAD/V2D/20261201_161059/Slice/T60_M72_voo_sem_suporte/cli-datadir",
+        "~/Minidrone57/CAD/V2D/20261201_161059/STL/MD57_V2D_T60_M72.stl"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "timeout_seconds": 900,
+      "duration_s": 3.7384626550001485,
+      "user_cpu_s": 8.240401,
+      "system_cpu_s": 2.350575,
+      "max_rss_kib": 208388,
+      "business_report": false
+    },
+    "total_mass_g_from_gcode": 8.75,
+    "filament_mm": 3497.04,
+    "estimated_time": "1h 34m 25s",
+    "layer_changes": 165,
+    "header_layers": 165,
+    "configured_layer_height": "0.16",
+    "z_max_deposited": 26.44,
+    "mass_estimate_by_deposition_role_g": {
+      "adhesion": 0.3409101405111369,
+      "part": 8.406913917699914
+    },
+    "mass_estimate_method": "Soma E positivo em movimentos de deposição XY/arcos, excluindo retração pura; área de filamento 1.75 e densidade1.04. Não é pesagem ou estatística business.",
+    "business_report_exists": false,
+    "slice_warnings": [
+      "It seems object MD57_V2D_T60_M72.stl has floating regions. Please re-orient the object or enable support generation."
+    ],
+    "machine": "Creality K1C 0.4 nozzle",
+    "bed_type": "Cool Plate",
+    "temperature_commands": [
+      "M104 S250",
+      "M140 S100",
+      "START_PRINT EXTRUDER_TEMP=250 BED_TEMP=105"
+    ],
+    "fan_first_5_layers_zero": true,
+    "explicit_motion_bbox": {
+      "min": [
+        45.40843075162964,
+        45.41181522285189,
+        0.2
+      ],
+      "max": [
+        174.59004552923426,
+        174.58912787334594,
+        26.84
+      ]
+    },
+    "motion_inside_machine": true,
+    "validity_checks_enabled": true,
+    "mismatches": [],
+    "observed_speed_mm_s": [
+      {
+        "first": true,
+        "role": "Brim",
+        "min": 20.0,
+        "max": 20.0
+      },
+      {
+        "first": true,
+        "role": "Outer wall",
+        "min": 20.0,
+        "max": 20.0
+      },
+      {
+        "first": true,
+        "role": "Inner wall",
+        "min": 20.0,
+        "max": 20.0
+      },
+      {
+        "first": false,
+        "role": "Inner wall",
+        "min": 10.0,
+        "max": 45.0
+      },
+      {
+        "first": false,
+        "role": "Outer wall",
+        "min": 10.0,
+        "max": 30.0
+      },
+      {
+        "first": false,
+        "role": "Top surface",
+        "min": 30.0,
+        "max": 30.0
+      },
+      {
+        "first": false,
+        "role": "Gap infill",
+        "min": 25.0,
+        "max": 25.0
+      },
+      {
+        "first": false,
+        "role": "Overhang wall",
+        "min": 20.0,
+        "max": 25.0
+      },
+      {
+        "first": false,
+        "role": "Internal solid infill",
+        "min": 20.0,
+        "max": 50.0
+      },
+      {
+        "first": false,
+        "role": "Bridge",
+        "min": 20.0,
+        "max": 20.0
+      }
+    ],
+    "status": "REPROVADO SEM SUPORTES: regioes flutuantes"
+  },
+  {
+    "experiment": "T60_M72_voo_suporte45",
+    "execution": {
+      "variant": "T60_M72",
+      "orientation": "voo",
+      "experiment": "suporte45",
+      "command": [
+        "~/bin/creality-print",
+        "--cli",
+        "--slice",
+        "0",
+        "--load-settings",
+        "~/Minidrone57/CAD/V2D/20261201_161059/Slice/Perfis/Machine.json;~/Minidrone57/CAD/V2D/20261201_161059/Slice/Perfis/Minidrone57_suportes45.json",
+        "--load-filaments",
+        "~/Minidrone57/CAD/V2D/20261201_161059/Slice/Perfis/Minidrone57_ABS_filamento.json",
+        "--need-gcode-file",
+        "--need-business-report",
+        "--outputdir",
+        "~/Minidrone57/CAD/V2D/20261201_161059/Slice/T60_M72_voo_suporte45",
+        "--debug",
+        "3",
+        "--logfile",
+        "~/Minidrone57/CAD/V2D/20261201_161059/Slice/T60_M72_voo_suporte45/debug.log",
+        "--datadir",
+        "~/Minidrone57/CAD/V2D/20261201_161059/Slice/T60_M72_voo_suporte45/cli-datadir",
+        "~/Minidrone57/CAD/V2D/20261201_161059/STL/MD57_V2D_T60_M72.stl"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "timeout_seconds": 900,
+      "duration_s": 5.31934146399999,
+      "user_cpu_s": 10.585619,
+      "system_cpu_s": 2.9932090000000002,
+      "max_rss_kib": 261380,
+      "business_report": false
+    },
+    "total_mass_g_from_gcode": 32.73,
+    "filament_mm": 13085.05,
+    "estimated_time": "3h 11m 9s",
+    "layer_changes": 279,
+    "header_layers": 279,
+    "configured_layer_height": "0.16",
+    "z_max_deposited": 26.44,
+    "mass_estimate_by_deposition_role_g": {
+      "support": 24.149911370516662,
+      "adhesion": 0.17533243157039438,
+      "part": 8.4069109159081
+    },
+    "mass_estimate_method": "Soma E positivo em movimentos de deposição XY/arcos, excluindo retração pura; área de filamento 1.75 e densidade1.04. Não é pesagem ou estatística business.",
+    "business_report_exists": false,
+    "slice_warnings": [],
+    "machine": "Creality K1C 0.4 nozzle",
+    "bed_type": "Cool Plate",
+    "temperature_commands": [
+      "M104 S250",
+      "M140 S100",
+      "START_PRINT EXTRUDER_TEMP=250 BED_TEMP=105"
+    ],
+    "fan_first_5_layers_zero": true,
+    "explicit_motion_bbox": {
+      "min": [
+        42.107,
+        42.107,
+        0.2
+      ],
+      "max": [
+        177.893,
+        177.893,
+        26.84
+      ]
+    },
+    "motion_inside_machine": true,
+    "validity_checks_enabled": true,
+    "mismatches": [],
+    "observed_speed_mm_s": [
+      {
+        "first": true,
+        "role": "Support",
+        "min": 20.0,
+        "max": 20.0
+      },
+      {
+        "first": true,
+        "role": "Brim",
+        "min": 20.0,
+        "max": 20.0
+      },
+      {
+        "first": true,
+        "role": "Outer wall",
+        "min": 20.0,
+        "max": 20.0
+      },
+      {
+        "first": true,
+        "role": "Inner wall",
+        "min": 20.0,
+        "max": 20.0
+      },
+      {
+        "first": false,
+        "role": "Inner wall",
+        "min": 10.0,
+        "max": 45.0
+      },
+      {
+        "first": false,
+        "role": "Outer wall",
+        "min": 10.0,
+        "max": 30.0
+      },
+      {
+        "first": false,
+        "role": "Support",
+        "min": 150.0,
+        "max": 150.0
+      },
+      {
+        "first": false,
+        "role": "Top surface",
+        "min": 30.0,
+        "max": 30.0
+      },
+      {
+        "first": false,
+        "role": "Gap infill",
+        "min": 25.0,
+        "max": 25.0
+      },
+      {
+        "first": false,
+        "role": "Support interface",
+        "min": 80.0,
+        "max": 80.0
+      },
+      {
+        "first": false,
+        "role": "Support transition",
+        "min": 20.0,
+        "max": 20.0
+      },
+      {
+        "first": false,
+        "role": "Overhang wall",
+        "min": 20.0,
+        "max": 25.0
+      },
+      {
+        "first": false,
+        "role": "Internal solid infill",
+        "min": 50.0,
+        "max": 50.0
+      },
+      {
+        "first": false,
+        "role": "Bridge",
+        "min": 20.0,
+        "max": 20.0
+      }
+    ],
+    "status": "EXPERIMENTAL COM SUPORTES: inspecao humana pendente"
+  }
+]

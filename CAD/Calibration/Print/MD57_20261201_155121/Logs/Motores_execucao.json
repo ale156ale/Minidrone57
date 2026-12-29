@@ -1,0 +1,44 @@
+{
+  "command": [
+    "~/bin/creality-print",
+    "--cli",
+    "--slice",
+    "0",
+    "--load-settings",
+    "~/PrintCraft/Testes/MD57_20261201_155121/Perfis/Machine.json;~/PrintCraft/Testes/MD57_20261201_155121/Perfis/Minidrone57.json",
+    "--load-filaments",
+    "~/PrintCraft/Testes/MD57_20261201_155121/Perfis/Minidrone57_ABS_filamento.json",
+    "--need-gcode-file",
+    "--need-business-report",
+    "--outputdir",
+    "~/PrintCraft/Testes/MD57_20261201_155121/Motores",
+    "--debug",
+    "4",
+    "--logfile",
+    "~/PrintCraft/Testes/MD57_20261201_155121/Logs/Motores_debug.log",
+    "--datadir",
+    "~/PrintCraft/Testes/MD57_20261201_155121/Logs/cli-datadir",
+    "~/PrintCraft/Testes/MD57_20261201_155121/Entrada/MD57_Calibracao_Motores.stl"
+  ],
+  "command_shell": "~/bin/creality-print --cli --slice 0 --load-settings '~/PrintCraft/Testes/MD57_20261201_155121/Perfis/Machine.json;~/PrintCraft/Testes/MD57_20261201_155121/Perfis/Minidrone57.json' --load-filaments ~/PrintCraft/Testes/MD57_20261201_155121/Perfis/Minidrone57_ABS_filamento.json --need-gcode-file --need-business-report --outputdir ~/PrintCraft/Testes/MD57_20261201_155121/Motores --debug 4 --logfile ~/PrintCraft/Testes/MD57_20261201_155121/Logs/Motores_debug.log --datadir ~/PrintCraft/Testes/MD57_20261201_155121/Logs/cli-datadir ~/PrintCraft/Testes/MD57_20261201_155121/Entrada/MD57_Calibracao_Motores.stl",
+  "started": "2026-12-01T15:52:49.281252-05:00",
+  "exit_code": 0,
+  "timeout": false,
+  "timeout_seconds": 900,
+  "duration_seconds": 1.7166210830000637,
+  "user_cpu_seconds": 2.221186,
+  "system_cpu_seconds": 1.203794,
+  "max_rss_kib": 120376,
+  "major_page_faults": 318,
+  "voluntary_context_switches": 1161,
+  "output_files": [
+    {
+      "path": "Motores/plate_1.gcode",
+      "bytes": 1313361
+    },
+    {
+      "path": "Motores/result.json",
+      "bytes": 337
+    }
+  ]
+}

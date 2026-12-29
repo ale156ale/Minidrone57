@@ -1,0 +1,71 @@
+{
+  "parameters": {
+    "wheelbase": "95 mm",
+    "motor_r": "wheelbase/2",
+    "a": "motor_r/sqrt(2)",
+    "prop_d": "57 mm",
+    "ring_id": "61 mm",
+    "ring_od": "63.4 mm",
+    "ring_h": "5 mm",
+    "prop_plane": "24 mm",
+    "prop_axial_half": "0.7 mm",
+    "ring_z": "prop_plane-ring_h/2",
+    "motor_base": "3 mm",
+    "motor_length": "17 mm",
+    "motor_outer": "9.5 mm",
+    "motor_bore": "7.1 mm",
+    "motor_mount_h": "6 mm",
+    "foot_wire_bore": "5.5 mm",
+    "wire_exit": "3 mm",
+    "wire_z": "1 mm",
+    "wire_h": "3.5 mm",
+    "tip_z": "3.5 mm",
+    "drop": "17 mm",
+    "root_z": "tip_z+drop",
+    "fc_size": "34 mm",
+    "fc_opening": "20 mm",
+    "fc_t": "1.6 mm",
+    "fc_pitch": "25.5 mm",
+    "fc_hole": "3 mm",
+    "fc_boss_d": "6.5 mm",
+    "fc_boss_h": "3.5 mm",
+    "root_u": "fc_size/sqrt(2)",
+    "span": "motor_r-root_u",
+    "slope": "atan(drop/span)",
+    "arm_w": "5 mm",
+    "arm_t": "2.4 mm",
+    "root_w": "8 mm",
+    "root_inset": "3 mm",
+    "root_overlap": "0.8 mm",
+    "taper_end": "30 mm",
+    "tie_d": "2.4 mm",
+    "tie_v": "5 mm",
+    "tie_ring_r": "(ring_id+ring_od)/4",
+    "tie_u": "motor_r-sqrt(tie_ring_r^2-tie_v^2)",
+    "tie_z": "ring_z+0.2 mm"
+  },
+  "status": "NOMINAIS ou HIPOTESES; nenhum resultado f\u00edsico fornecido",
+  "Z": {
+    "ground": 0,
+    "motor_base": 3,
+    "motor_top_assumed": 20,
+    "arm_tip_mid": 3.5,
+    "arm_root_mid": 20.5,
+    "FC_platform": [
+      19.7,
+      21.3
+    ],
+    "FC_mount_under": 16.2,
+    "prop_envelope_assumed": [
+      23.3,
+      24.7
+    ],
+    "ring": [
+      21.5,
+      26.5
+    ]
+  },
+  "expected_root_volume": 72.96,
+  "expected_arm_volume": 432.593225820308,
+  "FC_mounting": "inferior; necess\u00e1ria revis\u00e3o com FC e bateria reais"
+}

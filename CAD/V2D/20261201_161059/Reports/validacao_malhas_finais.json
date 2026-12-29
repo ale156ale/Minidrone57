@@ -1,0 +1,146 @@
+[
+  {
+    "path": "STL/MD57_V2D_A60_M72.stl",
+    "triangles": 52672,
+    "mesh_volume_mm3": 8847.422453204437,
+    "CAD_volume_mm3": 8851.781090599668,
+    "volume_error_pct": -0.049240230306413224,
+    "nonmanifold_or_boundary_edges": 0,
+    "inconsistent_orientation_edges": 0,
+    "degenerate_triangles": 0,
+    "components": 1,
+    "euler_characteristic": -40,
+    "bbox": {
+      "min": [
+        -64.78646850585938,
+        -64.78646850585938,
+        0.0
+      ],
+      "max": [
+        64.78646850585938,
+        64.78756713867188,
+        26.5
+      ]
+    }
+  },
+  {
+    "path": "STL/MD57_V2D_A60_M72_invertido.stl",
+    "triangles": 52672,
+    "mesh_volume_mm3": 8847.422469572111,
+    "CAD_volume_mm3": 8851.781090599668,
+    "volume_error_pct": -0.04924004539815785,
+    "nonmanifold_or_boundary_edges": 0,
+    "inconsistent_orientation_edges": 0,
+    "degenerate_triangles": 0,
+    "components": 1,
+    "euler_characteristic": -40,
+    "bbox": {
+      "min": [
+        -64.78646850585938,
+        -64.78756713867188,
+        0.0
+      ],
+      "max": [
+        64.78646850585938,
+        64.78646850585938,
+        26.5
+      ]
+    }
+  },
+  {
+    "path": "STL/MD57_V2D_L60_M72.stl",
+    "triangles": 52038,
+    "mesh_volume_mm3": 8611.473237976583,
+    "CAD_volume_mm3": 8615.82662294493,
+    "volume_error_pct": -0.05052776894038935,
+    "nonmanifold_or_boundary_edges": 0,
+    "inconsistent_orientation_edges": 0,
+    "degenerate_triangles": 0,
+    "components": 1,
+    "euler_characteristic": -40,
+    "bbox": {
+      "min": [
+        -64.78646850585938,
+        -64.78646850585938,
+        0.0
+      ],
+      "max": [
+        64.78646850585938,
+        64.78756713867188,
+        26.5
+      ]
+    }
+  },
+  {
+    "path": "STL/MD57_V2D_L60_M72_invertido.stl",
+    "triangles": 52038,
+    "mesh_volume_mm3": 8611.473250666542,
+    "CAD_volume_mm3": 8615.82662294493,
+    "volume_error_pct": -0.050527621653773114,
+    "nonmanifold_or_boundary_edges": 0,
+    "inconsistent_orientation_edges": 0,
+    "degenerate_triangles": 0,
+    "components": 1,
+    "euler_characteristic": -40,
+    "bbox": {
+      "min": [
+        -64.78646850585938,
+        -64.78756713867188,
+        0.0
+      ],
+      "max": [
+        64.78646850585938,
+        64.78646850585938,
+        26.5
+      ]
+    }
+  },
+  {
+    "path": "STL/MD57_V2D_T60_M72.stl",
+    "triangles": 64348,
+    "mesh_volume_mm3": 8700.989159917208,
+    "CAD_volume_mm3": 8704.914730132723,
+    "volume_error_pct": -0.045096021468493674,
+    "nonmanifold_or_boundary_edges": 0,
+    "inconsistent_orientation_edges": 0,
+    "degenerate_triangles": 0,
+    "components": 1,
+    "euler_characteristic": -64,
+    "bbox": {
+      "min": [
+        -64.78646850585938,
+        -64.78646850585938,
+        0.0
+      ],
+      "max": [
+        64.78646850585938,
+        64.78756713867188,
+        26.5
+      ]
+    }
+  },
+  {
+    "path": "STL/MD57_V2D_T60_M72_invertido.stl",
+    "triangles": 64348,
+    "mesh_volume_mm3": 8700.989166941354,
+    "CAD_volume_mm3": 8704.914730132723,
+    "volume_error_pct": -0.0450959407767737,
+    "nonmanifold_or_boundary_edges": 0,
+    "inconsistent_orientation_edges": 0,
+    "degenerate_triangles": 0,
+    "components": 1,
+    "euler_characteristic": -64,
+    "bbox": {
+      "min": [
+        -64.78646850585938,
+        -64.78756713867188,
+        0.0
+      ],
+      "max": [
+        64.78646850585938,
+        64.78646850585938,
+        26.5
+      ]
+    }
+  }
+]

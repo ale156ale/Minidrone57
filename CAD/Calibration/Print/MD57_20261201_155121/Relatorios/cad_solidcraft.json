@@ -1,0 +1,33 @@
+{
+  "method": "Transcrição das medidas retornadas pelo SolidCraft MCP nesta execução; abertura das cópias nativas com read_only=true; sem salvar.",
+  "units": "mm",
+  "stl_requested_chord_mm": 0.02,
+  "Motores": {
+    "features": 61,
+    "open_errors": 0,
+    "closed": true,
+    "bodies": 1,
+    "shells": 1,
+    "volume_mm3": 1153.5421810114753,
+    "mass_abs_g": 1.1996838682519344,
+    "bbox_mm": [
+      53.5,
+      12.75,
+      6
+    ]
+  },
+  "FC": {
+    "features": 73,
+    "open_errors": 0,
+    "closed": true,
+    "bodies": 1,
+    "shells": 1,
+    "volume_mm3": 1353.3573284819163,
+    "mass_abs_g": 1.407491621621193,
+    "bbox_mm": [
+      42,
+      15,
+      5.1
+    ]
+  }
+}

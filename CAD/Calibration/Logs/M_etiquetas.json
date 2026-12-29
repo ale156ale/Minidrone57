@@ -1,0 +1,765 @@
+[
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "label_y",
+      "expression": "4.95 mm"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "4*stroke",
+      "width": "1*stroke",
+      "height": "label_h",
+      "corner": [
+        "-2*pitch + -5.5*stroke",
+        "label_y + 6*stroke",
+        "tab_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "Motores"
+      ],
+      "name": "Etiqueta_M1_7.0_segmento1"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "1*stroke",
+      "width": "4*stroke",
+      "height": "label_h",
+      "corner": [
+        "-2*pitch + -2.5*stroke",
+        "label_y + 3*stroke",
+        "tab_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "Motores"
+      ],
+      "name": "Etiqueta_M1_7.0_segmento2"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "1*stroke",
+      "width": "4*stroke",
+      "height": "label_h",
+      "corner": [
+        "-2*pitch + -2.5*stroke",
+        "label_y + 0*stroke",
+        "tab_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "Motores"
+      ],
+      "name": "Etiqueta_M1_7.0_segmento3"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "4*stroke",
+      "width": "1*stroke",
+      "height": "label_h",
+      "corner": [
+        "-2*pitch + 1.5*stroke",
+        "label_y + 6*stroke",
+        "tab_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "Motores"
+      ],
+      "name": "Etiqueta_M1_7.0_segmento4"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "1*stroke",
+      "width": "4*stroke",
+      "height": "label_h",
+      "corner": [
+        "-2*pitch + 4.5*stroke",
+        "label_y + 3*stroke",
+        "tab_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "Motores"
+      ],
+      "name": "Etiqueta_M1_7.0_segmento5"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "1*stroke",
+      "width": "4*stroke",
+      "height": "label_h",
+      "corner": [
+        "-2*pitch + 4.5*stroke",
+        "label_y + 0*stroke",
+        "tab_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "Motores"
+      ],
+      "name": "Etiqueta_M1_7.0_segmento6"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "4*stroke",
+      "width": "1*stroke",
+      "height": "label_h",
+      "corner": [
+        "-2*pitch + 1.5*stroke",
+        "label_y + 0*stroke",
+        "tab_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "Motores"
+      ],
+      "name": "Etiqueta_M1_7.0_segmento7"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "1*stroke",
+      "width": "4*stroke",
+      "height": "label_h",
+      "corner": [
+        "-2*pitch + 1.5*stroke",
+        "label_y + 0*stroke",
+        "tab_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "Motores"
+      ],
+      "name": "Etiqueta_M1_7.0_segmento8"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "1*stroke",
+      "width": "4*stroke",
+      "height": "label_h",
+      "corner": [
+        "-2*pitch + 1.5*stroke",
+        "label_y + 3*stroke",
+        "tab_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "Motores"
+      ],
+      "name": "Etiqueta_M1_7.0_segmento9"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "1*stroke",
+      "width": "1*stroke",
+      "height": "label_h",
+      "corner": [
+        "-2*pitch + -0.5*stroke",
+        "label_y + 0*stroke",
+        "tab_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "Motores"
+      ],
+      "name": "Etiqueta_M1_7.0_segmento10"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "4*stroke",
+      "width": "1*stroke",
+      "height": "label_h",
+      "corner": [
+        "-1*pitch + -5.5*stroke",
+        "label_y + 6*stroke",
+        "tab_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "Motores"
+      ],
+      "name": "Etiqueta_M2_7.1_segmento1"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "1*stroke",
+      "width": "4*stroke",
+      "height": "label_h",
+      "corner": [
+        "-1*pitch + -2.5*stroke",
+        "label_y + 3*stroke",
+        "tab_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "Motores"
+      ],
+      "name": "Etiqueta_M2_7.1_segmento2"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "1*stroke",
+      "width": "4*stroke",
+      "height": "label_h",
+      "corner": [
+        "-1*pitch + -2.5*stroke",
+        "label_y + 0*stroke",
+        "tab_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "Motores"
+      ],
+      "name": "Etiqueta_M2_7.1_segmento3"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "1*stroke",
+      "width": "4*stroke",
+      "height": "label_h",
+      "corner": [
+        "-1*pitch + 4.5*stroke",
+        "label_y + 3*stroke",
+        "tab_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "Motores"
+      ],
+      "name": "Etiqueta_M2_7.1_segmento4"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "1*stroke",
+      "width": "4*stroke",
+      "height": "label_h",
+      "corner": [
+        "-1*pitch + 4.5*stroke",
+        "label_y + 0*stroke",
+        "tab_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "Motores"
+      ],
+      "name": "Etiqueta_M2_7.1_segmento5"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "1*stroke",
+      "width": "1*stroke",
+      "height": "label_h",
+      "corner": [
+        "-1*pitch + -0.5*stroke",
+        "label_y + 0*stroke",
+        "tab_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "Motores"
+      ],
+      "name": "Etiqueta_M2_7.1_segmento6"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "4*stroke",
+      "width": "1*stroke",
+      "height": "label_h",
+      "corner": [
+        "0*pitch + -5.5*stroke",
+        "label_y + 6*stroke",
+        "tab_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "Motores"
+      ],
+      "name": "Etiqueta_M3_7.2_segmento1"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "1*stroke",
+      "width": "4*stroke",
+      "height": "label_h",
+      "corner": [
+        "0*pitch + -2.5*stroke",
+        "label_y + 3*stroke",
+        "tab_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "Motores"
+      ],
+      "name": "Etiqueta_M3_7.2_segmento2"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "1*stroke",
+      "width": "4*stroke",
+      "height": "label_h",
+      "corner": [
+        "0*pitch + -2.5*stroke",
+        "label_y + 0*stroke",
+        "tab_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "Motores"
+      ],
+      "name": "Etiqueta_M3_7.2_segmento3"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "4*stroke",
+      "width": "1*stroke",
+      "height": "label_h",
+      "corner": [
+        "0*pitch + 1.5*stroke",
+        "label_y + 6*stroke",
+        "tab_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "Motores"
+      ],
+      "name": "Etiqueta_M3_7.2_segmento4"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "1*stroke",
+      "width": "4*stroke",
+      "height": "label_h",
+      "corner": [
+        "0*pitch + 4.5*stroke",
+        "label_y + 3*stroke",
+        "tab_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "Motores"
+      ],
+      "name": "Etiqueta_M3_7.2_segmento5"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "4*stroke",
+      "width": "1*stroke",
+      "height": "label_h",
+      "corner": [
+        "0*pitch + 1.5*stroke",
+        "label_y + 0*stroke",
+        "tab_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "Motores"
+      ],
+      "name": "Etiqueta_M3_7.2_segmento6"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "1*stroke",
+      "width": "4*stroke",
+      "height": "label_h",
+      "corner": [
+        "0*pitch + 1.5*stroke",
+        "label_y + 0*stroke",
+        "tab_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "Motores"
+      ],
+      "name": "Etiqueta_M3_7.2_segmento7"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "4*stroke",
+      "width": "1*stroke",
+      "height": "label_h",
+      "corner": [
+        "0*pitch + 1.5*stroke",
+        "label_y + 3*stroke",
+        "tab_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "Motores"
+      ],
+      "name": "Etiqueta_M3_7.2_segmento8"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "1*stroke",
+      "width": "1*stroke",
+      "height": "label_h",
+      "corner": [
+        "0*pitch + -0.5*stroke",
+        "label_y + 0*stroke",
+        "tab_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "Motores"
+      ],
+      "name": "Etiqueta_M3_7.2_segmento9"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "4*stroke",
+      "width": "1*stroke",
+      "height": "label_h",
+      "corner": [
+        "1*pitch + -5.5*stroke",
+        "label_y + 6*stroke",
+        "tab_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "Motores"
+      ],
+      "name": "Etiqueta_M4_7.3_segmento1"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "1*stroke",
+      "width": "4*stroke",
+      "height": "label_h",
+      "corner": [
+        "1*pitch + -2.5*stroke",
+        "label_y + 3*stroke",
+        "tab_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "Motores"
+      ],
+      "name": "Etiqueta_M4_7.3_segmento2"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "1*stroke",
+      "width": "4*stroke",
+      "height": "label_h",
+      "corner": [
+        "1*pitch + -2.5*stroke",
+        "label_y + 0*stroke",
+        "tab_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "Motores"
+      ],
+      "name": "Etiqueta_M4_7.3_segmento3"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "4*stroke",
+      "width": "1*stroke",
+      "height": "label_h",
+      "corner": [
+        "1*pitch + 1.5*stroke",
+        "label_y + 6*stroke",
+        "tab_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "Motores"
+      ],
+      "name": "Etiqueta_M4_7.3_segmento4"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "1*stroke",
+      "width": "4*stroke",
+      "height": "label_h",
+      "corner": [
+        "1*pitch + 4.5*stroke",
+        "label_y + 3*stroke",
+        "tab_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "Motores"
+      ],
+      "name": "Etiqueta_M4_7.3_segmento5"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "1*stroke",
+      "width": "4*stroke",
+      "height": "label_h",
+      "corner": [
+        "1*pitch + 4.5*stroke",
+        "label_y + 0*stroke",
+        "tab_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "Motores"
+      ],
+      "name": "Etiqueta_M4_7.3_segmento6"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "4*stroke",
+      "width": "1*stroke",
+      "height": "label_h",
+      "corner": [
+        "1*pitch + 1.5*stroke",
+        "label_y + 0*stroke",
+        "tab_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "Motores"
+      ],
+      "name": "Etiqueta_M4_7.3_segmento7"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "4*stroke",
+      "width": "1*stroke",
+      "height": "label_h",
+      "corner": [
+        "1*pitch + 1.5*stroke",
+        "label_y + 3*stroke",
+        "tab_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "Motores"
+      ],
+      "name": "Etiqueta_M4_7.3_segmento8"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "1*stroke",
+      "width": "1*stroke",
+      "height": "label_h",
+      "corner": [
+        "1*pitch + -0.5*stroke",
+        "label_y + 0*stroke",
+        "tab_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "Motores"
+      ],
+      "name": "Etiqueta_M4_7.3_segmento9"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "4*stroke",
+      "width": "1*stroke",
+      "height": "label_h",
+      "corner": [
+        "2*pitch + -5.5*stroke",
+        "label_y + 6*stroke",
+        "tab_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "Motores"
+      ],
+      "name": "Etiqueta_M5_7.4_segmento1"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "1*stroke",
+      "width": "4*stroke",
+      "height": "label_h",
+      "corner": [
+        "2*pitch + -2.5*stroke",
+        "label_y + 3*stroke",
+        "tab_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "Motores"
+      ],
+      "name": "Etiqueta_M5_7.4_segmento2"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "1*stroke",
+      "width": "4*stroke",
+      "height": "label_h",
+      "corner": [
+        "2*pitch + -2.5*stroke",
+        "label_y + 0*stroke",
+        "tab_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "Motores"
+      ],
+      "name": "Etiqueta_M5_7.4_segmento3"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "1*stroke",
+      "width": "4*stroke",
+      "height": "label_h",
+      "corner": [
+        "2*pitch + 4.5*stroke",
+        "label_y + 3*stroke",
+        "tab_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "Motores"
+      ],
+      "name": "Etiqueta_M5_7.4_segmento4"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "1*stroke",
+      "width": "4*stroke",
+      "height": "label_h",
+      "corner": [
+        "2*pitch + 4.5*stroke",
+        "label_y + 0*stroke",
+        "tab_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "Motores"
+      ],
+      "name": "Etiqueta_M5_7.4_segmento5"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "1*stroke",
+      "width": "4*stroke",
+      "height": "label_h",
+      "corner": [
+        "2*pitch + 1.5*stroke",
+        "label_y + 3*stroke",
+        "tab_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "Motores"
+      ],
+      "name": "Etiqueta_M5_7.4_segmento6"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "4*stroke",
+      "width": "1*stroke",
+      "height": "label_h",
+      "corner": [
+        "2*pitch + 1.5*stroke",
+        "label_y + 3*stroke",
+        "tab_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "Motores"
+      ],
+      "name": "Etiqueta_M5_7.4_segmento7"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "1*stroke",
+      "width": "1*stroke",
+      "height": "label_h",
+      "corner": [
+        "2*pitch + -0.5*stroke",
+        "label_y + 0*stroke",
+        "tab_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "Motores"
+      ],
+      "name": "Etiqueta_M5_7.4_segmento8"
+    }
+  }
+]

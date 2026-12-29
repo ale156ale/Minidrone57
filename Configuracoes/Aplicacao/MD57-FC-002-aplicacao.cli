@@ -1,0 +1,49 @@
+# MD57-FC-002 — aplicação seletiva, Betaflight 4.4.3
+# Não altera mixer, recursos, timers, DMA, sensores, orientação, CRSF ou receiver.
+# PWM permanece 480 Hz; PID loop mantém pid_process_denom=2.
+
+# Profile PID 1: baseline original com limite ANGLE reduzido; sem retuning numérico.
+profile 1
+set profile_name = MD57STB
+set level_limit = 30
+
+# Profile PID 2: reservado ao tuning; mantém ganhos/filtros originais.
+profile 2
+set profile_name = MD57EXP
+
+# Rate profile 1 — Actual Rates: centro 150/150/175 dps, máximos 300/300/350 dps.
+rateprofile 1
+set rateprofile_name = INDOOR
+set rates_type = ACTUAL
+set roll_rc_rate = 15
+set pitch_rc_rate = 15
+set yaw_rc_rate = 17
+set roll_expo = 30
+set pitch_expo = 30
+set yaw_expo = 30
+set roll_srate = 30
+set pitch_srate = 30
+set yaw_srate = 35
+set throttle_limit_type = SCALE
+set throttle_limit_percent = 85
+
+# Perfil NORMAL e EXPERIM permanecem com seus valores numéricos originais.
+rateprofile 2
+set rateprofile_name = NORMAL
+rateprofile 3
+set rateprofile_name = EXPERIM
+
+# Nome e OSD MAX7456; current oculto até confirmar sensor/calibração física.
+set craft_name = MD57
+set osd_craft_name_pos = 2048
+set osd_vbat_pos = 2060
+set osd_flymode_pos = 2080
+set osd_throttle_pos = 2100
+set osd_rssi_pos = 2112
+set osd_link_quality_pos = 2122
+set osd_current_pos = 234
+
+# Seleção operacional solicitada ao final.
+profile 1
+rateprofile 1
+save

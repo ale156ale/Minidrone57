@@ -1,0 +1,1926 @@
+{
+  "about": {
+    "design": "MD57_Calibracao_Motores",
+    "format": "solidcraft/76",
+    "replay": "solidcraft-cli eval script.json (timeline.add steps need a build that reads this design format)",
+    "version": "0.53.0"
+  },
+  "commands": [
+    {
+      "command": "material.create",
+      "params": {
+        "color": [
+          234,
+          158,
+          50
+        ],
+        "density_g_cm3": 1.04,
+        "name": "MD57_ABS_1p04",
+        "opacity": 1.0
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "9.5 mm",
+        "name": "motor_outer",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "6 mm",
+        "name": "motor_h",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "11 mm",
+        "name": "pitch",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "2.4 mm",
+        "name": "bridge_h",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "2.4 mm",
+        "name": "bridge_w",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "3 mm",
+        "name": "bridge_l",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "7 mm",
+        "name": "tab_w",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "3.8 mm",
+        "name": "tab_y",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "4.2 mm",
+        "name": "tab_d",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "1.6 mm",
+        "name": "tab_h",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "0.32 mm",
+        "name": "label_h",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "0.4 mm",
+        "name": "stroke",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "7.0 mm",
+        "name": "motor_bore_1",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "7.1 mm",
+        "name": "motor_bore_2",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "7.2 mm",
+        "name": "motor_bore_3",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "7.3 mm",
+        "name": "motor_bore_4",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "7.4 mm",
+        "name": "motor_bore_5",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "4.95 mm",
+        "name": "label_y",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            "-2*pitch",
+            0.0,
+            0.0
+          ],
+          "body_names": [
+            "Motores"
+          ],
+          "height": "motor_h",
+          "id": 1,
+          "name": "M1_Alojamento",
+          "operation": "new_body",
+          "param_names": [
+            "d1",
+            "d2"
+          ],
+          "radius": "(motor_outer) / 2",
+          "requested_body_names": [
+            "Motores"
+          ],
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            "-2*pitch",
+            0.0,
+            0.0
+          ],
+          "height": "motor_h",
+          "id": 2,
+          "name": "M1_Furo_passante",
+          "operation": "cut",
+          "param_names": [
+            "d3",
+            "d4"
+          ],
+          "participants": [
+            "Motores"
+          ],
+          "radius": "(motor_bore_1) / 2",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "centred": true,
+          "corner": [
+            "(-2*pitch+-1*pitch)/2",
+            0.0,
+            "bridge_h/2"
+          ],
+          "height": "bridge_h",
+          "id": 3,
+          "length": "bridge_l",
+          "name": "Ponte_M1_M2",
+          "operation": "join",
+          "param_names": [
+            "d5",
+            "d6",
+            "d7"
+          ],
+          "participants": [
+            "Motores"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "bridge_w"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            "-1*pitch",
+            0.0,
+            0.0
+          ],
+          "height": "motor_h",
+          "id": 4,
+          "name": "M2_Alojamento_instancia",
+          "operation": "join",
+          "param_names": [
+            "d8",
+            "d9"
+          ],
+          "participants": [
+            "Motores"
+          ],
+          "radius": "(motor_outer) / 2",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            "-1*pitch",
+            0.0,
+            0.0
+          ],
+          "height": "motor_h",
+          "id": 5,
+          "name": "M2_Furo_passante",
+          "operation": "cut",
+          "param_names": [
+            "d10",
+            "d11"
+          ],
+          "participants": [
+            "Motores"
+          ],
+          "radius": "(motor_bore_2) / 2",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "centred": true,
+          "corner": [
+            "(-1*pitch+0*pitch)/2",
+            0.0,
+            "bridge_h/2"
+          ],
+          "height": "bridge_h",
+          "id": 6,
+          "length": "bridge_l",
+          "name": "Ponte_M2_M3",
+          "operation": "join",
+          "param_names": [
+            "d12",
+            "d13",
+            "d14"
+          ],
+          "participants": [
+            "Motores"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "bridge_w"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            "0*pitch",
+            0.0,
+            0.0
+          ],
+          "height": "motor_h",
+          "id": 7,
+          "name": "M3_Alojamento_instancia",
+          "operation": "join",
+          "param_names": [
+            "d15",
+            "d16"
+          ],
+          "participants": [
+            "Motores"
+          ],
+          "radius": "(motor_outer) / 2",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            "0*pitch",
+            0.0,
+            0.0
+          ],
+          "height": "motor_h",
+          "id": 8,
+          "name": "M3_Furo_passante",
+          "operation": "cut",
+          "param_names": [
+            "d17",
+            "d18"
+          ],
+          "participants": [
+            "Motores"
+          ],
+          "radius": "(motor_bore_3) / 2",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "centred": true,
+          "corner": [
+            "(0*pitch+1*pitch)/2",
+            0.0,
+            "bridge_h/2"
+          ],
+          "height": "bridge_h",
+          "id": 9,
+          "length": "bridge_l",
+          "name": "Ponte_M3_M4",
+          "operation": "join",
+          "param_names": [
+            "d19",
+            "d20",
+            "d21"
+          ],
+          "participants": [
+            "Motores"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "bridge_w"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            "1*pitch",
+            0.0,
+            0.0
+          ],
+          "height": "motor_h",
+          "id": 10,
+          "name": "M4_Alojamento_instancia",
+          "operation": "join",
+          "param_names": [
+            "d22",
+            "d23"
+          ],
+          "participants": [
+            "Motores"
+          ],
+          "radius": "(motor_outer) / 2",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            "1*pitch",
+            0.0,
+            0.0
+          ],
+          "height": "motor_h",
+          "id": 11,
+          "name": "M4_Furo_passante",
+          "operation": "cut",
+          "param_names": [
+            "d24",
+            "d25"
+          ],
+          "participants": [
+            "Motores"
+          ],
+          "radius": "(motor_bore_4) / 2",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "centred": true,
+          "corner": [
+            "(1*pitch+2*pitch)/2",
+            0.0,
+            "bridge_h/2"
+          ],
+          "height": "bridge_h",
+          "id": 12,
+          "length": "bridge_l",
+          "name": "Ponte_M4_M5",
+          "operation": "join",
+          "param_names": [
+            "d26",
+            "d27",
+            "d28"
+          ],
+          "participants": [
+            "Motores"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "bridge_w"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            "2*pitch",
+            0.0,
+            0.0
+          ],
+          "height": "motor_h",
+          "id": 13,
+          "name": "M5_Alojamento_instancia",
+          "operation": "join",
+          "param_names": [
+            "d29",
+            "d30"
+          ],
+          "participants": [
+            "Motores"
+          ],
+          "radius": "(motor_outer) / 2",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            "2*pitch",
+            0.0,
+            0.0
+          ],
+          "height": "motor_h",
+          "id": 14,
+          "name": "M5_Furo_passante",
+          "operation": "cut",
+          "param_names": [
+            "d31",
+            "d32"
+          ],
+          "participants": [
+            "Motores"
+          ],
+          "radius": "(motor_bore_5) / 2",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "centred": true,
+          "corner": [
+            "-2*pitch",
+            "tab_y+tab_d/2",
+            "tab_h/2"
+          ],
+          "height": "tab_h",
+          "id": 15,
+          "length": "tab_w",
+          "name": "Aba_M1",
+          "operation": "join",
+          "param_names": [
+            "d33",
+            "d34",
+            "d35"
+          ],
+          "participants": [
+            "Motores"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "tab_d"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "centred": true,
+          "corner": [
+            "-1*pitch",
+            "tab_y+tab_d/2",
+            "tab_h/2"
+          ],
+          "height": "tab_h",
+          "id": 16,
+          "length": "tab_w",
+          "name": "Aba_M2",
+          "operation": "join",
+          "param_names": [
+            "d36",
+            "d37",
+            "d38"
+          ],
+          "participants": [
+            "Motores"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "tab_d"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "centred": true,
+          "corner": [
+            "0*pitch",
+            "tab_y+tab_d/2",
+            "tab_h/2"
+          ],
+          "height": "tab_h",
+          "id": 17,
+          "length": "tab_w",
+          "name": "Aba_M3",
+          "operation": "join",
+          "param_names": [
+            "d39",
+            "d40",
+            "d41"
+          ],
+          "participants": [
+            "Motores"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "tab_d"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "centred": true,
+          "corner": [
+            "1*pitch",
+            "tab_y+tab_d/2",
+            "tab_h/2"
+          ],
+          "height": "tab_h",
+          "id": 18,
+          "length": "tab_w",
+          "name": "Aba_M4",
+          "operation": "join",
+          "param_names": [
+            "d42",
+            "d43",
+            "d44"
+          ],
+          "participants": [
+            "Motores"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "tab_d"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "centred": true,
+          "corner": [
+            "2*pitch",
+            "tab_y+tab_d/2",
+            "tab_h/2"
+          ],
+          "height": "tab_h",
+          "id": 19,
+          "length": "tab_w",
+          "name": "Aba_M5",
+          "operation": "join",
+          "param_names": [
+            "d45",
+            "d46",
+            "d47"
+          ],
+          "participants": [
+            "Motores"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "tab_d"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "corner": [
+            "-2*pitch + -5.5*stroke",
+            "label_y + 6*stroke",
+            "tab_h"
+          ],
+          "height": "label_h",
+          "id": 20,
+          "length": "4*stroke",
+          "name": "Etiqueta_M1_7.0_segmento1",
+          "operation": "join",
+          "param_names": [
+            "d48",
+            "d49",
+            "d50"
+          ],
+          "participants": [
+            "Motores"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "1*stroke"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "corner": [
+            "-2*pitch + -2.5*stroke",
+            "label_y + 3*stroke",
+            "tab_h"
+          ],
+          "height": "label_h",
+          "id": 21,
+          "length": "1*stroke",
+          "name": "Etiqueta_M1_7.0_segmento2",
+          "operation": "join",
+          "param_names": [
+            "d51",
+            "d52",
+            "d53"
+          ],
+          "participants": [
+            "Motores"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "4*stroke"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "corner": [
+            "-2*pitch + -2.5*stroke",
+            "label_y + 0*stroke",
+            "tab_h"
+          ],
+          "height": "label_h",
+          "id": 22,
+          "length": "1*stroke",
+          "name": "Etiqueta_M1_7.0_segmento3",
+          "operation": "join",
+          "param_names": [
+            "d54",
+            "d55",
+            "d56"
+          ],
+          "participants": [
+            "Motores"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "4*stroke"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "corner": [
+            "-2*pitch + 1.5*stroke",
+            "label_y + 6*stroke",
+            "tab_h"
+          ],
+          "height": "label_h",
+          "id": 23,
+          "length": "4*stroke",
+          "name": "Etiqueta_M1_7.0_segmento4",
+          "operation": "join",
+          "param_names": [
+            "d57",
+            "d58",
+            "d59"
+          ],
+          "participants": [
+            "Motores"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "1*stroke"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "corner": [
+            "-2*pitch + 4.5*stroke",
+            "label_y + 3*stroke",
+            "tab_h"
+          ],
+          "height": "label_h",
+          "id": 24,
+          "length": "1*stroke",
+          "name": "Etiqueta_M1_7.0_segmento5",
+          "operation": "join",
+          "param_names": [
+            "d60",
+            "d61",
+            "d62"
+          ],
+          "participants": [
+            "Motores"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "4*stroke"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "corner": [
+            "-2*pitch + 4.5*stroke",
+            "label_y + 0*stroke",
+            "tab_h"
+          ],
+          "height": "label_h",
+          "id": 25,
+          "length": "1*stroke",
+          "name": "Etiqueta_M1_7.0_segmento6",
+          "operation": "join",
+          "param_names": [
+            "d63",
+            "d64",
+            "d65"
+          ],
+          "participants": [
+            "Motores"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "4*stroke"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "corner": [
+            "-2*pitch + 1.5*stroke",
+            "label_y + 0*stroke",
+            "tab_h"
+          ],
+          "height": "label_h",
+          "id": 26,
+          "length": "4*stroke",
+          "name": "Etiqueta_M1_7.0_segmento7",
+          "operation": "join",
+          "param_names": [
+            "d66",
+            "d67",
+            "d68"
+          ],
+          "participants": [
+            "Motores"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "1*stroke"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "corner": [
+            "-2*pitch + 1.5*stroke",
+            "label_y + 0*stroke",
+            "tab_h"
+          ],
+          "height": "label_h",
+          "id": 27,
+          "length": "1*stroke",
+          "name": "Etiqueta_M1_7.0_segmento8",
+          "operation": "join",
+          "param_names": [
+            "d69",
+            "d70",
+            "d71"
+          ],
+          "participants": [
+            "Motores"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "4*stroke"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "corner": [
+            "-2*pitch + 1.5*stroke",
+            "label_y + 3*stroke",
+            "tab_h"
+          ],
+          "height": "label_h",
+          "id": 28,
+          "length": "1*stroke",
+          "name": "Etiqueta_M1_7.0_segmento9",
+          "operation": "join",
+          "param_names": [
+            "d72",
+            "d73",
+            "d74"
+          ],
+          "participants": [
+            "Motores"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "4*stroke"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "corner": [
+            "-2*pitch + -0.5*stroke",
+            "label_y + 0*stroke",
+            "tab_h"
+          ],
+          "height": "label_h",
+          "id": 29,
+          "length": "1*stroke",
+          "name": "Etiqueta_M1_7.0_segmento10",
+          "operation": "join",
+          "param_names": [
+            "d75",
+            "d76",
+            "d77"
+          ],
+          "participants": [
+            "Motores"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "1*stroke"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "corner": [
+            "-1*pitch + -5.5*stroke",
+            "label_y + 6*stroke",
+            "tab_h"
+          ],
+          "height": "label_h",
+          "id": 30,
+          "length": "4*stroke",
+          "name": "Etiqueta_M2_7.1_segmento1",
+          "operation": "join",
+          "param_names": [
+            "d78",
+            "d79",
+            "d80"
+          ],
+          "participants": [
+            "Motores"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "1*stroke"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "corner": [
+            "-1*pitch + -2.5*stroke",
+            "label_y + 3*stroke",
+            "tab_h"
+          ],
+          "height": "label_h",
+          "id": 31,
+          "length": "1*stroke",
+          "name": "Etiqueta_M2_7.1_segmento2",
+          "operation": "join",
+          "param_names": [
+            "d81",
+            "d82",
+            "d83"
+          ],
+          "participants": [
+            "Motores"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "4*stroke"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "corner": [
+            "-1*pitch + -2.5*stroke",
+            "label_y + 0*stroke",
+            "tab_h"
+          ],
+          "height": "label_h",
+          "id": 32,
+          "length": "1*stroke",
+          "name": "Etiqueta_M2_7.1_segmento3",
+          "operation": "join",
+          "param_names": [
+            "d84",
+            "d85",
+            "d86"
+          ],
+          "participants": [
+            "Motores"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "4*stroke"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "corner": [
+            "-1*pitch + 4.5*stroke",
+            "label_y + 3*stroke",
+            "tab_h"
+          ],
+          "height": "label_h",
+          "id": 33,
+          "length": "1*stroke",
+          "name": "Etiqueta_M2_7.1_segmento4",
+          "operation": "join",
+          "param_names": [
+            "d87",
+            "d88",
+            "d89"
+          ],
+          "participants": [
+            "Motores"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "4*stroke"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "corner": [
+            "-1*pitch + 4.5*stroke",
+            "label_y + 0*stroke",
+            "tab_h"
+          ],
+          "height": "label_h",
+          "id": 34,
+          "length": "1*stroke",
+          "name": "Etiqueta_M2_7.1_segmento5",
+          "operation": "join",
+          "param_names": [
+            "d90",
+            "d91",
+            "d92"
+          ],
+          "participants": [
+            "Motores"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "4*stroke"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "corner": [
+            "-1*pitch + -0.5*stroke",
+            "label_y + 0*stroke",
+            "tab_h"
+          ],
+          "height": "label_h",
+          "id": 35,
+          "length": "1*stroke",
+          "name": "Etiqueta_M2_7.1_segmento6",
+          "operation": "join",
+          "param_names": [
+            "d93",
+            "d94",
+            "d95"
+          ],
+          "participants": [
+            "Motores"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "1*stroke"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "corner": [
+            "0*pitch + -5.5*stroke",
+            "label_y + 6*stroke",
+            "tab_h"
+          ],
+          "height": "label_h",
+          "id": 36,
+          "length": "4*stroke",
+          "name": "Etiqueta_M3_7.2_segmento1",
+          "operation": "join",
+          "param_names": [
+            "d96",
+            "d97",
+            "d98"
+          ],
+          "participants": [
+            "Motores"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "1*stroke"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "corner": [
+            "0*pitch + -2.5*stroke",
+            "label_y + 3*stroke",
+            "tab_h"
+          ],
+          "height": "label_h",
+          "id": 37,
+          "length": "1*stroke",
+          "name": "Etiqueta_M3_7.2_segmento2",
+          "operation": "join",
+          "param_names": [
+            "d99",
+            "d100",
+            "d101"
+          ],
+          "participants": [
+            "Motores"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "4*stroke"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "corner": [
+            "0*pitch + -2.5*stroke",
+            "label_y + 0*stroke",
+            "tab_h"
+          ],
+          "height": "label_h",
+          "id": 38,
+          "length": "1*stroke",
+          "name": "Etiqueta_M3_7.2_segmento3",
+          "operation": "join",
+          "param_names": [
+            "d102",
+            "d103",
+            "d104"
+          ],
+          "participants": [
+            "Motores"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "4*stroke"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "corner": [
+            "0*pitch + 1.5*stroke",
+            "label_y + 6*stroke",
+            "tab_h"
+          ],
+          "height": "label_h",
+          "id": 39,
+          "length": "4*stroke",
+          "name": "Etiqueta_M3_7.2_segmento4",
+          "operation": "join",
+          "param_names": [
+            "d105",
+            "d106",
+            "d107"
+          ],
+          "participants": [
+            "Motores"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "1*stroke"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "corner": [
+            "0*pitch + 4.5*stroke",
+            "label_y + 3*stroke",
+            "tab_h"
+          ],
+          "height": "label_h",
+          "id": 40,
+          "length": "1*stroke",
+          "name": "Etiqueta_M3_7.2_segmento5",
+          "operation": "join",
+          "param_names": [
+            "d108",
+            "d109",
+            "d110"
+          ],
+          "participants": [
+            "Motores"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "4*stroke"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "corner": [
+            "0*pitch + 1.5*stroke",
+            "label_y + 0*stroke",
+            "tab_h"
+          ],
+          "height": "label_h",
+          "id": 41,
+          "length": "4*stroke",
+          "name": "Etiqueta_M3_7.2_segmento6",
+          "operation": "join",
+          "param_names": [
+            "d111",
+            "d112",
+            "d113"
+          ],
+          "participants": [
+            "Motores"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "1*stroke"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "corner": [
+            "0*pitch + 1.5*stroke",
+            "label_y + 0*stroke",
+            "tab_h"
+          ],
+          "height": "label_h",
+          "id": 42,
+          "length": "1*stroke",
+          "name": "Etiqueta_M3_7.2_segmento7",
+          "operation": "join",
+          "param_names": [
+            "d114",
+            "d115",
+            "d116"
+          ],
+          "participants": [
+            "Motores"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "4*stroke"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "corner": [
+            "0*pitch + 1.5*stroke",
+            "label_y + 3*stroke",
+            "tab_h"
+          ],
+          "height": "label_h",
+          "id": 43,
+          "length": "4*stroke",
+          "name": "Etiqueta_M3_7.2_segmento8",
+          "operation": "join",
+          "param_names": [
+            "d117",
+            "d118",
+            "d119"
+          ],
+          "participants": [
+            "Motores"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "1*stroke"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "corner": [
+            "0*pitch + -0.5*stroke",
+            "label_y + 0*stroke",
+            "tab_h"
+          ],
+          "height": "label_h",
+          "id": 44,
+          "length": "1*stroke",
+          "name": "Etiqueta_M3_7.2_segmento9",
+          "operation": "join",
+          "param_names": [
+            "d120",
+            "d121",
+            "d122"
+          ],
+          "participants": [
+            "Motores"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "1*stroke"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "corner": [
+            "1*pitch + -5.5*stroke",
+            "label_y + 6*stroke",
+            "tab_h"
+          ],
+          "height": "label_h",
+          "id": 45,
+          "length": "4*stroke",
+          "name": "Etiqueta_M4_7.3_segmento1",
+          "operation": "join",
+          "param_names": [
+            "d123",
+            "d124",
+            "d125"
+          ],
+          "participants": [
+            "Motores"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "1*stroke"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "corner": [
+            "1*pitch + -2.5*stroke",
+            "label_y + 3*stroke",
+            "tab_h"
+          ],
+          "height": "label_h",
+          "id": 46,
+          "length": "1*stroke",
+          "name": "Etiqueta_M4_7.3_segmento2",
+          "operation": "join",
+          "param_names": [
+            "d126",
+            "d127",
+            "d128"
+          ],
+          "participants": [
+            "Motores"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "4*stroke"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "corner": [
+            "1*pitch + -2.5*stroke",
+            "label_y + 0*stroke",
+            "tab_h"
+          ],
+          "height": "label_h",
+          "id": 47,
+          "length": "1*stroke",
+          "name": "Etiqueta_M4_7.3_segmento3",
+          "operation": "join",
+          "param_names": [
+            "d129",
+            "d130",
+            "d131"
+          ],
+          "participants": [
+            "Motores"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "4*stroke"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "corner": [
+            "1*pitch + 1.5*stroke",
+            "label_y + 6*stroke",
+            "tab_h"
+          ],
+          "height": "label_h",
+          "id": 48,
+          "length": "4*stroke",
+          "name": "Etiqueta_M4_7.3_segmento4",
+          "operation": "join",
+          "param_names": [
+            "d132",
+            "d133",
+            "d134"
+          ],
+          "participants": [
+            "Motores"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "1*stroke"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "corner": [
+            "1*pitch + 4.5*stroke",
+            "label_y + 3*stroke",
+            "tab_h"
+          ],
+          "height": "label_h",
+          "id": 49,
+          "length": "1*stroke",
+          "name": "Etiqueta_M4_7.3_segmento5",
+          "operation": "join",
+          "param_names": [
+            "d135",
+            "d136",
+            "d137"
+          ],
+          "participants": [
+            "Motores"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "4*stroke"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "corner": [
+            "1*pitch + 4.5*stroke",
+            "label_y + 0*stroke",
+            "tab_h"
+          ],
+          "height": "label_h",
+          "id": 50,
+          "length": "1*stroke",
+          "name": "Etiqueta_M4_7.3_segmento6",
+          "operation": "join",
+          "param_names": [
+            "d138",
+            "d139",
+            "d140"
+          ],
+          "participants": [
+            "Motores"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "4*stroke"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "corner": [
+            "1*pitch + 1.5*stroke",
+            "label_y + 0*stroke",
+            "tab_h"
+          ],
+          "height": "label_h",
+          "id": 51,
+          "length": "4*stroke",
+          "name": "Etiqueta_M4_7.3_segmento7",
+          "operation": "join",
+          "param_names": [
+            "d141",
+            "d142",
+            "d143"
+          ],
+          "participants": [
+            "Motores"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "1*stroke"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "corner": [
+            "1*pitch + 1.5*stroke",
+            "label_y + 3*stroke",
+            "tab_h"
+          ],
+          "height": "label_h",
+          "id": 52,
+          "length": "4*stroke",
+          "name": "Etiqueta_M4_7.3_segmento8",
+          "operation": "join",
+          "param_names": [
+            "d144",
+            "d145",
+            "d146"
+          ],
+          "participants": [
+            "Motores"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "1*stroke"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "corner": [
+            "1*pitch + -0.5*stroke",
+            "label_y + 0*stroke",
+            "tab_h"
+          ],
+          "height": "label_h",
+          "id": 53,
+          "length": "1*stroke",
+          "name": "Etiqueta_M4_7.3_segmento9",
+          "operation": "join",
+          "param_names": [
+            "d147",
+            "d148",
+            "d149"
+          ],
+          "participants": [
+            "Motores"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "1*stroke"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "corner": [
+            "2*pitch + -5.5*stroke",
+            "label_y + 6*stroke",
+            "tab_h"
+          ],
+          "height": "label_h",
+          "id": 54,
+          "length": "4*stroke",
+          "name": "Etiqueta_M5_7.4_segmento1",
+          "operation": "join",
+          "param_names": [
+            "d150",
+            "d151",
+            "d152"
+          ],
+          "participants": [
+            "Motores"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "1*stroke"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "corner": [
+            "2*pitch + -2.5*stroke",
+            "label_y + 3*stroke",
+            "tab_h"
+          ],
+          "height": "label_h",
+          "id": 55,
+          "length": "1*stroke",
+          "name": "Etiqueta_M5_7.4_segmento2",
+          "operation": "join",
+          "param_names": [
+            "d153",
+            "d154",
+            "d155"
+          ],
+          "participants": [
+            "Motores"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "4*stroke"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "corner": [
+            "2*pitch + -2.5*stroke",
+            "label_y + 0*stroke",
+            "tab_h"
+          ],
+          "height": "label_h",
+          "id": 56,
+          "length": "1*stroke",
+          "name": "Etiqueta_M5_7.4_segmento3",
+          "operation": "join",
+          "param_names": [
+            "d156",
+            "d157",
+            "d158"
+          ],
+          "participants": [
+            "Motores"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "4*stroke"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "corner": [
+            "2*pitch + 4.5*stroke",
+            "label_y + 3*stroke",
+            "tab_h"
+          ],
+          "height": "label_h",
+          "id": 57,
+          "length": "1*stroke",
+          "name": "Etiqueta_M5_7.4_segmento4",
+          "operation": "join",
+          "param_names": [
+            "d159",
+            "d160",
+            "d161"
+          ],
+          "participants": [
+            "Motores"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "4*stroke"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "corner": [
+            "2*pitch + 4.5*stroke",
+            "label_y + 0*stroke",
+            "tab_h"
+          ],
+          "height": "label_h",
+          "id": 58,
+          "length": "1*stroke",
+          "name": "Etiqueta_M5_7.4_segmento5",
+          "operation": "join",
+          "param_names": [
+            "d162",
+            "d163",
+            "d164"
+          ],
+          "participants": [
+            "Motores"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "4*stroke"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "corner": [
+            "2*pitch + 1.5*stroke",
+            "label_y + 3*stroke",
+            "tab_h"
+          ],
+          "height": "label_h",
+          "id": 59,
+          "length": "1*stroke",
+          "name": "Etiqueta_M5_7.4_segmento6",
+          "operation": "join",
+          "param_names": [
+            "d165",
+            "d166",
+            "d167"
+          ],
+          "participants": [
+            "Motores"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "4*stroke"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "corner": [
+            "2*pitch + 1.5*stroke",
+            "label_y + 3*stroke",
+            "tab_h"
+          ],
+          "height": "label_h",
+          "id": 60,
+          "length": "4*stroke",
+          "name": "Etiqueta_M5_7.4_segmento7",
+          "operation": "join",
+          "param_names": [
+            "d168",
+            "d169",
+            "d170"
+          ],
+          "participants": [
+            "Motores"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "1*stroke"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "corner": [
+            "2*pitch + -0.5*stroke",
+            "label_y + 0*stroke",
+            "tab_h"
+          ],
+          "height": "label_h",
+          "id": 61,
+          "length": "1*stroke",
+          "name": "Etiqueta_M5_7.4_segmento8",
+          "operation": "join",
+          "param_names": [
+            "d171",
+            "d172",
+            "d173"
+          ],
+          "participants": [
+            "Motores"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "1*stroke"
+        }
+      }
+    },
+    {
+      "command": "material.assign",
+      "params": {
+        "bodies": [
+          "Motores"
+        ],
+        "material": "MD57_ABS_1p04"
+      }
+    }
+  ]
+}

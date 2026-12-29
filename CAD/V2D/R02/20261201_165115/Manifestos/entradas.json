@@ -1,0 +1,19 @@
+[
+  {
+    "path": "~/Minidrone57-Windows/Chassis V2/MD57_V2D_T60_M72.sc",
+    "sha256": "3f9962ad34c442ea05606c2285adc41877dc78c48c178d4ae99ffeff4bd9c7c4",
+    "bytes": 3668165
+  },
+  {
+    "path": "~/Minidrone57/CAD/V2D/20261201_161059/Slice/Perfis/Machine.json",
+    "sha256": "6b3b157a3b1dff1bd3b6defd3bfa6a6357ddaeca9bc50c52dd0ed64622840531"
+  },
+  {
+    "path": "~/Minidrone57/CAD/V2D/20261201_161059/Slice/Perfis/Minidrone57.json",
+    "sha256": "9cfc21f29d443a43294e0f2ab6bd02bc9859f4688f41f0d54727282dd7823473"
+  },
+  {
+    "path": "~/Minidrone57/CAD/V2D/20261201_161059/Slice/Perfis/Minidrone57_ABS_filamento.json",
+    "sha256": "998872d272f10037606f332a64a342471abaf5d9fdcf614fcb32934665ea43f6"
+  }
+]

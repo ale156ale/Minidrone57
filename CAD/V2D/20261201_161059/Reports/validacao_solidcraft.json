@@ -1,0 +1,87 @@
+{
+  "source": "Resultados efetivamente retornados pelo SolidCraft MCP, transcritos do teste",
+  "native_final": "MD57_V2D_T60_M72.sc",
+  "units": "mm",
+  "feature_count": 33,
+  "feature_errors": [],
+  "feature_warnings": [],
+  "sketches_dof": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "closed_bodies": 1,
+  "shells": 1,
+  "STEP_reimports": {
+    "A60_M72": {
+      "closed": true,
+      "errors": 0,
+      "volume_mm3": 8851.781090599556
+    },
+    "L60_M72": {
+      "closed": true,
+      "errors": 0,
+      "volume_mm3": 8615.826622944809
+    },
+    "T60_M72": {
+      "closed": true,
+      "errors": 0,
+      "volume_mm3": 8704.91473013261
+    }
+  },
+  "cylinder_topology": {
+    "motor_bore_radii": [
+      3.6,
+      3.6,
+      3.6,
+      3.6
+    ],
+    "motor_bore_Z": [
+      3,
+      9
+    ],
+    "ring_inner_radii": [
+      30,
+      30,
+      30,
+      30
+    ],
+    "ring_outer_radii": [
+      31.2,
+      31.2,
+      31.2,
+      31.2
+    ],
+    "FC_hole_centers": [
+      [
+        12.75,
+        12.75
+      ],
+      [
+        -12.75,
+        12.75
+      ],
+      [
+        -12.75,
+        -12.75
+      ],
+      [
+        12.75,
+        -12.75
+      ]
+    ]
+  },
+  "interference_test": {
+    "design": "T60 antes do aumento 7.1 para7.2, que só removeu material",
+    "dry_run_rolled_back": true,
+    "candidates": 10,
+    "count": 0,
+    "unchecked": [],
+    "references": "4 discos Ø57x1.4 emZ23.3; 4 motoresØ7x17 emZ3; FC29x29x1.6 sobZ16.2; bateria30x18x8 emZ3..11",
+    "real_components_measured": false
+  }
+}

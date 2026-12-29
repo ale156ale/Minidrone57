@@ -1,0 +1,228 @@
+diff all
+###WARNING: NO CUSTOM DEFAULTS FOUND###
+
+# version
+# Betaflight / STM32F411 (S411) 4.4.3 Nov 15 2023 / 06:13:32 (738127e7e) MSP API: 1.45
+###ERROR IN diff: NO CONFIG FOUND###
+# start the command batch
+batch start
+
+# reset configuration to default settings
+defaults nosave
+
+board_name JHEF411
+manufacturer_id JHEF
+mcu_id 004600663431500e20393556
+signature 
+
+# resources
+resource BEEPER 1 C14
+resource MOTOR 1 A08
+resource MOTOR 2 A09
+resource MOTOR 3 A10
+resource MOTOR 4 B00
+resource MOTOR 5 B04
+resource LED_STRIP 1 A15
+resource SERIAL_TX 1 B06
+resource SERIAL_TX 2 A02
+resource SERIAL_RX 1 B07
+resource SERIAL_RX 2 A03
+resource I2C_SCL 1 B08
+resource I2C_SDA 1 B09
+resource LED 1 C13
+resource SPI_SCK 1 A05
+resource SPI_SCK 2 B13
+resource SPI_MISO 1 A06
+resource SPI_MISO 2 B14
+resource SPI_MOSI 1 A07
+resource SPI_MOSI 2 B15
+resource ADC_BATT 1 A00
+resource ADC_RSSI 1 B01
+resource ADC_CURR 1 A01
+resource PINIO 1 B05
+resource FLASH_CS 1 B02
+resource OSD_CS 1 B12
+resource GYRO_EXTI 1 B03
+resource GYRO_CS 1 A04
+resource USB_DETECT 1 C15
+
+# timer
+timer A02 AF3
+# pin A02: TIM9 CH1 (AF3)
+timer A08 AF1
+# pin A08: TIM1 CH1 (AF1)
+timer A09 AF1
+# pin A09: TIM1 CH2 (AF1)
+timer A10 AF1
+# pin A10: TIM1 CH3 (AF1)
+timer B00 AF2
+# pin B00: TIM3 CH3 (AF2)
+timer B04 AF2
+# pin B04: TIM3 CH1 (AF2)
+timer B01 AF2
+# pin B01: TIM3 CH4 (AF2)
+timer A03 AF2
+# pin A03: TIM5 CH4 (AF2)
+timer B10 AF1
+# pin B10: TIM2 CH3 (AF1)
+timer A15 AF1
+# pin A15: TIM2 CH1 (AF1)
+
+# dma
+dma ADC 1 0
+# ADC 1: DMA2 Stream 0 Channel 0
+dma pin A08 1
+# pin A08: DMA2 Stream 1 Channel 6
+dma pin A09 1
+# pin A09: DMA2 Stream 2 Channel 6
+dma pin A10 0
+# pin A10: DMA2 Stream 6 Channel 0
+dma pin B00 0
+# pin B00: DMA1 Stream 7 Channel 5
+dma pin B04 0
+# pin B04: DMA1 Stream 4 Channel 5
+dma pin B01 0
+# pin B01: DMA1 Stream 2 Channel 5
+dma pin A03 1
+# pin A03: DMA1 Stream 3 Channel 6
+dma pin B10 0
+# pin B10: DMA1 Stream 1 Channel 3
+dma pin A15 0
+# pin A15: DMA1 Stream 5 Channel 3
+
+# feature
+feature -AIRMODE
+feature TELEMETRY
+feature LED_STRIP
+feature OSD
+
+# serial
+serial 1 64 115200 57600 0 115200
+
+# led
+led 0 4,5::CB:8
+led 1 5,5::CB:8
+led 2 6,5::CB:8
+led 3 7,5::CB:8
+led 4 8,5::CB:8
+led 5 9,5::CB:8
+led 6 10,5::CB:8
+led 7 11,5::CB:8
+
+# master
+set dyn_notch_count = 1
+set dyn_notch_q = 500
+set acc_calibration = 57,-39,-4139,1
+set mag_bustype = I2C
+set mag_i2c_device = 1
+set mag_hardware = NONE
+set baro_i2c_device = 1
+set baro_hardware = NONE
+set serialrx_provider = CRSF
+set blackbox_device = SPIFLASH
+set dshot_burst = ON
+set motor_pwm_protocol = BRUSHED
+set motor_pwm_rate = 16000
+set align_board_yaw = 45
+set current_meter = ADC
+set battery_meter = ADC
+set ibata_scale = 170
+set beeper_inversion = ON
+set beeper_od = OFF
+set osd_vbat_pos = 2282
+set osd_tim_1_pos = 2392
+set osd_tim_2_pos = 2424
+set osd_current_pos = 2434
+set osd_avg_cell_voltage_pos = 355
+set osd_canvas_width = 30
+set osd_canvas_height = 13
+set system_hse_mhz = 8
+set max7456_spi_bus = 2
+set pinio_box = 40,41,255,255
+set flash_spi_bus = 2
+set gyro_1_spibus = 1
+set gyro_1_sensor_align = CW90
+set gyro_1_align_yaw = 900
+set gyro_2_spibus = 1
+
+profile 0
+
+profile 1
+
+# profile 1
+set profile_name = MD57STB
+set p_pitch = 42
+set d_pitch = 34
+set f_pitch = 85
+set p_roll = 40
+set d_roll = 30
+set f_roll = 80
+set f_yaw = 80
+set level_limit = 30
+set d_min_roll = 22
+set d_min_pitch = 25
+
+profile 2
+
+# profile 2
+set profile_name = MD57REF
+
+profile 3
+
+# profile 3
+set profile_name = MD57EXP
+set d_pitch = 40
+set f_pitch = 105
+set d_roll = 35
+set f_roll = 100
+set f_yaw = 100
+set level_limit = 35
+set d_min_roll = 26
+set d_min_pitch = 30
+
+# restore original profile selection
+profile 1
+
+rateprofile 0
+
+# rateprofile 0
+set rates_type = BETAFLIGHT
+set roll_rc_rate = 100
+set pitch_rc_rate = 100
+set yaw_rc_rate = 100
+set roll_srate = 70
+set pitch_srate = 70
+set yaw_srate = 70
+
+rateprofile 1
+
+# rateprofile 1
+set rateprofile_name = INDOOR
+set roll_rc_rate = 15
+set pitch_rc_rate = 15
+set yaw_rc_rate = 17
+set roll_expo = 30
+set pitch_expo = 30
+set yaw_expo = 30
+set roll_srate = 30
+set pitch_srate = 30
+set yaw_srate = 35
+
+rateprofile 2
+
+# rateprofile 2
+set rateprofile_name = NORMAL
+
+rateprofile 3
+
+# rateprofile 3
+set rateprofile_name = ECONOMIA
+set throttle_limit_type = SCALE
+set throttle_limit_percent = 85
+
+# restore original rateprofile selection
+rateprofile 1
+
+# save configuration
+save
+# 

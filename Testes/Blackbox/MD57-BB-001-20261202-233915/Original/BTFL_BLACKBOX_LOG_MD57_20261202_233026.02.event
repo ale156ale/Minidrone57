@@ -1,0 +1,4 @@
+{"name":"Sync beep", "time":13369086}
+{"name":"Flight mode", "time":17008873, "data":{"flags":0,"lastFlags":1}}
+{"name":"Disarm", "time":17016973, "data":{"reason":4}}
+{"name":"Log clean end", "time":17016973}

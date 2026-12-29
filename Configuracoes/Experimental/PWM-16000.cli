@@ -1,0 +1,4 @@
+# Seleção manual PWM-16000 — ponto operacional experimental FC-004.
+# Única configuração alterada: frequência; protocolo BRUSHED deve estar confirmado.
+set motor_pwm_rate = 16000
+save

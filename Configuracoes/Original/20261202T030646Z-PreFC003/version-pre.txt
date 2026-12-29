@@ -1,0 +1,5 @@
+version
+# Betaflight / STM32F411 (S411) 4.4.3 Nov 15 2023 / 06:13:32 (738127e7e) MSP API: 1.45
+###ERROR IN version: NO CONFIG FOUND#### board: manufacturer_id: JHEF, board_name: JHEF411
+
+# 

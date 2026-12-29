@@ -1,0 +1,40 @@
+{
+  "source_log": "Logs/USB/diagnostico-usb-20261204T010250-1796346170768309892-00.json",
+  "source_log_sha256": "05829fbae739315f88e71e5ccd81bb09f5e3e3561788193c80427bb8d78691cf",
+  "captured_at_utc": "2026-12-04T01:02:46+00:00",
+  "usb_identity": {
+    "port": "/dev/ttyACM0",
+    "associated": true,
+    "vid": "0483",
+    "pid": "5740",
+    "manufacturer": "Betaflight",
+    "product": "Betaflight STM32F411",
+    "serial": "0x8000000",
+    "sysfs_path": "/sys/devices/pci0000:00/0000:00:06.0/usb2/2-3"
+  },
+  "version": {
+    "path": "Configuracoes/Original/20261204T0303Z-PreDataflashErase/version-current.txt",
+    "sha256": "83237edcb3d0224b4c25ea12e04722523ebe8974058cda8e27c28977477b1da1",
+    "bytes": 193
+  },
+  "status": {
+    "path": "Configuracoes/Original/20261204T0303Z-PreDataflashErase/status-current.txt",
+    "sha256": "f467d1f13ace4ca9b17f275d162c5badf9b09ed45a5d3ad205d5c762e92511fa",
+    "bytes": 590
+  },
+  "get": {
+    "path": "Configuracoes/Original/20261204T0303Z-PreDataflashErase/get-current.txt",
+    "sha256": "14ba6e1af1b0c7e1c6970310d724b8f8f29bf1d0178e8925ac9374204a593a5d",
+    "bytes": 35687
+  },
+  "dump all": {
+    "path": "Configuracoes/Original/20261204T0303Z-PreDataflashErase/dump-all-current.txt",
+    "sha256": "7db0a2ce90dd65ab37f262e6ed4c5fa56f7211196d55f0d48f0553eaaf6c0c70",
+    "bytes": 36716
+  },
+  "diff all": {
+    "path": "Configuracoes/Original/20261204T0303Z-PreDataflashErase/diff-all-current.txt",
+    "sha256": "0dc1f1e2241595581ff4e4c86e4fbe52ab0b07d6df4f02f429f752cb3ff19594",
+    "bytes": 4838
+  }
+}\n

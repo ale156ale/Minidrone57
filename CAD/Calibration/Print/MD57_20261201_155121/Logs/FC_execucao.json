@@ -1,0 +1,44 @@
+{
+  "command": [
+    "~/bin/creality-print",
+    "--cli",
+    "--slice",
+    "0",
+    "--load-settings",
+    "~/PrintCraft/Testes/MD57_20261201_155121/Perfis/Machine.json;~/PrintCraft/Testes/MD57_20261201_155121/Perfis/Minidrone57.json",
+    "--load-filaments",
+    "~/PrintCraft/Testes/MD57_20261201_155121/Perfis/Minidrone57_ABS_filamento.json",
+    "--need-gcode-file",
+    "--need-business-report",
+    "--outputdir",
+    "~/PrintCraft/Testes/MD57_20261201_155121/FC",
+    "--debug",
+    "4",
+    "--logfile",
+    "~/PrintCraft/Testes/MD57_20261201_155121/Logs/FC_debug.log",
+    "--datadir",
+    "~/PrintCraft/Testes/MD57_20261201_155121/Logs/cli-datadir",
+    "~/PrintCraft/Testes/MD57_20261201_155121/Entrada/MD57_Calibracao_FC.stl"
+  ],
+  "command_shell": "~/bin/creality-print --cli --slice 0 --load-settings '~/PrintCraft/Testes/MD57_20261201_155121/Perfis/Machine.json;~/PrintCraft/Testes/MD57_20261201_155121/Perfis/Minidrone57.json' --load-filaments ~/PrintCraft/Testes/MD57_20261201_155121/Perfis/Minidrone57_ABS_filamento.json --need-gcode-file --need-business-report --outputdir ~/PrintCraft/Testes/MD57_20261201_155121/FC --debug 4 --logfile ~/PrintCraft/Testes/MD57_20261201_155121/Logs/FC_debug.log --datadir ~/PrintCraft/Testes/MD57_20261201_155121/Logs/cli-datadir ~/PrintCraft/Testes/MD57_20261201_155121/Entrada/MD57_Calibracao_FC.stl",
+  "started": "2026-12-01T15:52:53.625765-05:00",
+  "exit_code": 0,
+  "timeout": false,
+  "timeout_seconds": 900,
+  "duration_seconds": 1.1989267789999758,
+  "user_cpu_seconds": 1.572001,
+  "system_cpu_seconds": 0.738416,
+  "max_rss_kib": 117808,
+  "major_page_faults": 315,
+  "voluntary_context_switches": 1150,
+  "output_files": [
+    {
+      "path": "FC/plate_1.gcode",
+      "bytes": 1302329
+    },
+    {
+      "path": "FC/result.json",
+      "bytes": 337
+    }
+  ]
+}

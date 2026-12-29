@@ -1,0 +1,3 @@
+# Seleção manual PWM-00480, referência baseline. Não aplicar automaticamente.
+set motor_pwm_rate = 480
+save

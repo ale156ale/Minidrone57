@@ -1,0 +1,341 @@
+{
+  "revision": "MD57-FC-004",
+  "action": "apply",
+  "started_at_utc": "2026-12-02T04:01:31+00:00",
+  "port": "/dev/ttyACM0",
+  "usb_identity_pre": {
+    "vid": "0483",
+    "pid": "5740",
+    "serial": "0x8000000",
+    "product": "Betaflight STM32F411"
+  },
+  "write_authorized": true,
+  "physical_safety_confirmed": true,
+  "device_identity_confirmed": true,
+  "baseline_dump_sha256": "151feac0677f0fda2c5f09080557fe3e5dbe3a947e9f0f5a1d1f98f17f8e98ce",
+  "commands_sent": [
+    "set motor_pwm_protocol = BRUSHED",
+    "set motor_pwm_rate = 16000",
+    "feature TELEMETRY",
+    "profile 1",
+    "set profile_name = MD57STB",
+    "set p_roll = 40",
+    "set i_roll = 80",
+    "set d_roll = 30",
+    "set f_roll = 80",
+    "set d_min_roll = 22",
+    "set p_pitch = 42",
+    "set i_pitch = 84",
+    "set d_pitch = 34",
+    "set f_pitch = 85",
+    "set d_min_pitch = 25",
+    "set p_yaw = 45",
+    "set i_yaw = 80",
+    "set d_yaw = 0",
+    "set f_yaw = 80",
+    "set level_limit = 30",
+    "profile 2",
+    "set profile_name = MD57REF",
+    "profile 3",
+    "set profile_name = MD57EXP",
+    "set p_roll = 45",
+    "set i_roll = 80",
+    "set d_roll = 35",
+    "set f_roll = 100",
+    "set d_min_roll = 26",
+    "set p_pitch = 47",
+    "set i_pitch = 84",
+    "set d_pitch = 40",
+    "set f_pitch = 105",
+    "set d_min_pitch = 30",
+    "set p_yaw = 45",
+    "set i_yaw = 80",
+    "set d_yaw = 0",
+    "set f_yaw = 100",
+    "set level_limit = 35",
+    "rateprofile 1",
+    "set rateprofile_name = INDOOR",
+    "set rates_type = ACTUAL",
+    "set roll_rc_rate = 15",
+    "set pitch_rc_rate = 15",
+    "set yaw_rc_rate = 17",
+    "set roll_expo = 30",
+    "set pitch_expo = 30",
+    "set yaw_expo = 30",
+    "set roll_srate = 30",
+    "set pitch_srate = 30",
+    "set yaw_srate = 35",
+    "set throttle_limit_type = OFF",
+    "set throttle_limit_percent = 100",
+    "rateprofile 2",
+    "set rateprofile_name = NORMAL",
+    "rateprofile 3",
+    "set rateprofile_name = ECONOMIA",
+    "set throttle_limit_type = SCALE",
+    "set throttle_limit_percent = 85",
+    "profile 1",
+    "rateprofile 1",
+    "save"
+  ],
+  "save_sent": true,
+  "post_save_verified": true,
+  "motor_or_arm_commands_sent": false,
+  "identity_checks": {
+    "firmware_4_4_3": true,
+    "target_JHEF411": true,
+    "mcu_id": true,
+    "known_no_config_version": true,
+    "known_no_config_dump": true
+  },
+  "pre_dump_sha256": "151feac0677f0fda2c5f09080557fe3e5dbe3a947e9f0f5a1d1f98f17f8e98ce",
+  "pre_semantic_matches_expected": true,
+  "responses": [
+    {
+      "command": "set motor_pwm_protocol = BRUSHED",
+      "response": " = 70\r\nset yaw_srate = 70\r\n\r\nrateprofile 1\r\n\r\nrateprofile 2\r\n\r\nrateprofile 3\r\n\r\n# restore original rateprofile selection\r\nrateprofile 0\r\n\r\n# save configuration\r\nsave\r\n# set motor_pwm_protocol = BRUSHED\r\nmotor_pwm_protocol set to BRUSHED\r\n# "
+    },
+    {
+      "command": "set motor_pwm_rate = 16000",
+      "response": "set motor_pwm_rate = 16000\r\nmotor_pwm_rate set to 16000\r\n# "
+    },
+    {
+      "command": "feature TELEMETRY",
+      "response": "feature TELEMETRY\r\nEnabled TELEMETRY\r\n\r\n# "
+    },
+    {
+      "command": "set profile_name = MD57STB",
+      "response": "set profile_name = MD57STB\r\nprofile_name set to MD57STB\r\n# "
+    },
+    {
+      "command": "set p_roll = 40",
+      "response": "set p_roll = 40\r\np_roll set to 40\r\n# "
+    },
+    {
+      "command": "set i_roll = 80",
+      "response": "set i_roll = 80\r\ni_roll set to 80\r\n# "
+    },
+    {
+      "command": "set d_roll = 30",
+      "response": "set d_roll = 30\r\nd_roll set to 30\r\n# "
+    },
+    {
+      "command": "set f_roll = 80",
+      "response": "set f_roll = 80\r\nf_roll set to 80\r\n# "
+    },
+    {
+      "command": "set d_min_roll = 22",
+      "response": "set d_min_roll = 22\r\nd_min_roll set to 22\r\n# "
+    },
+    {
+      "command": "set p_pitch = 42",
+      "response": "set p_pitch = 42\r\np_pitch set to 42\r\n# "
+    },
+    {
+      "command": "set i_pitch = 84",
+      "response": "set i_pitch = 84\r\ni_pitch set to 84\r\n# "
+    },
+    {
+      "command": "set d_pitch = 34",
+      "response": "set d_pitch = 34\r\nd_pitch set to 34\r\n# "
+    },
+    {
+      "command": "set f_pitch = 85",
+      "response": "set f_pitch = 85\r\nf_pitch set to 85\r\n# "
+    },
+    {
+      "command": "set d_min_pitch = 25",
+      "response": "set d_min_pitch = 25\r\nd_min_pitch set to 25\r\n# "
+    },
+    {
+      "command": "set p_yaw = 45",
+      "response": "set p_yaw = 45\r\np_yaw set to 45\r\n# "
+    },
+    {
+      "command": "set i_yaw = 80",
+      "response": "set i_yaw = 80\r\ni_yaw set to 80\r\n# "
+    },
+    {
+      "command": "set d_yaw = 0",
+      "response": "set d_yaw = 0\r\nd_yaw set to 0\r\n# "
+    },
+    {
+      "command": "set f_yaw = 80",
+      "response": "set f_yaw = 80\r\nf_yaw set to 80\r\n# "
+    },
+    {
+      "command": "set level_limit = 30",
+      "response": "set level_limit = 30\r\nlevel_limit set to 30\r\n# "
+    },
+    {
+      "command": "set profile_name = MD57REF",
+      "response": "set profile_name = MD57REF\r\nprofile_name set to MD57REF\r\n# "
+    },
+    {
+      "command": "set profile_name = MD57EXP",
+      "response": "set profile_name = MD57EXP\r\nprofile_name set to MD57EXP\r\n# "
+    },
+    {
+      "command": "set p_roll = 45",
+      "response": "set p_roll = 45\r\np_roll set to 45\r\n# "
+    },
+    {
+      "command": "set i_roll = 80",
+      "response": "set i_roll = 80\r\ni_roll set to 80\r\n# "
+    },
+    {
+      "command": "set d_roll = 35",
+      "response": "set d_roll = 35\r\nd_roll set to 35\r\n# "
+    },
+    {
+      "command": "set f_roll = 100",
+      "response": "set f_roll = 100\r\nf_roll set to 100\r\n# "
+    },
+    {
+      "command": "set d_min_roll = 26",
+      "response": "set d_min_roll = 26\r\nd_min_roll set to 26\r\n# "
+    },
+    {
+      "command": "set p_pitch = 47",
+      "response": "set p_pitch = 47\r\np_pitch set to 47\r\n# "
+    },
+    {
+      "command": "set i_pitch = 84",
+      "response": "set i_pitch = 84\r\ni_pitch set to 84\r\n# "
+    },
+    {
+      "command": "set d_pitch = 40",
+      "response": "set d_pitch = 40\r\nd_pitch set to 40\r\n# "
+    },
+    {
+      "command": "set f_pitch = 105",
+      "response": "set f_pitch = 105\r\nf_pitch set to 105\r\n# "
+    },
+    {
+      "command": "set d_min_pitch = 30",
+      "response": "set d_min_pitch = 30\r\nd_min_pitch set to 30\r\n# "
+    },
+    {
+      "command": "set p_yaw = 45",
+      "response": "set p_yaw = 45\r\np_yaw set to 45\r\n# "
+    },
+    {
+      "command": "set i_yaw = 80",
+      "response": "set i_yaw = 80\r\ni_yaw set to 80\r\n# "
+    },
+    {
+      "command": "set d_yaw = 0",
+      "response": "set d_yaw = 0\r\nd_yaw set to 0\r\n# "
+    },
+    {
+      "command": "set f_yaw = 100",
+      "response": "set f_yaw = 100\r\nf_yaw set to 100\r\n# "
+    },
+    {
+      "command": "set level_limit = 35",
+      "response": "set level_limit = 35\r\nlevel_limit set to 35\r\n# "
+    },
+    {
+      "command": "set rateprofile_name = INDOOR",
+      "response": "set rateprofile_name = INDOOR\r\nrateprofile_name set to INDOOR\r\n# "
+    },
+    {
+      "command": "set rates_type = ACTUAL",
+      "response": "set rates_type = ACTUAL\r\nrates_type set to ACTUAL\r\n# "
+    },
+    {
+      "command": "set roll_rc_rate = 15",
+      "response": "set roll_rc_rate = 15\r\nroll_rc_rate set to 15\r\n# "
+    },
+    {
+      "command": "set pitch_rc_rate = 15",
+      "response": "set pitch_rc_rate = 15\r\npitch_rc_rate set to 15\r\n# "
+    },
+    {
+      "command": "set yaw_rc_rate = 17",
+      "response": "set yaw_rc_rate = 17\r\nyaw_rc_rate set to 17\r\n# "
+    },
+    {
+      "command": "set roll_expo = 30",
+      "response": "set roll_expo = 30\r\nroll_expo set to 30\r\n# "
+    },
+    {
+      "command": "set pitch_expo = 30",
+      "response": "set pitch_expo = 30\r\npitch_expo set to 30\r\n# "
+    },
+    {
+      "command": "set yaw_expo = 30",
+      "response": "set yaw_expo = 30\r\nyaw_expo set to 30\r\n# "
+    },
+    {
+      "command": "set roll_srate = 30",
+      "response": "set roll_srate = 30\r\nroll_srate set to 30\r\n# "
+    },
+    {
+      "command": "set pitch_srate = 30",
+      "response": "set pitch_srate = 30\r\npitch_srate set to 30\r\n# "
+    },
+    {
+      "command": "set yaw_srate = 35",
+      "response": "set yaw_srate = 35\r\nyaw_srate set to 35\r\n# "
+    },
+    {
+      "command": "set throttle_limit_type = OFF",
+      "response": "set throttle_limit_type = OFF\r\nthrottle_limit_type set to OFF\r\n# "
+    },
+    {
+      "command": "set throttle_limit_percent = 100",
+      "response": "set throttle_limit_percent = 100\r\nthrottle_limit_percent set to 100\r\n# "
+    },
+    {
+      "command": "set rateprofile_name = NORMAL",
+      "response": "set rateprofile_name = NORMAL\r\nrateprofile_name set to NORMAL\r\n# "
+    },
+    {
+      "command": "set rateprofile_name = ECONOMIA",
+      "response": "set rateprofile_name = ECONOMIA\r\nrateprofile_name set to ECONOMIA\r\n# "
+    },
+    {
+      "command": "set throttle_limit_type = SCALE",
+      "response": "set throttle_limit_type = SCALE\r\nthrottle_limit_type set to SCALE\r\n# "
+    },
+    {
+      "command": "set throttle_limit_percent = 85",
+      "response": "set throttle_limit_percent = 85\r\nthrottle_limit_percent set to 85\r\n# "
+    }
+  ],
+  "save_response": "reboot/disconnect: SerialException: device reports readiness to read but returned no data (device disconnected or multiple access on port?)",
+  "post_identity_checks": {
+    "firmware_4_4_3": true,
+    "target_JHEF411": true,
+    "mcu_id": true,
+    "known_no_config_version": true,
+    "known_no_config_dump": true
+  },
+  "post_dump_sha256": "e9d4ef859efdd21ff7931f1c5436683457a0bfeb12e2ef191d150026542eeb16",
+  "selected_profile": "1",
+  "selected_rateprofile": "1",
+  "telemetry_enabled": true,
+  "blackbox": {
+    "blackbox_device": "SPIFLASH",
+    "blackbox_sample_rate": "1/4",
+    "blackbox_mode": "NORMAL"
+  },
+  "failsafe_procedure": "DROP",
+  "post_capture_dir": "~/Minidrone57/Configuracoes/Verificacao/MD57-FC-004-Post-20261202T040144Z-1796184104908860972",
+  "post_capture_files": [
+    {
+      "file": "version-post.txt",
+      "sha256": "83237edcb3d0224b4c25ea12e04722523ebe8974058cda8e27c28977477b1da1"
+    },
+    {
+      "file": "dump-all-post.txt",
+      "sha256": "e9d4ef859efdd21ff7931f1c5436683457a0bfeb12e2ef191d150026542eeb16"
+    },
+    {
+      "file": "diff-all-post.txt",
+      "sha256": "2b11a861d9fd762613f3fa4af67b0f8383725b54f90c47ad74b79675a928dfac"
+    }
+  ],
+  "status": "verified",
+  "finished_at_utc": "2026-12-02T04:01:45+00:00"
+}

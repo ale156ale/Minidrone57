@@ -1,0 +1,8 @@
+{
+  "host": "cadserver",
+  "system": "Linux-6.12.118+deb13-amd64-x86_64-with-glibc2.41",
+  "rtk": "1.3.0",
+  "cli_exit": 0,
+  "share_mounted": true,
+  "original_sha256": "3f9962ad34c442ea05606c2285adc41877dc78c48c178d4ae99ffeff4bd9c7c4"
+}

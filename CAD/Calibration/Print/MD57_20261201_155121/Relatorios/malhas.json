@@ -1,0 +1,158 @@
+[
+  {
+    "file": "Entrada/MD57_Calibracao_Motores.stl",
+    "triangles": 14266,
+    "vertices": 7125,
+    "edges": 21399,
+    "components": 1,
+    "nonmanifold_or_boundary_edges": 0,
+    "inconsistent_edge_orientation": 0,
+    "degenerate_triangles": 0,
+    "euler_characteristic": -8,
+    "signed_volume_mm3": 1153.3392950930402,
+    "cad_volume_mm3": 1153.5421810114753,
+    "volume_error_percent": -0.017588079723040995,
+    "bbox": {
+      "min": [
+        -26.74995994567871,
+        -4.749980926513672,
+        0.0
+      ],
+      "max": [
+        26.749996185302734,
+        8.0,
+        6.0
+      ]
+    },
+    "geometric_sections_not_slicer": [
+      {
+        "z_mm": 0.1,
+        "furos_livres_em_9_pontos": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "z_mm": 0.2,
+        "furos_livres_em_9_pontos": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "z_mm": 1.0,
+        "furos_livres_em_9_pontos": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "z_mm": 3.0,
+        "furos_livres_em_9_pontos": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "z_mm": 5.0,
+        "furos_livres_em_9_pontos": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    ]
+  },
+  {
+    "file": "Entrada/MD57_Calibracao_FC.stl",
+    "triangles": 15140,
+    "vertices": 7562,
+    "edges": 22710,
+    "components": 1,
+    "nonmanifold_or_boundary_edges": 0,
+    "inconsistent_edge_orientation": 0,
+    "degenerate_triangles": 0,
+    "euler_characteristic": -8,
+    "signed_volume_mm3": 1352.9174729091287,
+    "cad_volume_mm3": 1353.3573284819163,
+    "volume_error_percent": -0.03250106705233735,
+    "bbox": {
+      "min": [
+        -21.0,
+        -6.0,
+        0.0
+      ],
+      "max": [
+        21.0,
+        9.0,
+        5.099999904632568
+      ]
+    },
+    "geometric_sections_not_slicer": [
+      {
+        "z_mm": 0.1,
+        "furos_livres_em_9_pontos": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "z_mm": 0.2,
+        "furos_livres_em_9_pontos": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "z_mm": 1.0,
+        "furos_livres_em_9_pontos": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "z_mm": 3.0,
+        "furos_livres_em_9_pontos": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "z_mm": 5.0,
+        "furos_livres_em_9_pontos": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    ]
+  }
+]

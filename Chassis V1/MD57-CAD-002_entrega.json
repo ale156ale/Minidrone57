@@ -1,0 +1,15 @@
+{
+  "commit": "26dc3c8733cf8771e0b454e2e149767ec4917551",
+  "repository": "~/Minidrone57-Windows/CAD/Calibration",
+  "mount": "Minidrone57-Windows ~/Minidrone57-Windows vboxsf rw,nodev,relatime,iocharset=utf8,uid=0,gid=986,dmode=0770,fmode=0770,tag=VBoxAutomounter 0 0",
+  "delivered_files_including_git": 84,
+  "delivery_hashes_match": true,
+  "backup": "~/Minidrone57-Windows/Disaster-Recovery/MD57-CAD-002_20261201T202434Z.tar.gz",
+  "backup_sha256": "f4f973fe845384a6ad90809110e065fbc1ae4668dbcea10bcaae13421dcc5f23",
+  "restore_directory": "/tmp/opencode/MD57-CAD-002_restore_cauwssi1",
+  "restore_all_hashes_match": true,
+  "restored_git_commit": "26dc3c8733cf8771e0b454e2e149767ec4917551",
+  "git_fsck_exit_code": 0,
+  "git_fsck_output": "",
+  "report": "~/Minidrone57-Windows/MD57-CAD-002_resultado.md"
+}

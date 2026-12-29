@@ -1,0 +1,1103 @@
+[
+  {
+    "command": "material.create",
+    "params": {
+      "name": "R02_Eletronica_ref",
+      "density_g_cm3": 1,
+      "color": "#2eab71",
+      "opacity": 0.45
+    }
+  },
+  {
+    "command": "material.create",
+    "params": {
+      "name": "R02_Helice_ref",
+      "density_g_cm3": 1,
+      "color": "#df4753",
+      "opacity": 0.18
+    }
+  },
+  {
+    "command": "material.create",
+    "params": {
+      "name": "R02_Hardware_ref",
+      "density_g_cm3": 1,
+      "color": "#64748b",
+      "opacity": 0.65
+    }
+  },
+  {
+    "command": "material.create",
+    "params": {
+      "name": "R02_Envelope_ref",
+      "density_g_cm3": 1,
+      "color": "#369de0",
+      "opacity": 0.12
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": 29,
+      "width": 29,
+      "height": "r02_pcb_t",
+      "corner": [
+        -14.5,
+        -14.5,
+        "r02_fc_mount_z"
+      ],
+      "operation": "new",
+      "name": "PCB_29_ref",
+      "body_name": "PCB_29_ref"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": 31,
+      "width": 31,
+      "height": "r02_pcb_t",
+      "corner": [
+        -15.5,
+        -15.5,
+        "r02_fc_mount_z"
+      ],
+      "operation": "new",
+      "name": "Reserva_31_ref",
+      "body_name": "Reserva_31_ref"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": 20,
+      "width": 20,
+      "height": "r02_fc_lower_components",
+      "corner": [
+        -10.0,
+        -10.0,
+        "r02_fc_mount_z-r02_fc_lower_components"
+      ],
+      "operation": "new",
+      "name": "Comp_inferiores_ref",
+      "body_name": "Comp_inferiores_ref"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": 20,
+      "width": 20,
+      "height": "r02_fc_upper_components",
+      "corner": [
+        -10.0,
+        -10.0,
+        "r02_fc_mount_z+r02_pcb_t"
+      ],
+      "operation": "new",
+      "name": "Comp_superiores_ref",
+      "body_name": "Comp_superiores_ref"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": 8,
+      "width": 6,
+      "height": 3,
+      "corner": [
+        -4.0,
+        -16.5,
+        "r02_fc_mount_z+r02_pcb_t"
+      ],
+      "operation": "new",
+      "name": "USB_ref",
+      "body_name": "USB_ref"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": 10,
+      "width": 22,
+      "height": 6,
+      "corner": [
+        -5.0,
+        -38.5,
+        "r02_fc_mount_z+r02_pcb_t-1.5 mm"
+      ],
+      "operation": "new",
+      "name": "Cabo_USB_insercao_ref",
+      "body_name": "Cabo_USB_insercao_ref"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": 31,
+      "width": 31,
+      "height": 12,
+      "corner": [
+        -15.5,
+        -15.5,
+        "r02_fc_mount_z+r02_pcb_t"
+      ],
+      "operation": "new",
+      "name": "Insercao_placa_ref",
+      "body_name": "Insercao_placa_ref"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "diameter": "fc_hole",
+      "height": "r02_pcb_t",
+      "base": [
+        "1*fc_pitch/2",
+        "1*fc_pitch/2",
+        "r02_fc_mount_z"
+      ],
+      "operation": "cut",
+      "targets": [
+        "PCB_29_ref"
+      ],
+      "name": "Furo_PCB_ref_1"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "diameter": 7,
+      "height": "motor_length",
+      "base": [
+        "1*a",
+        "1*a",
+        "motor_base"
+      ],
+      "operation": "new",
+      "name": "Motor_ref_1",
+      "body_name": "Motor_ref_1"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "diameter": "motor_bore",
+      "height": 40,
+      "base": [
+        "1*a",
+        "1*a",
+        "motor_base"
+      ],
+      "operation": "new",
+      "name": "Insercao_motor_ref_1",
+      "body_name": "Insercao_motor_ref_1"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "diameter": "prop_d",
+      "height": "2*prop_axial_half",
+      "base": [
+        "1*a",
+        "1*a",
+        "prop_plane-prop_axial_half"
+      ],
+      "operation": "new",
+      "name": "Prop_ref_1",
+      "body_name": "Prop_ref_1"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "diameter": 6.4,
+      "height": "r02_fc_nut_h",
+      "base": [
+        "1*fc_pitch/2",
+        "1*fc_pitch/2",
+        "r02_fc_mount_z-r02_upper_boss_h-r02_fc_nut_h"
+      ],
+      "operation": "new",
+      "name": "Porca_FC_ref_1",
+      "body_name": "Porca_FC_ref_1"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "diameter": "fc_hole",
+      "height": "r02_fc_nut_h",
+      "base": [
+        "1*fc_pitch/2",
+        "1*fc_pitch/2",
+        "r02_fc_mount_z-r02_upper_boss_h-r02_fc_nut_h"
+      ],
+      "operation": "cut",
+      "targets": [
+        "Porca_FC_ref_1"
+      ],
+      "name": "Passagem_porcas_ref_1"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "diameter": 2.9,
+      "height": "r02_upper_boss_h+r02_fc_nut_h+r02_fc_tip_extra+r02_pcb_t",
+      "base": [
+        "1*fc_pitch/2",
+        "1*fc_pitch/2",
+        "r02_fc_mount_z-r02_upper_boss_h-r02_fc_nut_h-r02_fc_tip_extra"
+      ],
+      "operation": "new",
+      "name": "Parafuso_FC_ref_1",
+      "body_name": "Parafuso_FC_ref_1"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "diameter": 5,
+      "height": 12,
+      "base": [
+        "1*fc_pitch/2",
+        "1*fc_pitch/2",
+        "r02_fc_mount_z+r02_pcb_t"
+      ],
+      "operation": "new",
+      "name": "Ferramenta_FC_ref_1",
+      "body_name": "Ferramenta_FC_ref_1"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "diameter": "fc_hole",
+      "height": "r02_pcb_t",
+      "base": [
+        "-1*fc_pitch/2",
+        "1*fc_pitch/2",
+        "r02_fc_mount_z"
+      ],
+      "operation": "cut",
+      "targets": [
+        "PCB_29_ref"
+      ],
+      "name": "Furo_PCB_ref_2"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "diameter": 7,
+      "height": "motor_length",
+      "base": [
+        "-1*a",
+        "1*a",
+        "motor_base"
+      ],
+      "operation": "new",
+      "name": "Motor_ref_2",
+      "body_name": "Motor_ref_2"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "diameter": "motor_bore",
+      "height": 40,
+      "base": [
+        "-1*a",
+        "1*a",
+        "motor_base"
+      ],
+      "operation": "new",
+      "name": "Insercao_motor_ref_2",
+      "body_name": "Insercao_motor_ref_2"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "diameter": "prop_d",
+      "height": "2*prop_axial_half",
+      "base": [
+        "-1*a",
+        "1*a",
+        "prop_plane-prop_axial_half"
+      ],
+      "operation": "new",
+      "name": "Prop_ref_2",
+      "body_name": "Prop_ref_2"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "diameter": 6.4,
+      "height": "r02_fc_nut_h",
+      "base": [
+        "-1*fc_pitch/2",
+        "1*fc_pitch/2",
+        "r02_fc_mount_z-r02_upper_boss_h-r02_fc_nut_h"
+      ],
+      "operation": "new",
+      "name": "Porca_FC_ref_2",
+      "body_name": "Porca_FC_ref_2"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "diameter": "fc_hole",
+      "height": "r02_fc_nut_h",
+      "base": [
+        "-1*fc_pitch/2",
+        "1*fc_pitch/2",
+        "r02_fc_mount_z-r02_upper_boss_h-r02_fc_nut_h"
+      ],
+      "operation": "cut",
+      "targets": [
+        "Porca_FC_ref_2"
+      ],
+      "name": "Passagem_porcas_ref_2"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "diameter": 2.9,
+      "height": "r02_upper_boss_h+r02_fc_nut_h+r02_fc_tip_extra+r02_pcb_t",
+      "base": [
+        "-1*fc_pitch/2",
+        "1*fc_pitch/2",
+        "r02_fc_mount_z-r02_upper_boss_h-r02_fc_nut_h-r02_fc_tip_extra"
+      ],
+      "operation": "new",
+      "name": "Parafuso_FC_ref_2",
+      "body_name": "Parafuso_FC_ref_2"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "diameter": 5,
+      "height": 12,
+      "base": [
+        "-1*fc_pitch/2",
+        "1*fc_pitch/2",
+        "r02_fc_mount_z+r02_pcb_t"
+      ],
+      "operation": "new",
+      "name": "Ferramenta_FC_ref_2",
+      "body_name": "Ferramenta_FC_ref_2"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "diameter": "fc_hole",
+      "height": "r02_pcb_t",
+      "base": [
+        "-1*fc_pitch/2",
+        "-1*fc_pitch/2",
+        "r02_fc_mount_z"
+      ],
+      "operation": "cut",
+      "targets": [
+        "PCB_29_ref"
+      ],
+      "name": "Furo_PCB_ref_3"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "diameter": 7,
+      "height": "motor_length",
+      "base": [
+        "-1*a",
+        "-1*a",
+        "motor_base"
+      ],
+      "operation": "new",
+      "name": "Motor_ref_3",
+      "body_name": "Motor_ref_3"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "diameter": "motor_bore",
+      "height": 40,
+      "base": [
+        "-1*a",
+        "-1*a",
+        "motor_base"
+      ],
+      "operation": "new",
+      "name": "Insercao_motor_ref_3",
+      "body_name": "Insercao_motor_ref_3"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "diameter": "prop_d",
+      "height": "2*prop_axial_half",
+      "base": [
+        "-1*a",
+        "-1*a",
+        "prop_plane-prop_axial_half"
+      ],
+      "operation": "new",
+      "name": "Prop_ref_3",
+      "body_name": "Prop_ref_3"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "diameter": 6.4,
+      "height": "r02_fc_nut_h",
+      "base": [
+        "-1*fc_pitch/2",
+        "-1*fc_pitch/2",
+        "r02_fc_mount_z-r02_upper_boss_h-r02_fc_nut_h"
+      ],
+      "operation": "new",
+      "name": "Porca_FC_ref_3",
+      "body_name": "Porca_FC_ref_3"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "diameter": "fc_hole",
+      "height": "r02_fc_nut_h",
+      "base": [
+        "-1*fc_pitch/2",
+        "-1*fc_pitch/2",
+        "r02_fc_mount_z-r02_upper_boss_h-r02_fc_nut_h"
+      ],
+      "operation": "cut",
+      "targets": [
+        "Porca_FC_ref_3"
+      ],
+      "name": "Passagem_porcas_ref_3"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "diameter": 2.9,
+      "height": "r02_upper_boss_h+r02_fc_nut_h+r02_fc_tip_extra+r02_pcb_t",
+      "base": [
+        "-1*fc_pitch/2",
+        "-1*fc_pitch/2",
+        "r02_fc_mount_z-r02_upper_boss_h-r02_fc_nut_h-r02_fc_tip_extra"
+      ],
+      "operation": "new",
+      "name": "Parafuso_FC_ref_3",
+      "body_name": "Parafuso_FC_ref_3"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "diameter": 5,
+      "height": 12,
+      "base": [
+        "-1*fc_pitch/2",
+        "-1*fc_pitch/2",
+        "r02_fc_mount_z+r02_pcb_t"
+      ],
+      "operation": "new",
+      "name": "Ferramenta_FC_ref_3",
+      "body_name": "Ferramenta_FC_ref_3"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "diameter": "fc_hole",
+      "height": "r02_pcb_t",
+      "base": [
+        "1*fc_pitch/2",
+        "-1*fc_pitch/2",
+        "r02_fc_mount_z"
+      ],
+      "operation": "cut",
+      "targets": [
+        "PCB_29_ref"
+      ],
+      "name": "Furo_PCB_ref_4"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "diameter": 7,
+      "height": "motor_length",
+      "base": [
+        "1*a",
+        "-1*a",
+        "motor_base"
+      ],
+      "operation": "new",
+      "name": "Motor_ref_4",
+      "body_name": "Motor_ref_4"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "diameter": "motor_bore",
+      "height": 40,
+      "base": [
+        "1*a",
+        "-1*a",
+        "motor_base"
+      ],
+      "operation": "new",
+      "name": "Insercao_motor_ref_4",
+      "body_name": "Insercao_motor_ref_4"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "diameter": "prop_d",
+      "height": "2*prop_axial_half",
+      "base": [
+        "1*a",
+        "-1*a",
+        "prop_plane-prop_axial_half"
+      ],
+      "operation": "new",
+      "name": "Prop_ref_4",
+      "body_name": "Prop_ref_4"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "diameter": 6.4,
+      "height": "r02_fc_nut_h",
+      "base": [
+        "1*fc_pitch/2",
+        "-1*fc_pitch/2",
+        "r02_fc_mount_z-r02_upper_boss_h-r02_fc_nut_h"
+      ],
+      "operation": "new",
+      "name": "Porca_FC_ref_4",
+      "body_name": "Porca_FC_ref_4"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "diameter": "fc_hole",
+      "height": "r02_fc_nut_h",
+      "base": [
+        "1*fc_pitch/2",
+        "-1*fc_pitch/2",
+        "r02_fc_mount_z-r02_upper_boss_h-r02_fc_nut_h"
+      ],
+      "operation": "cut",
+      "targets": [
+        "Porca_FC_ref_4"
+      ],
+      "name": "Passagem_porcas_ref_4"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "diameter": 2.9,
+      "height": "r02_upper_boss_h+r02_fc_nut_h+r02_fc_tip_extra+r02_pcb_t",
+      "base": [
+        "1*fc_pitch/2",
+        "-1*fc_pitch/2",
+        "r02_fc_mount_z-r02_upper_boss_h-r02_fc_nut_h-r02_fc_tip_extra"
+      ],
+      "operation": "new",
+      "name": "Parafuso_FC_ref_4",
+      "body_name": "Parafuso_FC_ref_4"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "diameter": 5,
+      "height": 12,
+      "base": [
+        "1*fc_pitch/2",
+        "-1*fc_pitch/2",
+        "r02_fc_mount_z+r02_pcb_t"
+      ],
+      "operation": "new",
+      "name": "Ferramenta_FC_ref_4",
+      "body_name": "Ferramenta_FC_ref_4"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "diameter": "r02_insert_od",
+      "height": "r02_insert_h",
+      "base": [
+        "r02_riser_x",
+        "r02_riser_y",
+        "root_z+fc_t/2"
+      ],
+      "operation": "new",
+      "name": "Inserto_M2_ref_1",
+      "body_name": "Inserto_M2_ref_1"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "diameter": "r02_riser_id",
+      "height": "r02_insert_h",
+      "base": [
+        "r02_riser_x",
+        "r02_riser_y",
+        "root_z+fc_t/2"
+      ],
+      "operation": "cut",
+      "targets": [
+        "Inserto_M2_ref_1"
+      ],
+      "name": "Rosca_ref_vazio_1"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "diameter": 3.8,
+      "height": "r02_fc_hardware_h",
+      "base": [
+        "r02_riser_x",
+        "r02_riser_y",
+        "root_z-fc_t/2-r02_fc_hardware_h"
+      ],
+      "operation": "new",
+      "name": "Cabeca_M2_ref_1",
+      "body_name": "Cabeca_M2_ref_1"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "diameter": 1.9,
+      "height": 5,
+      "base": [
+        "r02_riser_x",
+        "r02_riser_y",
+        "root_z-fc_t/2"
+      ],
+      "operation": "new",
+      "name": "Parafuso_M2_ref_1",
+      "body_name": "Parafuso_M2_ref_1"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "diameter": 3,
+      "height": 10,
+      "base": [
+        "r02_riser_x",
+        "r02_riser_y",
+        "root_z-fc_t/2-r02_fc_hardware_h-10 mm"
+      ],
+      "operation": "new",
+      "name": "Ferramenta_M2_ref_1",
+      "body_name": "Ferramenta_M2_ref_1"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "diameter": "r02_insert_od",
+      "height": "r02_insert_h",
+      "base": [
+        "-r02_riser_y",
+        "r02_riser_x",
+        "root_z+fc_t/2"
+      ],
+      "operation": "new",
+      "name": "Inserto_M2_ref_2",
+      "body_name": "Inserto_M2_ref_2"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "diameter": "r02_riser_id",
+      "height": "r02_insert_h",
+      "base": [
+        "-r02_riser_y",
+        "r02_riser_x",
+        "root_z+fc_t/2"
+      ],
+      "operation": "cut",
+      "targets": [
+        "Inserto_M2_ref_2"
+      ],
+      "name": "Rosca_ref_vazio_2"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "diameter": 3.8,
+      "height": "r02_fc_hardware_h",
+      "base": [
+        "-r02_riser_y",
+        "r02_riser_x",
+        "root_z-fc_t/2-r02_fc_hardware_h"
+      ],
+      "operation": "new",
+      "name": "Cabeca_M2_ref_2",
+      "body_name": "Cabeca_M2_ref_2"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "diameter": 1.9,
+      "height": 5,
+      "base": [
+        "-r02_riser_y",
+        "r02_riser_x",
+        "root_z-fc_t/2"
+      ],
+      "operation": "new",
+      "name": "Parafuso_M2_ref_2",
+      "body_name": "Parafuso_M2_ref_2"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "diameter": 3,
+      "height": 10,
+      "base": [
+        "-r02_riser_y",
+        "r02_riser_x",
+        "root_z-fc_t/2-r02_fc_hardware_h-10 mm"
+      ],
+      "operation": "new",
+      "name": "Ferramenta_M2_ref_2",
+      "body_name": "Ferramenta_M2_ref_2"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "diameter": "r02_insert_od",
+      "height": "r02_insert_h",
+      "base": [
+        "-r02_riser_x",
+        "-r02_riser_y",
+        "root_z+fc_t/2"
+      ],
+      "operation": "new",
+      "name": "Inserto_M2_ref_3",
+      "body_name": "Inserto_M2_ref_3"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "diameter": "r02_riser_id",
+      "height": "r02_insert_h",
+      "base": [
+        "-r02_riser_x",
+        "-r02_riser_y",
+        "root_z+fc_t/2"
+      ],
+      "operation": "cut",
+      "targets": [
+        "Inserto_M2_ref_3"
+      ],
+      "name": "Rosca_ref_vazio_3"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "diameter": 3.8,
+      "height": "r02_fc_hardware_h",
+      "base": [
+        "-r02_riser_x",
+        "-r02_riser_y",
+        "root_z-fc_t/2-r02_fc_hardware_h"
+      ],
+      "operation": "new",
+      "name": "Cabeca_M2_ref_3",
+      "body_name": "Cabeca_M2_ref_3"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "diameter": 1.9,
+      "height": 5,
+      "base": [
+        "-r02_riser_x",
+        "-r02_riser_y",
+        "root_z-fc_t/2"
+      ],
+      "operation": "new",
+      "name": "Parafuso_M2_ref_3",
+      "body_name": "Parafuso_M2_ref_3"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "diameter": 3,
+      "height": 10,
+      "base": [
+        "-r02_riser_x",
+        "-r02_riser_y",
+        "root_z-fc_t/2-r02_fc_hardware_h-10 mm"
+      ],
+      "operation": "new",
+      "name": "Ferramenta_M2_ref_3",
+      "body_name": "Ferramenta_M2_ref_3"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "diameter": "r02_insert_od",
+      "height": "r02_insert_h",
+      "base": [
+        "r02_riser_y",
+        "-r02_riser_x",
+        "root_z+fc_t/2"
+      ],
+      "operation": "new",
+      "name": "Inserto_M2_ref_4",
+      "body_name": "Inserto_M2_ref_4"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "diameter": "r02_riser_id",
+      "height": "r02_insert_h",
+      "base": [
+        "r02_riser_y",
+        "-r02_riser_x",
+        "root_z+fc_t/2"
+      ],
+      "operation": "cut",
+      "targets": [
+        "Inserto_M2_ref_4"
+      ],
+      "name": "Rosca_ref_vazio_4"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "diameter": 3.8,
+      "height": "r02_fc_hardware_h",
+      "base": [
+        "r02_riser_y",
+        "-r02_riser_x",
+        "root_z-fc_t/2-r02_fc_hardware_h"
+      ],
+      "operation": "new",
+      "name": "Cabeca_M2_ref_4",
+      "body_name": "Cabeca_M2_ref_4"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "diameter": 1.9,
+      "height": 5,
+      "base": [
+        "r02_riser_y",
+        "-r02_riser_x",
+        "root_z-fc_t/2"
+      ],
+      "operation": "new",
+      "name": "Parafuso_M2_ref_4",
+      "body_name": "Parafuso_M2_ref_4"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "diameter": 3,
+      "height": 10,
+      "base": [
+        "r02_riser_y",
+        "-r02_riser_x",
+        "root_z-fc_t/2-r02_fc_hardware_h-10 mm"
+      ],
+      "operation": "new",
+      "name": "Ferramenta_M2_ref_4",
+      "body_name": "Ferramenta_M2_ref_4"
+    }
+  },
+  {
+    "command": "material.assign",
+    "params": {
+      "bodies": [
+        "PCB_29_ref",
+        "Reserva_31_ref",
+        "Comp_inferiores_ref",
+        "Comp_superiores_ref",
+        "USB_ref"
+      ],
+      "material": "R02_Eletronica_ref"
+    }
+  },
+  {
+    "command": "material.assign",
+    "params": {
+      "bodies": [
+        "Cabo_USB_insercao_ref",
+        "Insercao_placa_ref"
+      ],
+      "material": "R02_Envelope_ref"
+    }
+  },
+  {
+    "command": "material.assign",
+    "params": {
+      "bodies": [
+        "Prop_ref_1",
+        "Prop_ref_2",
+        "Prop_ref_3",
+        "Prop_ref_4"
+      ],
+      "material": "R02_Helice_ref"
+    }
+  },
+  {
+    "command": "material.assign",
+    "params": {
+      "bodies": [
+        "Motor_ref_1",
+        "Insercao_motor_ref_1",
+        "Porca_FC_ref_1",
+        "Parafuso_FC_ref_1",
+        "Motor_ref_2",
+        "Insercao_motor_ref_2",
+        "Porca_FC_ref_2",
+        "Parafuso_FC_ref_2",
+        "Motor_ref_3",
+        "Insercao_motor_ref_3",
+        "Porca_FC_ref_3",
+        "Parafuso_FC_ref_3",
+        "Motor_ref_4",
+        "Insercao_motor_ref_4",
+        "Porca_FC_ref_4",
+        "Parafuso_FC_ref_4",
+        "Inserto_M2_ref_1",
+        "Cabeca_M2_ref_1",
+        "Parafuso_M2_ref_1",
+        "Inserto_M2_ref_2",
+        "Cabeca_M2_ref_2",
+        "Parafuso_M2_ref_2",
+        "Inserto_M2_ref_3",
+        "Cabeca_M2_ref_3",
+        "Parafuso_M2_ref_3",
+        "Inserto_M2_ref_4",
+        "Cabeca_M2_ref_4",
+        "Parafuso_M2_ref_4"
+      ],
+      "material": "R02_Hardware_ref"
+    }
+  },
+  {
+    "command": "material.assign",
+    "params": {
+      "bodies": [
+        "Ferramenta_FC_ref_1",
+        "Ferramenta_FC_ref_2",
+        "Ferramenta_FC_ref_3",
+        "Ferramenta_FC_ref_4",
+        "Ferramenta_M2_ref_1",
+        "Ferramenta_M2_ref_2",
+        "Ferramenta_M2_ref_3",
+        "Ferramenta_M2_ref_4"
+      ],
+      "material": "R02_Envelope_ref"
+    }
+  },
+  {
+    "command": "inspect.interference",
+    "params": {
+      "bodies": [
+        "Chassi",
+        "Espacador_FC",
+        "Espacador_FC (2)",
+        "Espacador_FC (3)",
+        "Espacador_FC (4)"
+      ],
+      "against": [
+        "PCB_29_ref",
+        "Reserva_31_ref",
+        "Comp_inferiores_ref",
+        "Comp_superiores_ref",
+        "USB_ref",
+        "Cabo_USB_insercao_ref",
+        "Insercao_placa_ref",
+        "Prop_ref_1",
+        "Prop_ref_2",
+        "Prop_ref_3",
+        "Prop_ref_4",
+        "Motor_ref_1",
+        "Insercao_motor_ref_1",
+        "Porca_FC_ref_1",
+        "Parafuso_FC_ref_1",
+        "Motor_ref_2",
+        "Insercao_motor_ref_2",
+        "Porca_FC_ref_2",
+        "Parafuso_FC_ref_2",
+        "Motor_ref_3",
+        "Insercao_motor_ref_3",
+        "Porca_FC_ref_3",
+        "Parafuso_FC_ref_3",
+        "Motor_ref_4",
+        "Insercao_motor_ref_4",
+        "Porca_FC_ref_4",
+        "Parafuso_FC_ref_4",
+        "Inserto_M2_ref_1",
+        "Cabeca_M2_ref_1",
+        "Parafuso_M2_ref_1",
+        "Inserto_M2_ref_2",
+        "Cabeca_M2_ref_2",
+        "Parafuso_M2_ref_2",
+        "Inserto_M2_ref_3",
+        "Cabeca_M2_ref_3",
+        "Parafuso_M2_ref_3",
+        "Inserto_M2_ref_4",
+        "Cabeca_M2_ref_4",
+        "Parafuso_M2_ref_4",
+        "Ferramenta_FC_ref_1",
+        "Ferramenta_FC_ref_2",
+        "Ferramenta_FC_ref_3",
+        "Ferramenta_FC_ref_4",
+        "Ferramenta_M2_ref_1",
+        "Ferramenta_M2_ref_2",
+        "Ferramenta_M2_ref_3",
+        "Ferramenta_M2_ref_4"
+      ],
+      "budget_s": 180
+    }
+  }
+]

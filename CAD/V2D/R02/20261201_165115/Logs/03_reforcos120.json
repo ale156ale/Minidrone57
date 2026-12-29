@@ -1,0 +1,203 @@
+[
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "diameter": "r02_brace_d",
+      "height": "sqrt(((tie_ring_r-r02_brace_anchor_r)*(0.965925826289068))^2+((tie_ring_r-r02_brace_anchor_r)*(-0.258819045102521))^2+(r02_brace_tip_z-r02_brace_anchor_z)^2)",
+      "base": [
+        "a+r02_brace_anchor_r*(0.965925826289068)",
+        "a+r02_brace_anchor_r*(-0.258819045102521)",
+        "r02_brace_anchor_z"
+      ],
+      "axis": [
+        "((tie_ring_r-r02_brace_anchor_r)*(0.965925826289068))/(sqrt(((tie_ring_r-r02_brace_anchor_r)*(0.965925826289068))^2+((tie_ring_r-r02_brace_anchor_r)*(-0.258819045102521))^2+(r02_brace_tip_z-r02_brace_anchor_z)^2))",
+        "((tie_ring_r-r02_brace_anchor_r)*(-0.258819045102521))/(sqrt(((tie_ring_r-r02_brace_anchor_r)*(0.965925826289068))^2+((tie_ring_r-r02_brace_anchor_r)*(-0.258819045102521))^2+(r02_brace_tip_z-r02_brace_anchor_z)^2))",
+        "(r02_brace_tip_z-r02_brace_anchor_z)/(sqrt(((tie_ring_r-r02_brace_anchor_r)*(0.965925826289068))^2+((tie_ring_r-r02_brace_anchor_r)*(-0.258819045102521))^2+(r02_brace_tip_z-r02_brace_anchor_z)^2))"
+      ],
+      "operation": "join",
+      "targets": [
+        "Chassi"
+      ],
+      "name": "R02_Reforco_obliquo_120_1"
+    }
+  },
+  {
+    "command": "solid.sphere",
+    "params": {
+      "diameter": "r02_brace_d",
+      "center": [
+        "a+r02_brace_anchor_r*(0.965925826289068)",
+        "a+r02_brace_anchor_r*(-0.258819045102521)",
+        "r02_brace_anchor_z"
+      ],
+      "operation": "join",
+      "targets": [
+        "Chassi"
+      ],
+      "name": "R02_Terminal_arredondado_1_motor"
+    }
+  },
+  {
+    "command": "solid.sphere",
+    "params": {
+      "diameter": "r02_brace_d",
+      "center": [
+        "a+tie_ring_r*(0.965925826289068)",
+        "a+tie_ring_r*(-0.258819045102521)",
+        "r02_brace_tip_z"
+      ],
+      "operation": "join",
+      "targets": [
+        "Chassi"
+      ],
+      "name": "R02_Terminal_arredondado_1_anel"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "diameter": "r02_brace_d",
+      "height": "sqrt(((tie_ring_r-r02_brace_anchor_r)*(-0.258819045102521))^2+((tie_ring_r-r02_brace_anchor_r)*(0.965925826289068))^2+(r02_brace_tip_z-r02_brace_anchor_z)^2)",
+      "base": [
+        "a+r02_brace_anchor_r*(-0.258819045102521)",
+        "a+r02_brace_anchor_r*(0.965925826289068)",
+        "r02_brace_anchor_z"
+      ],
+      "axis": [
+        "((tie_ring_r-r02_brace_anchor_r)*(-0.258819045102521))/(sqrt(((tie_ring_r-r02_brace_anchor_r)*(-0.258819045102521))^2+((tie_ring_r-r02_brace_anchor_r)*(0.965925826289068))^2+(r02_brace_tip_z-r02_brace_anchor_z)^2))",
+        "((tie_ring_r-r02_brace_anchor_r)*(0.965925826289068))/(sqrt(((tie_ring_r-r02_brace_anchor_r)*(-0.258819045102521))^2+((tie_ring_r-r02_brace_anchor_r)*(0.965925826289068))^2+(r02_brace_tip_z-r02_brace_anchor_z)^2))",
+        "(r02_brace_tip_z-r02_brace_anchor_z)/(sqrt(((tie_ring_r-r02_brace_anchor_r)*(-0.258819045102521))^2+((tie_ring_r-r02_brace_anchor_r)*(0.965925826289068))^2+(r02_brace_tip_z-r02_brace_anchor_z)^2))"
+      ],
+      "operation": "join",
+      "targets": [
+        "Chassi"
+      ],
+      "name": "R02_Reforco_obliquo_120_2"
+    }
+  },
+  {
+    "command": "solid.sphere",
+    "params": {
+      "diameter": "r02_brace_d",
+      "center": [
+        "a+r02_brace_anchor_r*(-0.258819045102521)",
+        "a+r02_brace_anchor_r*(0.965925826289068)",
+        "r02_brace_anchor_z"
+      ],
+      "operation": "join",
+      "targets": [
+        "Chassi"
+      ],
+      "name": "R02_Terminal_arredondado_2_motor"
+    }
+  },
+  {
+    "command": "solid.sphere",
+    "params": {
+      "diameter": "r02_brace_d",
+      "center": [
+        "a+tie_ring_r*(-0.258819045102521)",
+        "a+tie_ring_r*(0.965925826289068)",
+        "r02_brace_tip_z"
+      ],
+      "operation": "join",
+      "targets": [
+        "Chassi"
+      ],
+      "name": "R02_Terminal_arredondado_2_anel"
+    }
+  },
+  {
+    "command": "solid.pattern.circular",
+    "params": {
+      "features": [
+        "R02_Reforco_obliquo_120_1",
+        "R02_Terminal_arredondado_1_motor",
+        "R02_Terminal_arredondado_1_anel",
+        "R02_Reforco_obliquo_120_2",
+        "R02_Terminal_arredondado_2_motor",
+        "R02_Terminal_arredondado_2_anel"
+      ],
+      "axis": "Z",
+      "count": 4,
+      "join": true,
+      "name": "R02_Oito_reforcos_120"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "diameter": "motor_bore",
+      "height": "motor_mount_h",
+      "base": [
+        "1*a",
+        "1*a",
+        "motor_base"
+      ],
+      "operation": "cut",
+      "targets": [
+        "Chassi"
+      ],
+      "name": "R02_Acesso_motor_preservado_1"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "diameter": "motor_bore",
+      "height": "motor_mount_h",
+      "base": [
+        "-1*a",
+        "1*a",
+        "motor_base"
+      ],
+      "operation": "cut",
+      "targets": [
+        "Chassi"
+      ],
+      "name": "R02_Acesso_motor_preservado_2"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "diameter": "motor_bore",
+      "height": "motor_mount_h",
+      "base": [
+        "-1*a",
+        "-1*a",
+        "motor_base"
+      ],
+      "operation": "cut",
+      "targets": [
+        "Chassi"
+      ],
+      "name": "R02_Acesso_motor_preservado_3"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "diameter": "motor_bore",
+      "height": "motor_mount_h",
+      "base": [
+        "1*a",
+        "-1*a",
+        "motor_base"
+      ],
+      "operation": "cut",
+      "targets": [
+        "Chassi"
+      ],
+      "name": "R02_Acesso_motor_preservado_4"
+    }
+  },
+  {
+    "command": "measure",
+    "params": {}
+  },
+  {
+    "command": "edit.checkpoint",
+    "params": {}
+  }
+]

@@ -1,0 +1,17 @@
+# ============================================================
+# MiniDrone57 — version-control exclusions
+# (everything stays on disk; nothing is deleted)
+# ============================================================
+# --- Python bytecode ---
+__pycache__/
+*.py[cod]
+# --- CAD/slicer lock files (nested-repo convention) ---
+*.lock
+# --- SQLite registries ---
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+*.sqlite3-journal
+# --- OS ---
+.DS_Store
+Thumbs.db

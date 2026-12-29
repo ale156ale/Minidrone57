@@ -1,0 +1,40 @@
+[
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "2*a-ring_od+2*r02_bridge_overlap",
+      "width": "r02_bridge_w",
+      "height": "r02_bridge_h",
+      "center": [
+        0,
+        "a",
+        "ring_z+r02_bridge_h/2"
+      ],
+      "operation": "join",
+      "targets": [
+        "Chassi"
+      ],
+      "name": "R02_Ponte_entre_aneis_Q1_Q2"
+    }
+  },
+  {
+    "command": "solid.pattern.circular",
+    "params": {
+      "features": [
+        "R02_Ponte_entre_aneis_Q1_Q2"
+      ],
+      "axis": "Z",
+      "count": 4,
+      "name": "R02_Quatro_pontes",
+      "join": true
+    }
+  },
+  {
+    "command": "measure",
+    "params": {}
+  },
+  {
+    "command": "edit.checkpoint",
+    "params": {}
+  }
+]

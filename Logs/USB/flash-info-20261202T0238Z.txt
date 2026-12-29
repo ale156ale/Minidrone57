@@ -1,0 +1,3 @@
+flash_info
+###ERROR IN input: UNKNOWN COMMAND, TRY 'HELP'###
+# 

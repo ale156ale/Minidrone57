@@ -1,0 +1,42 @@
+{
+  "all_unchanged": true,
+  "files": [
+    {
+      "path": "~/Minidrone57-Windows/Chassis V2/MD57-CAD-003_Chassi_V2D_SolidCraft.md",
+      "bytes": 12911,
+      "sha256": "5e15d9001fb0a71dbd5888b3964557577cc4f86793c9f3e9db948a8a69ebdfb5"
+    },
+    {
+      "path": "~/Minidrone57-Windows/Perfil Processo Creality Print/Minidrone57.json",
+      "bytes": 2188,
+      "sha256": "a8c79d250ab2c2269bd142815cea7d838bb2937a3ec0681278eb639eeb8b0fb9"
+    },
+    {
+      "path": "~/Minidrone57-Windows/Perfil Processo Creality Print/Minidrone57_ABS_filamento.json",
+      "bytes": 1480,
+      "sha256": "a9e7202f6f114c258ce00ea63a2fb0140410070d534d7ec5c570fcb9b6683c8a"
+    },
+    {
+      "path": "~/Minidrone57-Windows/CAD/Calibration/Native/MD57_Calibracao_Motores.sc",
+      "bytes": 2796921,
+      "sha256": "30a970f1efd8dbfdcd74991051069a8c1bc413fe7010a122cff4879130d36d3a"
+    },
+    {
+      "path": "~/Minidrone57-Windows/CAD/Calibration/Native/MD57_Calibracao_FC.sc",
+      "bytes": 3052513,
+      "sha256": "d65f769f38dc9384cd5408df5f3be455ab221fc3e1d0354dad79889b0cab8d07"
+    },
+    {
+      "path": "~/Minidrone57-Windows/CAD/Calibration/Print/MD57_20261201_155121/Perfis/Machine.json",
+      "sha256": "6b3b157a3b1dff1bd3b6defd3bfa6a6357ddaeca9bc50c52dd0ed64622840531"
+    },
+    {
+      "path": "~/Minidrone57-Windows/CAD/Calibration/Print/MD57_20261201_155121/Perfis/Minidrone57.json",
+      "sha256": "9cfc21f29d443a43294e0f2ab6bd02bc9859f4688f41f0d54727282dd7823473"
+    },
+    {
+      "path": "~/Minidrone57-Windows/CAD/Calibration/Print/MD57_20261201_155121/Perfis/Minidrone57_ABS_filamento.json",
+      "sha256": "998872d272f10037606f332a64a342471abaf5d9fdcf614fcb32934665ea43f6"
+    }
+  ]
+}

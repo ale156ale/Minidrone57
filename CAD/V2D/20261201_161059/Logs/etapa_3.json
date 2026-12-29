@@ -1,0 +1,117 @@
+[
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "diameter": "motor_outer",
+      "height": "motor_base+motor_mount_h",
+      "base": [
+        "a",
+        "a",
+        0
+      ],
+      "operation": "join",
+      "targets": [
+        "Q1"
+      ],
+      "name": "Alojamento_e_pe"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "diameter": "foot_wire_bore",
+      "height": "motor_base",
+      "base": [
+        "a",
+        "a",
+        0
+      ],
+      "operation": "cut",
+      "targets": [
+        "Q1"
+      ],
+      "name": "Passagem_inferior_aberta"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "diameter": "motor_bore",
+      "height": "motor_mount_h",
+      "base": [
+        "a",
+        "a",
+        "motor_base"
+      ],
+      "operation": "cut",
+      "targets": [
+        "Q1"
+      ],
+      "name": "Alojamento_7p1_com_batente"
+    }
+  },
+  {
+    "command": "sketch.create",
+    "params": {
+      "name": "Janela_fios",
+      "plane": {
+        "origin": [
+          "a",
+          "a",
+          "wire_z"
+        ],
+        "x_dir": [
+          -0.7071067811865475,
+          0.7071067811865475,
+          0
+        ],
+        "y_dir": [
+          0,
+          0,
+          1
+        ]
+      }
+    }
+  },
+  {
+    "command": "sketch.rectangle.two_point",
+    "params": {
+      "p0": [
+        "-wire_exit/2",
+        "wire_z-wire_z"
+      ],
+      "p1": [
+        "wire_exit/2",
+        "wire_h"
+      ]
+    }
+  },
+  {
+    "command": "sketch.solve",
+    "params": {}
+  },
+  {
+    "command": "sketch.finish",
+    "params": {}
+  },
+  {
+    "command": "solid.extrude",
+    "params": {
+      "sketch": "Janela_fios",
+      "distance": "motor_outer/2+1 mm",
+      "operation": "cut",
+      "targets": [
+        "Q1"
+      ],
+      "name": "Saida_fios_3mm_aberta"
+    }
+  },
+  {
+    "command": "measure",
+    "params": {}
+  },
+  {
+    "command": "edit.checkpoint",
+    "params": {}
+  }
+]

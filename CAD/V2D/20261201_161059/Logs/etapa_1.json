@@ -1,0 +1,372 @@
+[
+  {
+    "command": "file.new",
+    "params": {
+      "name": "MD57_V2D_A"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "wheelbase",
+      "expression": "95 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "motor_r",
+      "expression": "wheelbase/2"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "a",
+      "expression": "motor_r/sqrt(2)"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "prop_d",
+      "expression": "57 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "ring_id",
+      "expression": "61 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "ring_od",
+      "expression": "63.4 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "ring_h",
+      "expression": "5 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "prop_plane",
+      "expression": "24 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "prop_axial_half",
+      "expression": "0.7 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "ring_z",
+      "expression": "prop_plane-ring_h/2"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "motor_base",
+      "expression": "3 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "motor_length",
+      "expression": "17 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "motor_outer",
+      "expression": "9.5 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "motor_bore",
+      "expression": "7.1 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "motor_mount_h",
+      "expression": "6 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "foot_wire_bore",
+      "expression": "5.5 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "wire_exit",
+      "expression": "3 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "wire_z",
+      "expression": "1 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "wire_h",
+      "expression": "3.5 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "tip_z",
+      "expression": "3.5 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "drop",
+      "expression": "17 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "root_z",
+      "expression": "tip_z+drop"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "fc_size",
+      "expression": "34 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "fc_opening",
+      "expression": "20 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "fc_t",
+      "expression": "1.6 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "fc_pitch",
+      "expression": "25.5 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "fc_hole",
+      "expression": "3 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "fc_boss_d",
+      "expression": "6.5 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "fc_boss_h",
+      "expression": "3.5 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "root_u",
+      "expression": "fc_size/sqrt(2)"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "span",
+      "expression": "motor_r-root_u"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "slope",
+      "expression": "atan(drop/span)",
+      "unit": "deg"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "arm_w",
+      "expression": "5 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "arm_t",
+      "expression": "2.4 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "root_w",
+      "expression": "8 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "root_inset",
+      "expression": "3 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "root_overlap",
+      "expression": "0.8 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "taper_end",
+      "expression": "30 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "tie_d",
+      "expression": "2.4 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "tie_v",
+      "expression": "5 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "tie_ring_r",
+      "expression": "(ring_id+ring_od)/4"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "tie_u",
+      "expression": "motor_r-sqrt(tie_ring_r^2-tie_v^2)"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "tie_z",
+      "expression": "ring_z+0.2 mm"
+    }
+  },
+  {
+    "command": "sketch.create",
+    "params": {
+      "name": "Raiz_plana",
+      "plane": {
+        "origin": [
+          "(root_u-root_inset)/sqrt(2)",
+          "(root_u-root_inset)/sqrt(2)",
+          "root_z"
+        ],
+        "x_dir": [
+          -0.7071067811865475,
+          0.7071067811865475,
+          0
+        ],
+        "y_dir": [
+          0,
+          0,
+          1
+        ]
+      }
+    }
+  },
+  {
+    "command": "sketch.rectangle.two_point",
+    "params": {
+      "p0": [
+        "-(root_w)/2",
+        "-(arm_t)/2"
+      ],
+      "p1": [
+        "(root_w)/2",
+        "(arm_t)/2"
+      ]
+    }
+  },
+  {
+    "command": "sketch.solve",
+    "params": {}
+  },
+  {
+    "command": "sketch.finish",
+    "params": {}
+  },
+  {
+    "command": "solid.extrude",
+    "params": {
+      "sketch": "Raiz_plana",
+      "distance": "root_inset+root_overlap",
+      "operation": "new",
+      "name": "Raiz_sobreposicao_FC",
+      "body_name": "Q1"
+    }
+  },
+  {
+    "command": "measure",
+    "params": {}
+  },
+  {
+    "command": "edit.checkpoint",
+    "params": {}
+  }
+]

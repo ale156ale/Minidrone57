@@ -1,0 +1,68 @@
+{
+  "A60": {
+    "triangles": 52674,
+    "mesh_volume_mm3": 8873.461869428893,
+    "CAD_volume_mm3": 8877.807205232339,
+    "volume_error_pct": -0.04894604830891769,
+    "closed": true,
+    "components": 1,
+    "nonmanifold_edges": 0,
+    "orientation_errors": 0,
+    "bbox": {
+      "min": [
+        -64.78646850585938,
+        -64.78646850585938,
+        0.0
+      ],
+      "max": [
+        64.78646850585938,
+        64.78756713867188,
+        26.5
+      ]
+    }
+  },
+  "L60": {
+    "triangles": 52048,
+    "mesh_volume_mm3": 8637.512654201038,
+    "CAD_volume_mm3": 8641.852737577601,
+    "volume_error_pct": -0.050221677091188965,
+    "closed": true,
+    "components": 1,
+    "nonmanifold_edges": 0,
+    "orientation_errors": 0,
+    "bbox": {
+      "min": [
+        -64.78646850585938,
+        -64.78646850585938,
+        0.0
+      ],
+      "max": [
+        64.78646850585938,
+        64.78756713867188,
+        26.5
+      ]
+    }
+  },
+  "A": {
+    "triangles": 51232,
+    "mesh_volume_mm3": 8952.570106175872,
+    "CAD_volume_mm3": 8957.104115556931,
+    "volume_error_pct": -0.05061914344820506,
+    "closed": true,
+    "components": 1,
+    "nonmanifold_edges": 0,
+    "orientation_errors": 0,
+    "bbox": {
+      "min": [
+        -65.28645324707031,
+        -65.28645324707031,
+        0.0
+      ],
+      "max": [
+        65.28645324707031,
+        65.28645324707031,
+        26.5
+      ]
+    }
+  }
+}

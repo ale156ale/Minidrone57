@@ -1,0 +1,35 @@
+{
+  "captured_at_utc": "2026-12-04T01:58:14+00:00",
+  "host": {
+    "name": "<host>",
+    "system": "Linux",
+    "release": "6.12.118+deb13-amd64",
+    "machine": "x86_64"
+  },
+  "serial_devices": [],
+  "commands": [
+    {
+      "command": [
+        "lsusb"
+      ],
+      "returncode": 0,
+      "stdout": "Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub\nBus 002 Device 001: ID 1d6b:0001 Linux Foundation 1.1 root hub\nBus 002 Device 002: ID 80ee:0021 VirtualBox USB Tablet\n",
+      "stderr": "",
+      "status": "success"
+    },
+    {
+      "command": [
+        "lsusb",
+        "-t"
+      ],
+      "returncode": 0,
+      "stdout": "/:  Bus 001.Port 001: Dev 001, Class=root_hub, Driver=ehci-pci/12p, 480M\n/:  Bus 002.Port 001: Dev 001, Class=root_hub, Driver=ohci-pci/12p, 12M\n    |__ Port 001: Dev 002, If 0, Class=Human Interface Device, Driver=usbhid, 12M\n",
+      "stderr": "",
+      "status": "success"
+    }
+  ],
+  "serial_ports_opened": false,
+  "status": "success",
+  "device_status": "not_detected",
+  "cli_mode": "not_requested"
+}

@@ -1,0 +1,26 @@
+# 此CLI可适配Betaflight_MATEKF411_3.5.X
+name BETAFPV
+resource SERIAL_TX 11 B03
+feature MOTOR_STOP
+map TAER1234
+aux 0 0 0 1300 2100 0 0
+aux 1 1 0 1300 2100 0 0
+rxrange 0 2000 1000
+rxrange 2 2000 1000
+set serialrx_provider = SPEK2048
+set spektrum_sat_bind = 9
+set bat_capacity = 200
+set vbat_max_cell_voltage = 44
+set vbat_min_cell_voltage = 29
+set vbat_warning_cell_voltage = 31
+set runaway_takeoff_prevention = OFF
+set osd_vbat_pos = 2403
+set osd_tim_2_pos = 2422
+set osd_ah_pos = 2126
+set osd_craft_name_pos = 2410
+set osd_warnings_pos = 2345
+set osd_disarmed_pos = 2282
+set cpu_overclock = 108MHZ
+set spektrum_sat_bind=9
+save
+

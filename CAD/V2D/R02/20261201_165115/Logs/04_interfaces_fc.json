@@ -1,0 +1,38 @@
+[
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "diameter": "r02_riser_id",
+      "height": "fc_t",
+      "base": [
+        "r02_riser_x",
+        "r02_riser_y",
+        "root_z-fc_t/2"
+      ],
+      "operation": "cut",
+      "targets": [
+        "Chassi"
+      ],
+      "name": "R02_Interface_M2_espacejador"
+    }
+  },
+  {
+    "command": "solid.pattern.circular",
+    "params": {
+      "features": [
+        "R02_Interface_M2_espacejador"
+      ],
+      "axis": "Z",
+      "count": 4,
+      "name": "R02_Interfaces_espacejadores"
+    }
+  },
+  {
+    "command": "measure",
+    "params": {}
+  },
+  {
+    "command": "edit.checkpoint",
+    "params": {}
+  }
+]

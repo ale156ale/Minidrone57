@@ -1,0 +1,68 @@
+{
+  "assembly_bodies": [
+    "Chassi",
+    "Espacador_FC",
+    "Espacador_FC (2)",
+    "Espacador_FC (3)",
+    "Espacador_FC (4)"
+  ],
+  "electronics": [
+    "PCB_29_ref",
+    "Reserva_31_ref",
+    "Comp_inferiores_ref",
+    "Comp_superiores_ref",
+    "USB_ref",
+    "Cabo_USB_insercao_ref",
+    "Insercao_placa_ref"
+  ],
+  "propellers": [
+    "Prop_ref_1",
+    "Prop_ref_2",
+    "Prop_ref_3",
+    "Prop_ref_4"
+  ],
+  "hardware": [
+    "Motor_ref_1",
+    "Insercao_motor_ref_1",
+    "Porca_FC_ref_1",
+    "Parafuso_FC_ref_1",
+    "Motor_ref_2",
+    "Insercao_motor_ref_2",
+    "Porca_FC_ref_2",
+    "Parafuso_FC_ref_2",
+    "Motor_ref_3",
+    "Insercao_motor_ref_3",
+    "Porca_FC_ref_3",
+    "Parafuso_FC_ref_3",
+    "Motor_ref_4",
+    "Insercao_motor_ref_4",
+    "Porca_FC_ref_4",
+    "Parafuso_FC_ref_4",
+    "Inserto_M2_ref_1",
+    "Cabeca_M2_ref_1",
+    "Parafuso_M2_ref_1",
+    "Inserto_M2_ref_2",
+    "Cabeca_M2_ref_2",
+    "Parafuso_M2_ref_2",
+    "Inserto_M2_ref_3",
+    "Cabeca_M2_ref_3",
+    "Parafuso_M2_ref_3",
+    "Inserto_M2_ref_4",
+    "Cabeca_M2_ref_4",
+    "Parafuso_M2_ref_4"
+  ],
+  "tools": [
+    "Ferramenta_FC_ref_1",
+    "Ferramenta_FC_ref_2",
+    "Ferramenta_FC_ref_3",
+    "Ferramenta_FC_ref_4",
+    "Ferramenta_M2_ref_1",
+    "Ferramenta_M2_ref_2",
+    "Ferramenta_M2_ref_3",
+    "Ferramenta_M2_ref_4"
+  ],
+  "dimensions_status": "HIPÓTESES, exceto motorØ7.2 aprovado pelo operador; confirmar unidade FC e ferragens",
+  "battery": "Sem dimensões reais; envelope não tratado como validado",
+  "lower_M2_attachment": "inserto metálico M2 Ø3.2x3, parafuso inserido por baixo",
+  "FC_mount_formula": "ring_top + 1 + max(componentes inferiores2, boss2+porca2.4+ponta0.4) =32.3"
+}

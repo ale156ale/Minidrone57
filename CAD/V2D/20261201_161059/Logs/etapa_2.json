@@ -1,0 +1,222 @@
+[
+  {
+    "command": "sketch.create",
+    "params": {
+      "name": "Braco_Raiz",
+      "plane": {
+        "origin": [
+          "(root_u)/sqrt(2)",
+          "(root_u)/sqrt(2)",
+          "tip_z+(motor_r-(root_u))*tan(slope)"
+        ],
+        "x_dir": [
+          -0.7071067811865475,
+          0.7071067811865475,
+          0
+        ],
+        "y_dir": [
+          0,
+          0,
+          1
+        ]
+      }
+    }
+  },
+  {
+    "command": "sketch.rectangle.two_point",
+    "params": {
+      "p0": [
+        "-(root_w)/2",
+        "-(arm_t/cos(slope))/2"
+      ],
+      "p1": [
+        "(root_w)/2",
+        "(arm_t/cos(slope))/2"
+      ]
+    }
+  },
+  {
+    "command": "sketch.solve",
+    "params": {}
+  },
+  {
+    "command": "sketch.finish",
+    "params": {}
+  },
+  {
+    "command": "sketch.create",
+    "params": {
+      "name": "Braco_Transicao",
+      "plane": {
+        "origin": [
+          "(taper_end)/sqrt(2)",
+          "(taper_end)/sqrt(2)",
+          "tip_z+(motor_r-(taper_end))*tan(slope)"
+        ],
+        "x_dir": [
+          -0.7071067811865475,
+          0.7071067811865475,
+          0
+        ],
+        "y_dir": [
+          0,
+          0,
+          1
+        ]
+      }
+    }
+  },
+  {
+    "command": "sketch.rectangle.two_point",
+    "params": {
+      "p0": [
+        "-(arm_w)/2",
+        "-(arm_t/cos(slope))/2"
+      ],
+      "p1": [
+        "(arm_w)/2",
+        "(arm_t/cos(slope))/2"
+      ]
+    }
+  },
+  {
+    "command": "sketch.solve",
+    "params": {}
+  },
+  {
+    "command": "sketch.finish",
+    "params": {}
+  },
+  {
+    "command": "sketch.create",
+    "params": {
+      "name": "Braco_Trecho",
+      "plane": {
+        "origin": [
+          "(taper_end-0.5 mm)/sqrt(2)",
+          "(taper_end-0.5 mm)/sqrt(2)",
+          "tip_z+(motor_r-(taper_end-0.5 mm))*tan(slope)"
+        ],
+        "x_dir": [
+          -0.7071067811865475,
+          0.7071067811865475,
+          0
+        ],
+        "y_dir": [
+          0,
+          0,
+          1
+        ]
+      }
+    }
+  },
+  {
+    "command": "sketch.rectangle.two_point",
+    "params": {
+      "p0": [
+        "-(arm_w)/2",
+        "-(arm_t/cos(slope))/2"
+      ],
+      "p1": [
+        "(arm_w)/2",
+        "(arm_t/cos(slope))/2"
+      ]
+    }
+  },
+  {
+    "command": "sketch.solve",
+    "params": {}
+  },
+  {
+    "command": "sketch.finish",
+    "params": {}
+  },
+  {
+    "command": "sketch.create",
+    "params": {
+      "name": "Braco_Ponta",
+      "plane": {
+        "origin": [
+          "(motor_r)/sqrt(2)",
+          "(motor_r)/sqrt(2)",
+          "tip_z+(motor_r-(motor_r))*tan(slope)"
+        ],
+        "x_dir": [
+          -0.7071067811865475,
+          0.7071067811865475,
+          0
+        ],
+        "y_dir": [
+          0,
+          0,
+          1
+        ]
+      }
+    }
+  },
+  {
+    "command": "sketch.rectangle.two_point",
+    "params": {
+      "p0": [
+        "-(arm_w)/2",
+        "-(arm_t/cos(slope))/2"
+      ],
+      "p1": [
+        "(arm_w)/2",
+        "(arm_t/cos(slope))/2"
+      ]
+    }
+  },
+  {
+    "command": "sketch.solve",
+    "params": {}
+  },
+  {
+    "command": "sketch.finish",
+    "params": {}
+  },
+  {
+    "command": "solid.loft",
+    "params": {
+      "sections": [
+        {
+          "sketch": "Braco_Raiz"
+        },
+        {
+          "sketch": "Braco_Transicao"
+        }
+      ],
+      "operation": "join",
+      "targets": [
+        "Q1"
+      ],
+      "name": "Braco_conico_8_para_5"
+    }
+  },
+  {
+    "command": "solid.loft",
+    "params": {
+      "sections": [
+        {
+          "sketch": "Braco_Trecho"
+        },
+        {
+          "sketch": "Braco_Ponta"
+        }
+      ],
+      "operation": "join",
+      "targets": [
+        "Q1"
+      ],
+      "name": "Braco_diagonal_unico"
+    }
+  },
+  {
+    "command": "measure",
+    "params": {}
+  },
+  {
+    "command": "edit.checkpoint",
+    "params": {}
+  }
+]

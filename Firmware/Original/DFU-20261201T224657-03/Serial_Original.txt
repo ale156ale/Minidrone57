@@ -1,0 +1,2 @@
+total 0
+lrwxrwxrwx 1 root root 13 dez  1 22:46 usb-Betaflight_Betaflight_STM32F411_0x8000000-if00 -> ../../ttyACM0

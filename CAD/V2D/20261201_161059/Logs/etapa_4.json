@@ -1,0 +1,93 @@
+[
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "diameter": "ring_od",
+      "height": "ring_h",
+      "base": [
+        "a",
+        "a",
+        "ring_z"
+      ],
+      "operation": "new",
+      "name": "Anel_exterior",
+      "body_name": "AnelQ1"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "diameter": "ring_id",
+      "height": "ring_h",
+      "base": [
+        "a",
+        "a",
+        "ring_z"
+      ],
+      "operation": "cut",
+      "targets": [
+        "AnelQ1"
+      ],
+      "name": "Anel_ID61"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "diameter": "tie_d",
+      "height": "sqrt(((tie_u-(root_u-1 mm)-(1*(tie_v-2 mm)))/sqrt(2))^2+((tie_u-(root_u-1 mm)+(1*(tie_v-2 mm)))/sqrt(2))^2+(tie_z-root_z)^2)",
+      "base": [
+        "(root_u-1 mm-(1*2 mm))/sqrt(2)",
+        "(root_u-1 mm+(1*2 mm))/sqrt(2)",
+        "root_z"
+      ],
+      "axis": [
+        "((tie_u-(root_u-1 mm)-(1*(tie_v-2 mm)))/sqrt(2))/(sqrt(((tie_u-(root_u-1 mm)-(1*(tie_v-2 mm)))/sqrt(2))^2+((tie_u-(root_u-1 mm)+(1*(tie_v-2 mm)))/sqrt(2))^2+(tie_z-root_z)^2))",
+        "((tie_u-(root_u-1 mm)+(1*(tie_v-2 mm)))/sqrt(2))/(sqrt(((tie_u-(root_u-1 mm)-(1*(tie_v-2 mm)))/sqrt(2))^2+((tie_u-(root_u-1 mm)+(1*(tie_v-2 mm)))/sqrt(2))^2+(tie_z-root_z)^2))",
+        "(tie_z-root_z)/(sqrt(((tie_u-(root_u-1 mm)-(1*(tie_v-2 mm)))/sqrt(2))^2+((tie_u-(root_u-1 mm)+(1*(tie_v-2 mm)))/sqrt(2))^2+(tie_z-root_z)^2))"
+      ],
+      "operation": "join",
+      "targets": [
+        "Q1",
+        "AnelQ1"
+      ],
+      "name": "Ligacao_curta_anel_1"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "diameter": "tie_d",
+      "height": "sqrt(((tie_u-(root_u-1 mm)-(-1*(tie_v-2 mm)))/sqrt(2))^2+((tie_u-(root_u-1 mm)+(-1*(tie_v-2 mm)))/sqrt(2))^2+(tie_z-root_z)^2)",
+      "base": [
+        "(root_u-1 mm-(-1*2 mm))/sqrt(2)",
+        "(root_u-1 mm+(-1*2 mm))/sqrt(2)",
+        "root_z"
+      ],
+      "axis": [
+        "((tie_u-(root_u-1 mm)-(-1*(tie_v-2 mm)))/sqrt(2))/(sqrt(((tie_u-(root_u-1 mm)-(-1*(tie_v-2 mm)))/sqrt(2))^2+((tie_u-(root_u-1 mm)+(-1*(tie_v-2 mm)))/sqrt(2))^2+(tie_z-root_z)^2))",
+        "((tie_u-(root_u-1 mm)+(-1*(tie_v-2 mm)))/sqrt(2))/(sqrt(((tie_u-(root_u-1 mm)-(-1*(tie_v-2 mm)))/sqrt(2))^2+((tie_u-(root_u-1 mm)+(-1*(tie_v-2 mm)))/sqrt(2))^2+(tie_z-root_z)^2))",
+        "(tie_z-root_z)/(sqrt(((tie_u-(root_u-1 mm)-(-1*(tie_v-2 mm)))/sqrt(2))^2+((tie_u-(root_u-1 mm)+(-1*(tie_v-2 mm)))/sqrt(2))^2+(tie_z-root_z)^2))"
+      ],
+      "operation": "join",
+      "targets": [
+        "Q1"
+      ],
+      "name": "Ligacao_curta_anel_2"
+    }
+  },
+  {
+    "command": "measure",
+    "params": {}
+  },
+  {
+    "command": "edit.checkpoint",
+    "params": {}
+  },
+  {
+    "command": "file.save",
+    "params": {
+      "path": "~/Minidrone57/CAD/V2D/20261201_161059/Checkpoints/Q1_A.sc"
+    }
+  }
+]

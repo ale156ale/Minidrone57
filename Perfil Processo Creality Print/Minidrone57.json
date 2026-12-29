@@ -1,0 +1,102 @@
+{
+    "type": "process",
+    "base_id": "GP004",
+    "bottom_shell_layers": "5",
+    "bottom_shell_thickness": "0",
+    "bridge_speed": [
+        "20"
+    ],
+    "brim_object_gap": "0.075",
+    "brim_type": "outer_only",
+    "brim_width": "8",
+    "compatible_printers": [
+        "Creality K1C 0.4 nozzle"
+    ],
+    "enable_support": "0",
+    "from": "User",
+    "gap_infill_speed": [
+        "25"
+    ],
+    "infill_wall_overlap": "15%",
+    "inherits": "0.08mm Standard @Creality K1C 0.4 nozzle",
+    "initial_layer_acceleration": [
+        "500"
+    ],
+    "initial_layer_infill_speed": [
+        "20"
+    ],
+    "initial_layer_line_width": [
+        "0.4"
+    ],
+    "initial_layer_print_height": "0.2",
+    "initial_layer_speed": [
+        "20"
+    ],
+    "initial_layer_travel_acceleration": [
+        "300"
+    ],
+    "inner_wall_acceleration": [
+        "1000"
+    ],
+    "inner_wall_line_width": [
+        "0.4"
+    ],
+    "inner_wall_speed": [
+        "45"
+    ],
+    "internal_bridge_speed": [
+        "20"
+    ],
+    "internal_solid_infill_line_width": [
+        "0.4"
+    ],
+    "internal_solid_infill_pattern": "zig-zag",
+    "internal_solid_infill_speed": [
+        "50"
+    ],
+    "is_custom_defined": "0",
+    "layer_height": "0.16",
+    "line_width": [
+        "0.4"
+    ],
+    "name": "MiniDrone57_ABS_V1",
+    "outer_wall_acceleration": [
+        "500"
+    ],
+    "outer_wall_line_width": [
+        "0.4"
+    ],
+    "outer_wall_speed": [
+        "30"
+    ],
+    "print_settings_id": "MiniDrone57_ABS_V1",
+    "seam_position": "aligned",
+    "small_perimeter_speed": [
+        "20"
+    ],
+    "sparse_infill_density": "100%",
+    "sparse_infill_line_width": [
+        "0.4"
+    ],
+    "sparse_infill_pattern": "zig-zag",
+    "sparse_infill_speed": [
+        "50"
+    ],
+    "support_threshold_angle": "45",
+    "top_shell_layers": "5",
+    "top_shell_thickness": "0",
+    "top_surface_line_width": [
+        "0.4"
+    ],
+    "top_surface_speed": [
+        "30"
+    ],
+    "travel_speed": [
+        "150"
+    ],
+    "version": "26.11.25.20",
+    "wall_generator": "arachne",
+    "wall_loops": "3",
+    "xy_contour_compensation": "0",
+    "xy_hole_compensation": "0"
+}

@@ -1,0 +1,15 @@
+{
+  "captured_at_utc": "2026-12-02T03:54:43Z",
+  "classification": "CONFIRMADO_POR_DOCUMENTACAO",
+  "source_capture": "Configuracoes/Original/20261202T035443Z-PreFC004/",
+  "correction": "A primeira validação supplemental também usou teste de target inadequado. Esta revisão confere as linhas literais board_name/manufacturer_id e o transcript version; arquivos anteriores preservados, sem nova comunicação/write.",
+  "checks": {
+    "usb_vid_pid_serial": "0483:5740 / 0x8000000",
+    "target": true,
+    "firmware_4_4_3": true,
+    "mcu_id": true,
+    "dump_hash_matches_prior_capture": true
+  },
+  "all_identity_checks_passed": true,
+  "configuration_write_sent": false
+}

@@ -1,0 +1,4 @@
+MD57-BB-001 — nenhuma instrução de CLI para FC
+
+Motivo: tarefa autorizada exclusivamente offline; identidade física/configuração atual não foram consultadas e nenhum parâmetro será aplicado. Não conectar à controladora.
+Para futura avaliação humana: manter PWM 16000 Hz e baseline MD57STB; este relatório não recomenda alteração agora. Reavaliar somente após Blackbox íntegro e autorização específica.

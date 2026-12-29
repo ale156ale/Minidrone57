@@ -1,0 +1,22 @@
+{
+  "captured_at_utc": "20261202T030646Z",
+  "usb_vid_pid_serial": [
+    "0483",
+    "5740",
+    "0x8000000"
+  ],
+  "target": "JHEF411",
+  "firmware": "4.4.3",
+  "mcu_id": "004600663431500e20393556",
+  "method": "direct CLI read-only after # prompt; MSP unavailable at capture",
+  "commands": [
+    "version",
+    "dump all",
+    "diff all",
+    "get"
+  ],
+  "checks": {
+    "version": true,
+    "mcu_id": true
+  }
+}

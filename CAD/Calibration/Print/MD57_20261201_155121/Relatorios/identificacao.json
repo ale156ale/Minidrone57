@@ -1,0 +1,12 @@
+{
+  "machine": "Creality K1C 0.4 nozzle",
+  "printer_model": "Creality K1C",
+  "nozzle_diameter_mm": [
+    "0.4"
+  ],
+  "printable_area": "0x0,220x0,220x220,0x220",
+  "printable_height": "250",
+  "process_version": "26.11.25.20",
+  "filament_version": "26.11.25.20",
+  "method": "Heran\u00e7a resolvida recursivamente por sobreposi\u00e7\u00e3o pai -> filho; originais preservados; inherits vazio apenas nas c\u00f3pias resolvidas."
+}

@@ -1,0 +1,101 @@
+[
+  {
+    "source": "/tmp/.mount_crealiCejKIH/resources/profiles/Creality/machine/fdm_machine_common.json",
+    "copy": "Perfis/Dependencias/machine/fdm_machine_common.json",
+    "name": "fdm_machine_common",
+    "type": "machine",
+    "version": null,
+    "inherits": "",
+    "sha256": "818330015fdbdcd21b3746dda2ad02f0d2f9b853d7bea6632bf42bd3acdf5aef"
+  },
+  {
+    "source": "/tmp/.mount_crealiCejKIH/resources/profiles/Creality/machine/fdm_creality_common.json",
+    "copy": "Perfis/Dependencias/machine/fdm_creality_common.json",
+    "name": "fdm_creality_common",
+    "type": "machine",
+    "version": null,
+    "inherits": "fdm_machine_common",
+    "sha256": "8bb747b03da9b13f4716ab6ac6817f5bbc3ea1595265b5fd1f3a22a7d47d1ed0"
+  },
+  {
+    "source": "/tmp/.mount_crealiCejKIH/resources/profiles/Creality/machine/Creality K1C 0.4 nozzle.json",
+    "copy": "Perfis/Dependencias/machine/Creality K1C 0.4 nozzle.json",
+    "name": "Creality K1C 0.4 nozzle",
+    "type": "machine",
+    "version": null,
+    "inherits": "fdm_creality_common",
+    "sha256": "d942943481b1ca1b86ff527a425240e445c44a0f6aec272fef775eff53eb0083"
+  },
+  {
+    "source": "/tmp/.mount_crealiCejKIH/resources/profiles/Creality/process/fdm_process_common.json",
+    "copy": "Perfis/Dependencias/process/fdm_process_common.json",
+    "name": "fdm_process_common",
+    "type": "process",
+    "version": null,
+    "inherits": "",
+    "sha256": "2505a843e25802a53006bcf03f0cd0ff97f363a6349cd6e90a61a76b8d682977"
+  },
+  {
+    "source": "/tmp/.mount_crealiCejKIH/resources/profiles/Creality/process/fdm_process_creality_common.json",
+    "copy": "Perfis/Dependencias/process/fdm_process_creality_common.json",
+    "name": "fdm_process_creality_common",
+    "type": "process",
+    "version": null,
+    "inherits": "fdm_process_common",
+    "sha256": "93ea5051a1cb7784932fd37cdd92068f5dc2dcbe93aa24b5f16167a10870f4db"
+  },
+  {
+    "source": "/tmp/.mount_crealiCejKIH/resources/profiles/Creality/process/0.08mm Standard @Creality K1C 0.4 nozzle.json",
+    "copy": "Perfis/Dependencias/process/0.08mm Standard @Creality K1C 0.4 nozzle.json",
+    "name": "0.08mm Standard @Creality K1C 0.4 nozzle",
+    "type": "process",
+    "version": null,
+    "inherits": "fdm_process_creality_common",
+    "sha256": "aa318f659325a1839f95e83e04666fb859d654311c6d24b1b8b1144137c69177"
+  },
+  {
+    "source": "~/PrintCraft/Testes/MD57_20261201_155121/Entrada/Minidrone57.json",
+    "copy": "Perfis/Dependencias/custom/Minidrone57.json",
+    "name": "MiniDrone57_ABS_V1",
+    "type": "process",
+    "version": "26.11.25.20",
+    "inherits": "0.08mm Standard @Creality K1C 0.4 nozzle",
+    "sha256": "a8c79d250ab2c2269bd142815cea7d838bb2937a3ec0681278eb639eeb8b0fb9"
+  },
+  {
+    "source": "/tmp/.mount_crealiCejKIH/resources/profiles/Creality/filament/fdm_filament_common.json",
+    "copy": "Perfis/Dependencias/filament/fdm_filament_common.json",
+    "name": "fdm_filament_common",
+    "type": "filament",
+    "version": null,
+    "inherits": "",
+    "sha256": "e440fb88b4aec563fa1ce122ee6db097132ac89501018cccee43059103837893"
+  },
+  {
+    "source": "/tmp/.mount_crealiCejKIH/resources/profiles/Creality/filament/fdm_filament_abs.json",
+    "copy": "Perfis/Dependencias/filament/fdm_filament_abs.json",
+    "name": "fdm_filament_abs",
+    "type": "filament",
+    "version": null,
+    "inherits": "fdm_filament_common",
+    "sha256": "a48802dc78d1790eb841e25ed8fb129ba1f73b712fb94809ba1aac0e6296c757"
+  },
+  {
+    "source": "/tmp/.mount_crealiCejKIH/resources/profiles/Creality/filament/Generic ABS @Creality K1C 0.4 nozzle.json",
+    "copy": "Perfis/Dependencias/filament/Generic ABS @Creality K1C 0.4 nozzle.json",
+    "name": "Generic ABS @Creality K1C 0.4 nozzle",
+    "type": "filament",
+    "version": null,
+    "inherits": "fdm_filament_abs",
+    "sha256": "139e5de4189950ce3fd829e3064d3af23301ef33eb6bd79885c7fa127ecedee5"
+  },
+  {
+    "source": "~/PrintCraft/Testes/MD57_20261201_155121/Entrada/Minidrone57_ABS_filamento.json",
+    "copy": "Perfis/Dependencias/custom/Minidrone57_ABS_filamento.json",
+    "name": "MiniDrone57_ABS_V1_Filamento",
+    "type": "filament",
+    "version": "26.11.25.20",
+    "inherits": "Generic ABS @Creality K1C 0.4 nozzle",
+    "sha256": "a9e7202f6f114c258ce00ea63a2fb0140410070d534d7ec5c570fcb9b6683c8a"
+  }
+]

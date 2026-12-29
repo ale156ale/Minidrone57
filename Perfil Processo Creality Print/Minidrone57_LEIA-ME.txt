@@ -1,0 +1,68 @@
+MiniDrone57 ABS — perfis preliminares para Creality Print
+
+Origem: Tiny woop mini drone.json.
+Referência: MiniDrone57_Instrucoes_Impressao_ABS.txt, revisão 01.
+
+1. Importe Minidrone57.json como processo e selecione MiniDrone57_ABS_V1.
+2. Importe Minidrone57_ABS_filamento.json como filamento e selecione
+   MiniDrone57_ABS_V1_Filamento. O JSON de processo sozinho NÃO configura
+   as temperaturas e a ventilação do filamento.
+3. Selecione a impressora Creality K1C com bico 0,4 mm. Os perfis dependem
+   das bases instaladas:
+   - 0.08mm Standard @Creality K1C 0.4 nozzle;
+   - Generic ABS @Creality K1C 0.4 nozzle.
+   A referência "0.08mm" identifica a base original preservada: o processo
+   entregue substitui explicitamente a camada por 0,16 mm.
+
+Ajustes de processo
+- Camada 0,16 mm; primeira 0,20 mm; larguras de linha 0,40 mm.
+- Arachne, costura alinhada, compensações XY de furos/contornos em zero.
+- 3 paredes, 5 camadas superiores e inferiores, preenchimento 100%,
+  retilíneo e sobreposição 15%.
+- No Creality Print, a chave zig-zag corresponde ao nome Retilíneo.
+  Ela foi preservada tanto no preenchimento esparso quanto no sólido.
+- Espessuras mínimas de topo/fundo zeradas para a contagem de 5 camadas
+  ser o critério, sem imposição adicional de espessura mínima herdada.
+- Primeira camada e seu preenchimento: 20 mm/s.
+- Externa 30, interna 45, preenchimento esparso E sólido 50,
+  topo 30, pontes externas E internas 20 mm/s.
+- Aceleração externa 500, interna 1000, primeira camada 500 mm/s².
+- Brim externo 8 mm, distância 0,075 mm (centro da faixa 0,05–0,10).
+- Suportes inicialmente desativados; limiar armazenado de 45°.
+  Reavaliar os anéis elevados no fatiador. Não imprimir geometrias
+  suspensas sem verificar suporte; este perfil não comprova sua dispensa.
+- Velocidades de pequenas paredes, gap fill e deslocamento, e aceleração
+  de deslocamento da primeira camada foram preservadas do processo original.
+  Demais parâmetros não especificados continuam herdados da base.
+
+Ajustes de filamento
+- Bico 250 °C em todas as camadas.
+- Mesa 105 °C na primeira e 100 °C nas seguintes, nas opções de placa
+  cool/engineering/high temperature/smooth PEI/textured PEI da base.
+- Para placa personalizada ou outra categoria, verificar manualmente:
+  não foram habilitadas superfícies não suportadas pela base ABS.
+- Ventilador de peça desligado nas primeiras 5 camadas; normal 0–10%.
+- Pontes/balanços: 30%, pelo controle compartilhado do Creality Print.
+- Ventilador auxiliar lateral: 0%, para não contradizer a refrigeração ABS.
+- Controle de temperatura dependente da vazão desativado.
+
+Conferências que não podem ser definidas por estes dois presets
+- Orientação horizontal, base dos braços na mesa e escala do modelo 100%
+  são propriedades do objeto/projeto, não de um preset de processo.
+- Usar câmara fechada e exaustão adequada; respeitar filamento, superfície
+  da mesa e limites reais da impressora. Não foi imposto aquecimento
+  ativo de câmara à K1C.
+- Fluxo, retração, pressão e compensação de pé de elefante não foram
+  recalibrados. O processo mantém a herança de pé de elefante e o filamento
+  mantém a herança de fluxo do Generic ABS. Conferir contra seu ABS real
+  e manter os mesmos valores no chassi e nos corpos de prova.
+- Os dois JSONs foram conferidos sintaticamente e comparados às chaves,
+  tipos e enumerações do código público do Creality Print. Importação na
+  aplicação Windows e comportamento de fatiamento não foram testados.
+- Nenhum G-code foi gerado. Perfil experimental, não homologado.
+
+Fonte técnica consultada:
+https://github.com/CrealityOfficial/CrealityPrint
+src/libslic3r/PrintConfig.cpp
+resources/profiles/Creality/process/0.08mm Standard @Creality K1C 0.4 nozzle.json
+resources/profiles/Creality/filament/Generic ABS @Creality K1C 0.4 nozzle.json

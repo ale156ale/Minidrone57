@@ -1,0 +1,128 @@
+MiniDrone57 V1-B
+Instruções de impressão em ABS | Revisão 01 | 01/12/2026
+Perfil Creality Print: MiniDrone57_ABS_V1. Configuração experimental para chassi protegido, com entre-eixos
+de 95 mm e hélices de 57 mm.
+1. Qualidade de impressão
+Parâmetro
+Valor inicial
+Bico
+0,4 mm
+Altura de camada
+0,16 mm
+Primeira camada
+0,20 mm
+Largura de linha (padrão, externa e interna)
+0,40 mm
+Gerador de paredes
+Arachne
+Costura Z
+Alinhada
+Compensação XY
+2. Resistência estrutural
+Parâmetro
+0 inicialmente
+Valor inicial
+Paredes
+3
+Camadas superiores / inferiores
+5 / 5
+Preenchimento
+100%
+Padrão
+Retilíneo
+Sobreposição preenchimento / parede
+Braços de 2,4 mm: priorizar estrutura maciça e reduzir massa pela geometria CAD.
+3. Temperatura e refrigeração
+Parâmetro
+15%
+Valor inicial
+Bico (primeira camada e demais)
+250 °C
+Mesa (primeira camada / demais)
+105 / 100 °C
+Ventilação nas primeiras 5 camadas
+0%
+Ventilação normal
+0–10%
+Ventilação para pontes
+30%
+Câmara fechada
+Respeitar as especificações do filamento e os limites da impressora. Utilizar exaustão adequada para ABS.
+Recomendada
+MINIDRONE57 | MD57-IMP-001 | REV. 01
+1
+4. Velocidade e aceleração
+Parâmetro
+Valor inicial
+Primeira camada
+20 mm/s
+Parede externa
+30 mm/s
+Parede interna
+45 mm/s
+Preenchimento
+50 mm/s
+Superfície superior
+30 mm/s
+Pontes
+20 mm/s
+Aceleração parede externa
+500 mm/s²
+Aceleração parede interna
+1.000 mm/s²
+Aceleração primeira camada
+5. Orientação e adesão
+Parâmetro
+500 mm/s²
+Valor inicial
+Orientação
+Horizontal, base dos braços na mesa
+Adesão
+Brim externo
+Largura do brim
+8 mm
+Distância brim / peça
+0,05–0,10 mm
+Suportes
+Evitar por otimização CAD
+Balanço máximo inicial
+45° em relação à vertical
+Escala
+100%
+Brim: 8 mm
+Vista superior esquemática. Verificar no fatiador a área útil, a adesão real e os suportes necessários aos anéis
+elevados.
+MINIDRONE57 | MD57-IMP-001 | REV. 01
+2
+6. Calibração dos alojamentos
+Imprimir uma amostra de 55 × 12 × 6 mm com cinco furos passantes. Utilizar o mesmo perfil do chassi
+definitivo.
+Ø 7,0 Ø 7,1 Ø 7,2 Ø 7,3 Ø 7,4
+Selecionar o alojamento que permita retenção firme sem deformar a carcaça do motor. Verificar a retenção
+axial e a passagem dos fios. Não forçar a inserção.
+7. Critérios de aceitação
+Parâmetro
+Valor inicial
+Massa do chassi protegido
+9–11 g (meta inicial)
+Massa após otimização
+7–8 g (meta)
+Empenamento
+Ausência perceptível
+Rigidez dos braços
+Sem flexão excessiva
+Retenção dos motores
+Firme, sem deformação
+Folga radial das hélices
+2 mm nominais
+Delaminação
+Nenhuma
+Acesso USB
+Desobstruído
+8. Validação antes da montagem
+Conferir dimensões, massa, integridade dos anéis, folga das hélices e rigidez. Verificar a folga sob flexão, sem
+energizar os motores. Não realizar ensaios com possibilidade de colisão. Evitar modos de impressão rápida
+no primeiro protótipo.
+Status: perfil preliminar, não homologado na impressora. A necessidade de suportes depende do CAD final.
+MINIDRONE57 | MD57-IMP-001 | REV. 01
+3

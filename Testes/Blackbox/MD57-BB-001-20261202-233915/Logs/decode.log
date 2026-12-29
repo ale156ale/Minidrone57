@@ -1,0 +1,270 @@
+Decoding log '~/Minidrone57/Testes/Blackbox/MD57-BB-001-20261202-233915/Original/BTFL_BLACKBOX_LOG_MD57_20261202_233026.BBL' to '~/Minidrone57/Testes/Blackbox/MD57-BB-001-20261202-233915/Original/BTFL_BLACKBOX_LOG_MD57_20261202_233026.01.csv'...
+Data file contained no events
+
+Log 1 of 5, start 00:05.618, end 00:12.220, duration 00:06.601
+
+Statistics
+Looptime            981 avg          174.1 std dev (17.7%)
+I frames     204   43.0 bytes avg     8777 bytes total
+P frames    6317   23.7 bytes avg   149530 bytes total
+E frames       4    5.5 bytes avg       22 bytes total
+S frames       2    3.0 bytes avg        6 bytes total
+Frames      6521   24.3 bytes avg   158307 bytes total
+Data rate  987Hz  25765 bytes/s     257700 baud
+
+19488 iterations are missing in total (4945ms, 74.93%)
+
+
+    Field name          Min          Max        Range
+-----------------------------------------------------
+ loopIteration            0        26008        26008
+          time      5618696     12220303      6601607
+      axisP[0]          -87           54          141
+      axisP[1]          -80           99          179
+      axisP[2]         -109           76          185
+      axisI[0]            0            0            0
+      axisI[1]            0            0            0
+      axisI[2]            0            0            0
+      axisD[0]         -208          165          373
+      axisD[1]         -270          248          518
+      axisF[0]           -4           10           14
+      axisF[1]            0            0            0
+      axisF[2]          -19           16           35
+  rcCommand[0]            1            5            4
+  rcCommand[1]            0            1            1
+  rcCommand[2]           -3            4            7
+  rcCommand[3]          262         1000          738
+   setpoint[0]            0            1            1
+   setpoint[1]            0            0            0
+   setpoint[2]           -1            1            2
+   setpoint[3]            0            0            0
+    vbatLatest          390          406           16
+amperageLatest          947         2229         1282
+          rssi          771          797           26
+    gyroADC[0]          -41           69          110
+    gyroADC[1]          -74           60          134
+    gyroADC[2]          -60           80          140
+  accSmooth[0]         -375          465          840
+  accSmooth[1]         -512          570         1082
+  accSmooth[2]         1786         2301          515
+      motor[0]         1070         1535          465
+      motor[1]         1070         1344          274
+      motor[2]         1070         1286          216
+      motor[3]         1070         1535          465
+
+Decoding log '~/Minidrone57/Testes/Blackbox/MD57-BB-001-20261202-233915/Original/BTFL_BLACKBOX_LOG_MD57_20261202_233026.BBL' to '~/Minidrone57/Testes/Blackbox/MD57-BB-001-20261202-233915/Original/BTFL_BLACKBOX_LOG_MD57_20261202_233026.02.csv'...
+Data file contained no events
+
+Log 2 of 5, start 00:13.517, end 00:17.016, duration 00:03.499
+
+Statistics
+Looptime            981 avg          174.5 std dev (17.8%)
+I frames     109   42.4 bytes avg     4619 bytes total
+P frames    3348   23.6 bytes avg    78959 bytes total
+E frames       4    5.5 bytes avg       22 bytes total
+S frames       2    3.0 bytes avg        6 bytes total
+Frames      3457   24.2 bytes avg    83578 bytes total
+Data rate  987Hz  26377 bytes/s     263800 baud
+
+10368 iterations are missing in total (2624ms, 74.99%)
+
+
+    Field name          Min          Max        Range
+-----------------------------------------------------
+ loopIteration            0        13824        13824
+          time     13517613     17016973      3499360
+      axisP[0]          -22           32           54
+      axisP[1]          -32           44           76
+      axisP[2]          -97           21          118
+      axisI[0]            0            0            0
+      axisI[1]            0            0            0
+      axisI[2]            0            0            0
+      axisD[0]          -48           57          105
+      axisD[1]          -63           59          122
+      axisF[0]           -3            9           12
+      axisF[1]            0            0            0
+      axisF[2]          -18           15           33
+  rcCommand[0]            1            4            3
+  rcCommand[1]            0            1            1
+  rcCommand[2]           -1            3            4
+  rcCommand[3]         1000         1000            0
+   setpoint[0]            0            1            1
+   setpoint[1]            0            0            0
+   setpoint[2]            0            1            1
+   setpoint[3]            0            0            0
+    vbatLatest          397          405            8
+amperageLatest         1029         1847          818
+          rssi          771          787           16
+    gyroADC[0]          -24           18           42
+    gyroADC[1]          -33           24           57
+    gyroADC[2]          -16           70           86
+  accSmooth[0]         -200          284          484
+  accSmooth[1]         -142          331          473
+  accSmooth[2]         1850         2249          399
+      motor[0]         1070         1161           91
+      motor[1]         1070         1221          151
+      motor[2]         1070         1231          161
+      motor[3]         1070         1161           91
+
+Decoding log '~/Minidrone57/Testes/Blackbox/MD57-BB-001-20261202-233915/Original/BTFL_BLACKBOX_LOG_MD57_20261202_233026.BBL' to '~/Minidrone57/Testes/Blackbox/MD57-BB-001-20261202-233915/Original/BTFL_BLACKBOX_LOG_MD57_20261202_233026.03.csv'...
+Data file contained no events
+
+Log 3 of 5, start 00:36.957, end 00:41.481, duration 00:04.524
+
+Statistics
+Looptime            981 avg          174.1 std dev (17.7%)
+I frames     140   45.6 bytes avg     6379 bytes total
+P frames    4329   23.9 bytes avg   103358 bytes total
+E frames       4    5.5 bytes avg       22 bytes total
+S frames       2    3.0 bytes avg        6 bytes total
+Frames      4469   24.6 bytes avg   109737 bytes total
+Data rate  987Hz  26406 bytes/s     264100 baud
+
+13344 iterations are missing in total (3388ms, 74.91%)
+
+
+    Field name          Min          Max        Range
+-----------------------------------------------------
+ loopIteration            0        17812        17812
+          time     36957023     41481158      4524135
+      axisP[0]         -157          151          308
+      axisP[1]         -274          211          485
+      axisP[2]          -97          199          296
+      axisI[0]            0            0            0
+      axisI[1]            0            0            0
+      axisI[2]            0            0            0
+      axisD[0]         -137          258          395
+      axisD[1]         -269          272          541
+      axisF[0]           -5           11           16
+      axisF[1]            0            0            0
+      axisF[2]          -18           21           39
+  rcCommand[0]            1            4            3
+  rcCommand[1]            0            1            1
+  rcCommand[2]           -1            4            5
+  rcCommand[3]         1000         1000            0
+   setpoint[0]            0            1            1
+   setpoint[1]            0            0            0
+   setpoint[2]            0            1            1
+   setpoint[3]            0            0            0
+    vbatLatest          384          404           20
+amperageLatest          870         3100         2230
+          rssi          697          747           50
+    gyroADC[0]         -117          123          240
+    gyroADC[1]         -157          204          361
+    gyroADC[2]         -141           68          209
+  accSmooth[0]        -1688         1502         3190
+  accSmooth[1]         -934         1271         2205
+  accSmooth[2]         1154         2792         1638
+      motor[0]         1070         1535          465
+      motor[1]         1070         1491          421
+      motor[2]         1070         1535          465
+      motor[3]         1070         1525          455
+
+Decoding log '~/Minidrone57/Testes/Blackbox/MD57-BB-001-20261202-233915/Original/BTFL_BLACKBOX_LOG_MD57_20261202_233026.BBL' to '~/Minidrone57/Testes/Blackbox/MD57-BB-001-20261202-233915/Original/BTFL_BLACKBOX_LOG_MD57_20261202_233026.04.csv'...
+Data file contained no events
+
+Log 4 of 5, start 01:35.251, end 01:46.210, duration 00:10.958
+
+Statistics
+Looptime            981 avg          174.4 std dev (17.8%)
+I frames     339   54.6 bytes avg    18496 bytes total
+P frames   10486   29.9 bytes avg   313135 bytes total
+E frames       3    6.3 bytes avg       19 bytes total
+S frames       2    3.0 bytes avg        6 bytes total
+Frames     10825   30.6 bytes avg   331631 bytes total
+Data rate  987Hz  31731 bytes/s     317400 baud
+
+32448 iterations are missing in total (8216ms, 74.98%)
+
+
+    Field name          Min          Max        Range
+-----------------------------------------------------
+ loopIteration            0        43272        43272
+          time     95251734    106210710     10958976
+      axisP[0]        -1848         2181         4029
+      axisP[1]        -1659          597         2256
+      axisP[2]        -1162          723         1885
+      axisI[0]         -306          119          425
+      axisI[1]         -270           75          345
+      axisI[2]          -16          257          273
+      axisD[0]        -1798         2573         4371
+      axisD[1]        -4806         3760         8566
+      axisF[0]         -143          138          281
+      axisF[1]          -82          209          291
+      axisF[2]          -39           27           66
+  rcCommand[0]         -500          491          991
+  rcCommand[1]         -500           44          544
+  rcCommand[2]          -53           24           77
+  rcCommand[3]         1000         1180          180
+   setpoint[0]         -300          289          589
+   setpoint[1]         -300           14          314
+   setpoint[2]          -20            8           28
+   setpoint[3]            0          184          184
+    vbatLatest          314          401           87
+amperageLatest         1258        11294        10036
+          rssi          636          688           52
+    gyroADC[0]        -1701         1444         3145
+    gyroADC[1]        -1042         2326         3368
+    gyroADC[2]         -521          922         1443
+  accSmooth[0]        -6465         7930        14395
+  accSmooth[1]        -7545         6792        14337
+  accSmooth[2]       -11405         5741        17146
+      motor[0]         1070         1738          668
+      motor[1]         1070         2000          930
+      motor[2]         1070         2000          930
+      motor[3]         1070         1738          668
+
+Decoding log '~/Minidrone57/Testes/Blackbox/MD57-BB-001-20261202-233915/Original/BTFL_BLACKBOX_LOG_MD57_20261202_233026.BBL' to '~/Minidrone57/Testes/Blackbox/MD57-BB-001-20261202-233915/Original/BTFL_BLACKBOX_LOG_MD57_20261202_233026.05.csv'...
+Data file contained no events
+
+Log 5 of 5, start 00:12.500, end 04:41.763, duration 04:29.262
+
+Statistics
+Looptime            981 avg          174.5 std dev (17.8%)
+I frames    8310   48.7 bytes avg   405089 bytes total
+P frames  257589   27.1 bytes avg  6981116 bytes total
+E frames       1    5.0 bytes avg        5 bytes total
+S frames      33    3.0 bytes avg       99 bytes total
+Frames    265899   27.8 bytes avg  7386205 bytes total
+Data rate  987Hz  28438 bytes/s     284400 baud
+
+797664 iterations are missing in total (201944ms, 75.00%)
+
+
+    Field name          Min          Max        Range
+-----------------------------------------------------
+ loopIteration            0      1063562      1063562
+          time     12500812    281763568    269262756
+      axisP[0]        -1104          871         1975
+      axisP[1]        -1189          938         2127
+      axisP[2]         -277          229          506
+      axisI[0]         -134           88          222
+      axisI[1]         -161           92          253
+      axisI[2]         -157          141          298
+      axisD[0]        -1465          889         2354
+      axisD[1]        -1813         1637         3450
+      axisF[0]          -45           30           75
+      axisF[1]          -25           32           57
+      axisF[2]          -20           12           32
+  rcCommand[0]         -113          390          503
+  rcCommand[1]         -399          180          579
+  rcCommand[2]         -116          111          227
+  rcCommand[3]         1000         1508          508
+   setpoint[0]         -629          601         1230
+   setpoint[1]         -194          436          630
+   setpoint[2]          -46           44           90
+   setpoint[3]            0          509          509
+    vbatLatest          312          417          105
+amperageLatest          300         9229         8929
+          rssi          489          737          248
+    gyroADC[0]         -454          899         1353
+    gyroADC[1]         -334          865         1199
+    gyroADC[2]         -159          195          354
+  accSmooth[0]        -4139         3698         7837
+  accSmooth[1]        -3493         6290         9783
+  accSmooth[2]        -4972         6405        11377
+      motor[0]         1000         1751          751
+      motor[1]         1000         1885          885
+      motor[2]         1000         1833          833
+      motor[3]         1000         1879          879
+

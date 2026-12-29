@@ -1,0 +1,15 @@
+{
+  "captured_at_utc": "2026-12-02T03:54:43Z",
+  "classification": "CONFIRMADO_POR_DOCUMENTACAO",
+  "source_capture": "Configuracoes/Original/20261202T035443Z-PreFC004/",
+  "correction": "O primeiro verificador usou regex que falhou no mcu_id apesar da linha estar presente. A validação corrigida lê linhas completas após strip; nenhuma nova consulta ou escrita foi feita.",
+  "checks": {
+    "usb_vid_pid_serial": "0483:5740 / 0x8000000",
+    "target": false,
+    "firmware_4_4_3": true,
+    "mcu_id": true,
+    "dump_hash_matches_prior_capture": true
+  },
+  "all_identity_checks_passed": false,
+  "configuration_write_sent": false
+}

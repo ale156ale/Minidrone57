@@ -1,0 +1,76 @@
+# MD57-FC-004 — parâmetros autorizados FC-003; Betaflight 4.4.3/JHEF411.
+# Não importar hardware/configuração de outras FCs. Não alterar mixer, resources,
+# timers, DMA, UARTs, orientação, calibrações, filtros, failsafe ou Blackbox.
+# A captura prévia prova que Blackbox já está SPIFLASH/1/4/NORMAL; não apagar.
+# PWM 16000 Hz é experimental e não homologado termicamente.
+
+set motor_pwm_protocol = BRUSHED
+set motor_pwm_rate = 16000
+feature TELEMETRY
+
+profile 1
+set profile_name = MD57STB
+set p_roll = 40
+set i_roll = 80
+set d_roll = 30
+set f_roll = 80
+set d_min_roll = 22
+set p_pitch = 42
+set i_pitch = 84
+set d_pitch = 34
+set f_pitch = 85
+set d_min_pitch = 25
+set p_yaw = 45
+set i_yaw = 80
+set d_yaw = 0
+set f_yaw = 80
+set level_limit = 30
+
+profile 2
+set profile_name = MD57REF
+
+profile 3
+set profile_name = MD57EXP
+set p_roll = 45
+set i_roll = 80
+set d_roll = 35
+set f_roll = 100
+set d_min_roll = 26
+set p_pitch = 47
+set i_pitch = 84
+set d_pitch = 40
+set f_pitch = 105
+set d_min_pitch = 30
+set p_yaw = 45
+set i_yaw = 80
+set d_yaw = 0
+set f_yaw = 100
+set level_limit = 35
+
+rateprofile 1
+set rateprofile_name = INDOOR
+set rates_type = ACTUAL
+set roll_rc_rate = 15
+set pitch_rc_rate = 15
+set yaw_rc_rate = 17
+set roll_expo = 30
+set pitch_expo = 30
+set yaw_expo = 30
+set roll_srate = 30
+set pitch_srate = 30
+set yaw_srate = 35
+set throttle_limit_type = OFF
+set throttle_limit_percent = 100
+
+rateprofile 2
+set rateprofile_name = NORMAL
+
+rateprofile 3
+set rateprofile_name = ECONOMIA
+set throttle_limit_type = SCALE
+set throttle_limit_percent = 85
+
+# Final selection; script sends save only after every command is accepted.
+profile 1
+rateprofile 1
+save

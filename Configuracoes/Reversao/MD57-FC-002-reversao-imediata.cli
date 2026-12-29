@@ -1,0 +1,41 @@
+# MD57-FC-002 — reversão aos valores pré-alteração capturados em 2026-12-02.
+# Usar somente após confirmar a identidade da FC e comparar com o dump prévio.
+
+set motor_pwm_rate = 480
+set craft_name = -
+set osd_craft_name_pos = 234
+set osd_vbat_pos = 2282
+set osd_flymode_pos = 234
+set osd_throttle_pos = 234
+set osd_rssi_pos = 234
+set osd_link_quality_pos = 234
+set osd_current_pos = 2434
+
+profile 1
+set profile_name = -
+set level_limit = 55
+profile 2
+set profile_name = -
+
+rateprofile 1
+set rateprofile_name = -
+set rates_type = ACTUAL
+set roll_rc_rate = 7
+set pitch_rc_rate = 7
+set yaw_rc_rate = 7
+set roll_expo = 0
+set pitch_expo = 0
+set yaw_expo = 0
+set roll_srate = 67
+set pitch_srate = 67
+set yaw_srate = 67
+set throttle_limit_type = OFF
+set throttle_limit_percent = 100
+rateprofile 2
+set rateprofile_name = -
+rateprofile 3
+set rateprofile_name = -
+
+profile 0
+rateprofile 0
+save

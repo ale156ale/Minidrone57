@@ -1,0 +1,190 @@
+[
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "r02_bridge_w",
+      "expression": "3 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "r02_bridge_h",
+      "expression": "1.6 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "r02_bridge_overlap",
+      "expression": "0.8 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "r02_brace_d",
+      "expression": "1.6 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "r02_brace_anchor_r",
+      "expression": "4.5 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "r02_brace_anchor_z",
+      "expression": "3.8 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "r02_brace_tip_z",
+      "expression": "ring_z+0.2 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "r02_fc_gap",
+      "expression": "1 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "r02_fc_lower_components",
+      "expression": "2 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "r02_fc_hardware_h",
+      "expression": "1.6 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "r02_fc_hardware_gap",
+      "expression": "0.4 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "r02_pcb_t",
+      "expression": "1.6 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "r02_fc_upper_components",
+      "expression": "3 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "r02_fc_clear_h",
+      "expression": "max(r02_fc_lower_components,r02_fc_hardware_h+r02_fc_hardware_gap)"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "r02_fc_mount_z",
+      "expression": "ring_z+ring_h+r02_fc_gap+r02_fc_clear_h"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "r02_riser_od",
+      "expression": "4 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "r02_riser_id",
+      "expression": "2 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "r02_riser_x",
+      "expression": "fc_opening/2+r02_riser_od/2"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "r02_riser_y",
+      "expression": "7 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "r02_riser_lower_top",
+      "expression": "ring_z+ring_h+r02_fc_gap"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "r02_upper_boss_d",
+      "expression": "5 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "r02_upper_boss_h",
+      "expression": "2 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "r02_riser_link_w",
+      "expression": "3.2 mm"
+    }
+  },
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "r02_riser_link_t",
+      "expression": "1.2 mm"
+    }
+  },
+  {
+    "command": "timeline.suppress",
+    "params": {
+      "features": [
+        23,
+        25,
+        27,
+        29
+      ],
+      "suppressed": true
+    }
+  },
+  {
+    "command": "measure",
+    "params": {}
+  },
+  {
+    "command": "edit.checkpoint",
+    "params": {}
+  }
+]

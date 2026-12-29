@@ -1,0 +1,3 @@
+# Seleção manual PWM-04000. Não aplicar automaticamente; protocolo inalterado.
+set motor_pwm_rate = 4000
+save

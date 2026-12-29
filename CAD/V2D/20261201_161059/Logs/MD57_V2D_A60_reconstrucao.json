@@ -1,0 +1,2026 @@
+{
+  "about": {
+    "design": "MD57_V2D_A",
+    "format": "solidcraft/76",
+    "replay": "solidcraft-cli eval script.json (timeline.add steps need a build that reads this design format)",
+    "version": "0.53.0"
+  },
+  "commands": [
+    {
+      "command": "material.create",
+      "params": {
+        "color": [
+          237,
+          171,
+          56
+        ],
+        "density_g_cm3": 1.04,
+        "name": "ABS_MD57",
+        "opacity": 1.0
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "95 mm",
+        "name": "wheelbase",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "wheelbase/2",
+        "name": "motor_r",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "motor_r/sqrt(2)",
+        "name": "a",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "57 mm",
+        "name": "prop_d",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "60 mm",
+        "name": "ring_id",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "ring_id+2.4 mm",
+        "name": "ring_od",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "5 mm",
+        "name": "ring_h",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "24 mm",
+        "name": "prop_plane",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "0.7 mm",
+        "name": "prop_axial_half",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "prop_plane-ring_h/2",
+        "name": "ring_z",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "3 mm",
+        "name": "motor_base",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "17 mm",
+        "name": "motor_length",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "9.5 mm",
+        "name": "motor_outer",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "7.1 mm",
+        "name": "motor_bore",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "6 mm",
+        "name": "motor_mount_h",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "5.5 mm",
+        "name": "foot_wire_bore",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "3 mm",
+        "name": "wire_exit",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "1 mm",
+        "name": "wire_z",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "3.5 mm",
+        "name": "wire_h",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "3.5 mm",
+        "name": "tip_z",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "17 mm",
+        "name": "drop",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "tip_z+drop",
+        "name": "root_z",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "34 mm",
+        "name": "fc_size",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "20 mm",
+        "name": "fc_opening",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "1.6 mm",
+        "name": "fc_t",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "25.5 mm",
+        "name": "fc_pitch",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "3 mm",
+        "name": "fc_hole",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "6.5 mm",
+        "name": "fc_boss_d",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "3.5 mm",
+        "name": "fc_boss_h",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "fc_size/sqrt(2)",
+        "name": "root_u",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "motor_r-root_u",
+        "name": "span",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "atan(drop/span)",
+        "name": "slope",
+        "unit": "deg"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "5 mm",
+        "name": "arm_w",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "2.4 mm",
+        "name": "arm_t",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "8 mm",
+        "name": "root_w",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "3 mm",
+        "name": "root_inset",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "0.8 mm",
+        "name": "root_overlap",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "30 mm",
+        "name": "taper_end",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "2.4 mm",
+        "name": "tie_d",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "5 mm",
+        "name": "tie_v",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "(ring_id+ring_od)/4",
+        "name": "tie_ring_r",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "motor_r-sqrt(tie_ring_r^2-tie_v^2)",
+        "name": "tie_u",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "ring_z+0.2 mm",
+        "name": "tie_z",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "id": 1,
+          "name": "Raiz_plana",
+          "plane": {
+            "origin": [
+              "(root_u-root_inset)/sqrt(2)",
+              "(root_u-root_inset)/sqrt(2)",
+              "root_z"
+            ],
+            "type": "placed",
+            "x_dir": [
+              -0.7071067811865476,
+              0.7071067811865476,
+              0.0
+            ],
+            "y_dir": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "sketch": {
+            "constraints": [
+              {
+                "id": "k1",
+                "l": 0,
+                "type": "horizontal"
+              },
+              {
+                "id": "k2",
+                "l": 2,
+                "type": "horizontal"
+              },
+              {
+                "id": "k3",
+                "l": 1,
+                "type": "vertical"
+              },
+              {
+                "id": "k4",
+                "l": 3,
+                "type": "vertical"
+              }
+            ],
+            "counters": {
+              "k": 4,
+              "l": 4,
+              "p": 4
+            },
+            "curves": [
+              {
+                "a": 1,
+                "b": 2,
+                "construction": false,
+                "id": "l1",
+                "type": "line"
+              },
+              {
+                "a": 2,
+                "b": 3,
+                "construction": false,
+                "id": "l2",
+                "type": "line"
+              },
+              {
+                "a": 3,
+                "b": 4,
+                "construction": false,
+                "id": "l3",
+                "type": "line"
+              },
+              {
+                "a": 4,
+                "b": 1,
+                "construction": false,
+                "id": "l4",
+                "type": "line"
+              }
+            ],
+            "points": [
+              {
+                "fixed": true,
+                "id": "origin",
+                "pos": [
+                  0.0,
+                  0.0
+                ]
+              },
+              {
+                "exprs": {
+                  "x": "-(root_w)/2",
+                  "y": "-(arm_t)/2"
+                },
+                "fixed": true,
+                "id": "p1",
+                "pos": [
+                  -4.0,
+                  -1.2
+                ]
+              },
+              {
+                "fixed": false,
+                "id": "p2",
+                "pos": [
+                  4.0,
+                  -1.2
+                ]
+              },
+              {
+                "exprs": {
+                  "x": "(root_w)/2",
+                  "y": "(arm_t)/2"
+                },
+                "fixed": true,
+                "id": "p3",
+                "pos": [
+                  4.0,
+                  1.2
+                ]
+              },
+              {
+                "fixed": false,
+                "id": "p4",
+                "pos": [
+                  -4.0,
+                  1.2
+                ]
+              }
+            ]
+          },
+          "suppressed": false,
+          "type": "sketch"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "body_names": [
+            "Chassi"
+          ],
+          "extent": {
+            "convention": "total_distance",
+            "direction": "positive",
+            "distance": "root_inset+root_overlap"
+          },
+          "id": 2,
+          "name": "Raiz_sobreposicao_FC",
+          "operation": "new_body",
+          "param_names": [
+            "d1"
+          ],
+          "profiles": {
+            "type": "all"
+          },
+          "requested_body_names": [
+            "Chassi"
+          ],
+          "sketch": 1,
+          "suppressed": false,
+          "type": "extrude"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "id": 3,
+          "name": "Braco_Raiz",
+          "plane": {
+            "origin": [
+              "(root_u)/sqrt(2)",
+              "(root_u)/sqrt(2)",
+              "tip_z+(motor_r-(root_u))*tan(slope)"
+            ],
+            "type": "placed",
+            "x_dir": [
+              -0.7071067811865476,
+              0.7071067811865476,
+              0.0
+            ],
+            "y_dir": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "sketch": {
+            "constraints": [
+              {
+                "id": "k1",
+                "l": 0,
+                "type": "horizontal"
+              },
+              {
+                "id": "k2",
+                "l": 2,
+                "type": "horizontal"
+              },
+              {
+                "id": "k3",
+                "l": 1,
+                "type": "vertical"
+              },
+              {
+                "id": "k4",
+                "l": 3,
+                "type": "vertical"
+              }
+            ],
+            "counters": {
+              "k": 4,
+              "l": 4,
+              "p": 4
+            },
+            "curves": [
+              {
+                "a": 1,
+                "b": 2,
+                "construction": false,
+                "id": "l1",
+                "type": "line"
+              },
+              {
+                "a": 2,
+                "b": 3,
+                "construction": false,
+                "id": "l2",
+                "type": "line"
+              },
+              {
+                "a": 3,
+                "b": 4,
+                "construction": false,
+                "id": "l3",
+                "type": "line"
+              },
+              {
+                "a": 4,
+                "b": 1,
+                "construction": false,
+                "id": "l4",
+                "type": "line"
+              }
+            ],
+            "points": [
+              {
+                "fixed": true,
+                "id": "origin",
+                "pos": [
+                  0.0,
+                  0.0
+                ]
+              },
+              {
+                "exprs": {
+                  "x": "-(root_w)/2",
+                  "y": "-(arm_t/cos(slope))/2"
+                },
+                "fixed": true,
+                "id": "p1",
+                "pos": [
+                  -4.0,
+                  -1.481974624630786
+                ]
+              },
+              {
+                "fixed": false,
+                "id": "p2",
+                "pos": [
+                  4.0,
+                  -1.481974624630786
+                ]
+              },
+              {
+                "exprs": {
+                  "x": "(root_w)/2",
+                  "y": "(arm_t/cos(slope))/2"
+                },
+                "fixed": true,
+                "id": "p3",
+                "pos": [
+                  4.0,
+                  1.481974624630786
+                ]
+              },
+              {
+                "fixed": false,
+                "id": "p4",
+                "pos": [
+                  -4.0,
+                  1.481974624630786
+                ]
+              }
+            ]
+          },
+          "suppressed": false,
+          "type": "sketch"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "id": 4,
+          "name": "Braco_Transicao",
+          "plane": {
+            "origin": [
+              "(taper_end)/sqrt(2)",
+              "(taper_end)/sqrt(2)",
+              "tip_z+(motor_r-(taper_end))*tan(slope)"
+            ],
+            "type": "placed",
+            "x_dir": [
+              -0.7071067811865476,
+              0.7071067811865476,
+              0.0
+            ],
+            "y_dir": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "sketch": {
+            "constraints": [
+              {
+                "id": "k1",
+                "l": 0,
+                "type": "horizontal"
+              },
+              {
+                "id": "k2",
+                "l": 2,
+                "type": "horizontal"
+              },
+              {
+                "id": "k3",
+                "l": 1,
+                "type": "vertical"
+              },
+              {
+                "id": "k4",
+                "l": 3,
+                "type": "vertical"
+              }
+            ],
+            "counters": {
+              "k": 4,
+              "l": 4,
+              "p": 4
+            },
+            "curves": [
+              {
+                "a": 1,
+                "b": 2,
+                "construction": false,
+                "id": "l1",
+                "type": "line"
+              },
+              {
+                "a": 2,
+                "b": 3,
+                "construction": false,
+                "id": "l2",
+                "type": "line"
+              },
+              {
+                "a": 3,
+                "b": 4,
+                "construction": false,
+                "id": "l3",
+                "type": "line"
+              },
+              {
+                "a": 4,
+                "b": 1,
+                "construction": false,
+                "id": "l4",
+                "type": "line"
+              }
+            ],
+            "points": [
+              {
+                "fixed": true,
+                "id": "origin",
+                "pos": [
+                  0.0,
+                  0.0
+                ]
+              },
+              {
+                "exprs": {
+                  "x": "-(arm_w)/2",
+                  "y": "-(arm_t/cos(slope))/2"
+                },
+                "fixed": true,
+                "id": "p1",
+                "pos": [
+                  -2.5,
+                  -1.481974624630786
+                ]
+              },
+              {
+                "fixed": false,
+                "id": "p2",
+                "pos": [
+                  2.5,
+                  -1.481974624630786
+                ]
+              },
+              {
+                "exprs": {
+                  "x": "(arm_w)/2",
+                  "y": "(arm_t/cos(slope))/2"
+                },
+                "fixed": true,
+                "id": "p3",
+                "pos": [
+                  2.5,
+                  1.481974624630786
+                ]
+              },
+              {
+                "fixed": false,
+                "id": "p4",
+                "pos": [
+                  -2.5,
+                  1.481974624630786
+                ]
+              }
+            ]
+          },
+          "suppressed": false,
+          "type": "sketch"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "id": 5,
+          "name": "Braco_Trecho",
+          "plane": {
+            "origin": [
+              "(taper_end-0.5 mm)/sqrt(2)",
+              "(taper_end-0.5 mm)/sqrt(2)",
+              "tip_z+(motor_r-(taper_end-0.5 mm))*tan(slope)"
+            ],
+            "type": "placed",
+            "x_dir": [
+              -0.7071067811865476,
+              0.7071067811865476,
+              0.0
+            ],
+            "y_dir": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "sketch": {
+            "constraints": [
+              {
+                "id": "k1",
+                "l": 0,
+                "type": "horizontal"
+              },
+              {
+                "id": "k2",
+                "l": 2,
+                "type": "horizontal"
+              },
+              {
+                "id": "k3",
+                "l": 1,
+                "type": "vertical"
+              },
+              {
+                "id": "k4",
+                "l": 3,
+                "type": "vertical"
+              }
+            ],
+            "counters": {
+              "k": 4,
+              "l": 4,
+              "p": 4
+            },
+            "curves": [
+              {
+                "a": 1,
+                "b": 2,
+                "construction": false,
+                "id": "l1",
+                "type": "line"
+              },
+              {
+                "a": 2,
+                "b": 3,
+                "construction": false,
+                "id": "l2",
+                "type": "line"
+              },
+              {
+                "a": 3,
+                "b": 4,
+                "construction": false,
+                "id": "l3",
+                "type": "line"
+              },
+              {
+                "a": 4,
+                "b": 1,
+                "construction": false,
+                "id": "l4",
+                "type": "line"
+              }
+            ],
+            "points": [
+              {
+                "fixed": true,
+                "id": "origin",
+                "pos": [
+                  0.0,
+                  0.0
+                ]
+              },
+              {
+                "exprs": {
+                  "x": "-(arm_w)/2",
+                  "y": "-(arm_t/cos(slope))/2"
+                },
+                "fixed": true,
+                "id": "p1",
+                "pos": [
+                  -2.5,
+                  -1.481974624630786
+                ]
+              },
+              {
+                "fixed": false,
+                "id": "p2",
+                "pos": [
+                  2.5,
+                  -1.481974624630786
+                ]
+              },
+              {
+                "exprs": {
+                  "x": "(arm_w)/2",
+                  "y": "(arm_t/cos(slope))/2"
+                },
+                "fixed": true,
+                "id": "p3",
+                "pos": [
+                  2.5,
+                  1.481974624630786
+                ]
+              },
+              {
+                "fixed": false,
+                "id": "p4",
+                "pos": [
+                  -2.5,
+                  1.481974624630786
+                ]
+              }
+            ]
+          },
+          "suppressed": false,
+          "type": "sketch"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "id": 6,
+          "name": "Braco_Ponta",
+          "plane": {
+            "origin": [
+              "(motor_r)/sqrt(2)",
+              "(motor_r)/sqrt(2)",
+              "tip_z+(motor_r-(motor_r))*tan(slope)"
+            ],
+            "type": "placed",
+            "x_dir": [
+              -0.7071067811865476,
+              0.7071067811865476,
+              0.0
+            ],
+            "y_dir": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "sketch": {
+            "constraints": [
+              {
+                "id": "k1",
+                "l": 0,
+                "type": "horizontal"
+              },
+              {
+                "id": "k2",
+                "l": 2,
+                "type": "horizontal"
+              },
+              {
+                "id": "k3",
+                "l": 1,
+                "type": "vertical"
+              },
+              {
+                "id": "k4",
+                "l": 3,
+                "type": "vertical"
+              }
+            ],
+            "counters": {
+              "k": 4,
+              "l": 4,
+              "p": 4
+            },
+            "curves": [
+              {
+                "a": 1,
+                "b": 2,
+                "construction": false,
+                "id": "l1",
+                "type": "line"
+              },
+              {
+                "a": 2,
+                "b": 3,
+                "construction": false,
+                "id": "l2",
+                "type": "line"
+              },
+              {
+                "a": 3,
+                "b": 4,
+                "construction": false,
+                "id": "l3",
+                "type": "line"
+              },
+              {
+                "a": 4,
+                "b": 1,
+                "construction": false,
+                "id": "l4",
+                "type": "line"
+              }
+            ],
+            "points": [
+              {
+                "fixed": true,
+                "id": "origin",
+                "pos": [
+                  0.0,
+                  0.0
+                ]
+              },
+              {
+                "exprs": {
+                  "x": "-(arm_w)/2",
+                  "y": "-(arm_t/cos(slope))/2"
+                },
+                "fixed": true,
+                "id": "p1",
+                "pos": [
+                  -2.5,
+                  -1.481974624630786
+                ]
+              },
+              {
+                "fixed": false,
+                "id": "p2",
+                "pos": [
+                  2.5,
+                  -1.481974624630786
+                ]
+              },
+              {
+                "exprs": {
+                  "x": "(arm_w)/2",
+                  "y": "(arm_t/cos(slope))/2"
+                },
+                "fixed": true,
+                "id": "p3",
+                "pos": [
+                  2.5,
+                  1.481974624630786
+                ]
+              },
+              {
+                "fixed": false,
+                "id": "p4",
+                "pos": [
+                  -2.5,
+                  1.481974624630786
+                ]
+              }
+            ]
+          },
+          "suppressed": false,
+          "type": "sketch"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "id": 7,
+          "name": "Braco_conico_8_para_5",
+          "operation": "join",
+          "sections": [
+            {
+              "profiles": {
+                "type": "all"
+              },
+              "sketch": 3
+            },
+            {
+              "profiles": {
+                "type": "all"
+              },
+              "sketch": 4
+            }
+          ],
+          "suppressed": false,
+          "targets": [
+            "Chassi"
+          ],
+          "type": "loft"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "id": 8,
+          "name": "Braco_diagonal_unico",
+          "operation": "join",
+          "sections": [
+            {
+              "profiles": {
+                "type": "all"
+              },
+              "sketch": 5
+            },
+            {
+              "profiles": {
+                "type": "all"
+              },
+              "sketch": 6
+            }
+          ],
+          "suppressed": false,
+          "targets": [
+            "Chassi"
+          ],
+          "type": "loft"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "body": "Chassi",
+          "edge_names": [
+            "F7:side:l2#[F2:side:l1,F2:top,F7:end,F7:side:l1]|F8:side:l2",
+            "F7:side:l4#[F2:side:l1,F2:top,F7:end,F7:side:l1]|F8:side:l4"
+          ],
+          "edge_refs": [
+            {
+              "dir": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "max": [
+                35.35533905932738,
+                35.35533905932738,
+                21.981974624630787
+              ],
+              "min": [
+                12.050252531694166,
+                12.050252531694166,
+                2.0180253753692137
+              ]
+            },
+            {
+              "dir": [
+                0.0,
+                0.0,
+                -1.0
+              ],
+              "max": [
+                35.35533905932738,
+                35.35533905932738,
+                21.981974624630787
+              ],
+              "min": [
+                12.050252531694166,
+                12.050252531694166,
+                2.0180253753692137
+              ]
+            }
+          ],
+          "edges": [
+            [
+              19.445436482630054,
+              22.980970388562792,
+              16.18204087096793
+            ],
+            [
+              22.980970388562792,
+              19.445436482630054,
+              16.18204087096793
+            ]
+          ],
+          "id": 9,
+          "name": "Concordancias_laterais_R1p5",
+          "param_names": [
+            "d2"
+          ],
+          "radius": "1.5",
+          "suppressed": false,
+          "turn": "auto",
+          "type": "fillet"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            "a",
+            "a",
+            0.0
+          ],
+          "height": "motor_base+motor_mount_h",
+          "id": 10,
+          "name": "Alojamento_e_pe",
+          "operation": "join",
+          "param_names": [
+            "d3",
+            "d4"
+          ],
+          "participants": [
+            "Chassi"
+          ],
+          "radius": "(motor_outer) / 2",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            "a",
+            "a",
+            0.0
+          ],
+          "height": "motor_base",
+          "id": 11,
+          "name": "Passagem_inferior_aberta",
+          "operation": "cut",
+          "param_names": [
+            "d5",
+            "d6"
+          ],
+          "participants": [
+            "Chassi"
+          ],
+          "radius": "(foot_wire_bore) / 2",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            "a",
+            "a",
+            "motor_base"
+          ],
+          "height": "motor_mount_h",
+          "id": 12,
+          "name": "Alojamento_7p1_com_batente",
+          "operation": "cut",
+          "param_names": [
+            "d7",
+            "d8"
+          ],
+          "participants": [
+            "Chassi"
+          ],
+          "radius": "(motor_bore) / 2",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "id": 13,
+          "name": "Janela_fios",
+          "plane": {
+            "origin": [
+              "a",
+              "a",
+              "wire_z"
+            ],
+            "type": "placed",
+            "x_dir": [
+              -0.7071067811865476,
+              0.7071067811865476,
+              0.0
+            ],
+            "y_dir": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "sketch": {
+            "constraints": [
+              {
+                "id": "k1",
+                "l": 0,
+                "type": "horizontal"
+              },
+              {
+                "id": "k2",
+                "l": 2,
+                "type": "horizontal"
+              },
+              {
+                "id": "k3",
+                "l": 1,
+                "type": "vertical"
+              },
+              {
+                "id": "k4",
+                "l": 3,
+                "type": "vertical"
+              }
+            ],
+            "counters": {
+              "k": 4,
+              "l": 4,
+              "p": 4
+            },
+            "curves": [
+              {
+                "a": 1,
+                "b": 2,
+                "construction": false,
+                "id": "l1",
+                "type": "line"
+              },
+              {
+                "a": 2,
+                "b": 3,
+                "construction": false,
+                "id": "l2",
+                "type": "line"
+              },
+              {
+                "a": 3,
+                "b": 4,
+                "construction": false,
+                "id": "l3",
+                "type": "line"
+              },
+              {
+                "a": 4,
+                "b": 1,
+                "construction": false,
+                "id": "l4",
+                "type": "line"
+              }
+            ],
+            "points": [
+              {
+                "fixed": true,
+                "id": "origin",
+                "pos": [
+                  0.0,
+                  0.0
+                ]
+              },
+              {
+                "exprs": {
+                  "x": "-wire_exit/2",
+                  "y": "wire_z-wire_z"
+                },
+                "fixed": true,
+                "id": "p1",
+                "pos": [
+                  -1.5,
+                  0.0
+                ]
+              },
+              {
+                "fixed": false,
+                "id": "p2",
+                "pos": [
+                  1.5,
+                  0.0
+                ]
+              },
+              {
+                "exprs": {
+                  "x": "wire_exit/2",
+                  "y": "wire_h"
+                },
+                "fixed": true,
+                "id": "p3",
+                "pos": [
+                  1.5,
+                  3.5
+                ]
+              },
+              {
+                "fixed": false,
+                "id": "p4",
+                "pos": [
+                  -1.5,
+                  3.5
+                ]
+              }
+            ]
+          },
+          "suppressed": false,
+          "type": "sketch"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "extent": {
+            "convention": "total_distance",
+            "direction": "positive",
+            "distance": "motor_outer/2+1 mm"
+          },
+          "id": 14,
+          "name": "Saida_fios_3mm_aberta",
+          "operation": "cut",
+          "param_names": [
+            "d9"
+          ],
+          "profiles": {
+            "type": "all"
+          },
+          "sketch": 13,
+          "suppressed": false,
+          "targets": [
+            "Chassi"
+          ],
+          "type": "extrude"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "body": "Chassi",
+          "edge_names": [
+            "F10:side|F14:side:l2",
+            "F10:side|F14:side:l4"
+          ],
+          "edge_refs": [
+            {
+              "dir": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "max": [
+                38.33754654548589,
+                38.3375682415998,
+                21.981974624630787
+              ],
+              "min": [
+                12.050252531694166,
+                12.050252531694166,
+                0.0
+              ]
+            },
+            {
+              "dir": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "max": [
+                38.33754654548589,
+                38.3375682415998,
+                21.981974624630787
+              ],
+              "min": [
+                12.050252531694166,
+                12.050252531694166,
+                0.0
+              ]
+            }
+          ],
+          "edges": [
+            [
+              35.713799130576675,
+              37.83511947413631,
+              2.75
+            ],
+            [
+              37.83511947413631,
+              35.713799130576675,
+              2.75
+            ]
+          ],
+          "id": 15,
+          "name": "Bordas_fios_R0p3",
+          "param_names": [
+            "d10"
+          ],
+          "radius": "0.3",
+          "suppressed": false,
+          "turn": "auto",
+          "type": "fillet"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            "a",
+            "a",
+            "ring_z"
+          ],
+          "body_names": [
+            "AnelQ1"
+          ],
+          "height": "ring_h",
+          "id": 16,
+          "name": "Anel_exterior",
+          "operation": "new_body",
+          "param_names": [
+            "d11",
+            "d12"
+          ],
+          "radius": "(ring_od) / 2",
+          "requested_body_names": [
+            "AnelQ1"
+          ],
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            "a",
+            "a",
+            "ring_z"
+          ],
+          "height": "ring_h",
+          "id": 17,
+          "name": "Anel_ID61",
+          "operation": "cut",
+          "param_names": [
+            "d13",
+            "d14"
+          ],
+          "participants": [
+            "AnelQ1"
+          ],
+          "radius": "(ring_id) / 2",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            "((tie_u-(root_u-1 mm)-(1*(tie_v-2 mm)))/sqrt(2))/(sqrt(((tie_u-(root_u-1 mm)-(1*(tie_v-2 mm)))/sqrt(2))^2+((tie_u-(root_u-1 mm)+(1*(tie_v-2 mm)))/sqrt(2))^2+(tie_z-root_z)^2))",
+            "((tie_u-(root_u-1 mm)+(1*(tie_v-2 mm)))/sqrt(2))/(sqrt(((tie_u-(root_u-1 mm)-(1*(tie_v-2 mm)))/sqrt(2))^2+((tie_u-(root_u-1 mm)+(1*(tie_v-2 mm)))/sqrt(2))^2+(tie_z-root_z)^2))",
+            "(tie_z-root_z)/(sqrt(((tie_u-(root_u-1 mm)-(1*(tie_v-2 mm)))/sqrt(2))^2+((tie_u-(root_u-1 mm)+(1*(tie_v-2 mm)))/sqrt(2))^2+(tie_z-root_z)^2))"
+          ],
+          "base": [
+            "(root_u-1 mm-(1*2 mm))/sqrt(2)",
+            "(root_u-1 mm+(1*2 mm))/sqrt(2)",
+            "root_z"
+          ],
+          "height": "sqrt(((tie_u-(root_u-1 mm)-(1*(tie_v-2 mm)))/sqrt(2))^2+((tie_u-(root_u-1 mm)+(1*(tie_v-2 mm)))/sqrt(2))^2+(tie_z-root_z)^2)",
+          "id": 18,
+          "name": "Ligacao_curta_anel_1",
+          "operation": "join",
+          "param_names": [
+            "d15",
+            "d16"
+          ],
+          "participants": [
+            "Chassi",
+            "AnelQ1"
+          ],
+          "radius": "(tie_d) / 2",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            "((tie_u-(root_u-1 mm)-(-1*(tie_v-2 mm)))/sqrt(2))/(sqrt(((tie_u-(root_u-1 mm)-(-1*(tie_v-2 mm)))/sqrt(2))^2+((tie_u-(root_u-1 mm)+(-1*(tie_v-2 mm)))/sqrt(2))^2+(tie_z-root_z)^2))",
+            "((tie_u-(root_u-1 mm)+(-1*(tie_v-2 mm)))/sqrt(2))/(sqrt(((tie_u-(root_u-1 mm)-(-1*(tie_v-2 mm)))/sqrt(2))^2+((tie_u-(root_u-1 mm)+(-1*(tie_v-2 mm)))/sqrt(2))^2+(tie_z-root_z)^2))",
+            "(tie_z-root_z)/(sqrt(((tie_u-(root_u-1 mm)-(-1*(tie_v-2 mm)))/sqrt(2))^2+((tie_u-(root_u-1 mm)+(-1*(tie_v-2 mm)))/sqrt(2))^2+(tie_z-root_z)^2))"
+          ],
+          "base": [
+            "(root_u-1 mm-(-1*2 mm))/sqrt(2)",
+            "(root_u-1 mm+(-1*2 mm))/sqrt(2)",
+            "root_z"
+          ],
+          "height": "sqrt(((tie_u-(root_u-1 mm)-(-1*(tie_v-2 mm)))/sqrt(2))^2+((tie_u-(root_u-1 mm)+(-1*(tie_v-2 mm)))/sqrt(2))^2+(tie_z-root_z)^2)",
+          "id": 19,
+          "name": "Ligacao_curta_anel_2",
+          "operation": "join",
+          "param_names": [
+            "d17",
+            "d18"
+          ],
+          "participants": [
+            "Chassi"
+          ],
+          "radius": "(tie_d) / 2",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "bodies": [
+            "Chassi"
+          ],
+          "body_names": [
+            "Q1 (2)",
+            "Q1 (3)",
+            "Q1 (4)"
+          ],
+          "features": [],
+          "id": 20,
+          "name": "TrueX_4_quadrantes",
+          "param_names": [
+            "d19",
+            "d20"
+          ],
+          "pattern": {
+            "angle": "360 deg",
+            "axis": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "count": "4",
+            "origin": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "type": "circular"
+          },
+          "suppressed": false,
+          "type": "pattern"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "body_names": [
+            "Chassi"
+          ],
+          "centred": true,
+          "corner": [
+            0.0,
+            0.0,
+            "root_z"
+          ],
+          "height": "fc_t",
+          "id": 21,
+          "length": "fc_size",
+          "name": "Plataforma_central_unica",
+          "operation": "join",
+          "param_names": [
+            "d21",
+            "d22",
+            "d23"
+          ],
+          "requested_body_names": [
+            "Chassi"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "fc_size"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "centred": true,
+          "corner": [
+            0.0,
+            0.0,
+            "root_z"
+          ],
+          "height": "fc_t+0.2 mm",
+          "id": 22,
+          "length": "fc_opening",
+          "name": "Abertura_FC_20x20",
+          "operation": "cut",
+          "param_names": [
+            "d24",
+            "d25",
+            "d26"
+          ],
+          "participants": [
+            "Chassi"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "fc_opening"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            "1*fc_pitch/2",
+            "1*fc_pitch/2",
+            "root_z-fc_t/2-fc_boss_h"
+          ],
+          "height": "fc_boss_h",
+          "id": 23,
+          "name": "Apoio_FC_inferior_1",
+          "operation": "join",
+          "param_names": [
+            "d27",
+            "d28"
+          ],
+          "participants": [
+            "Chassi"
+          ],
+          "radius": "(fc_boss_d) / 2",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            "1*fc_pitch/2",
+            "1*fc_pitch/2",
+            "root_z-fc_t/2-fc_boss_h"
+          ],
+          "height": "fc_boss_h+fc_t+0.2 mm",
+          "id": 24,
+          "name": "Furo_FC_1",
+          "operation": "cut",
+          "param_names": [
+            "d29",
+            "d30"
+          ],
+          "participants": [
+            "Chassi"
+          ],
+          "radius": "(fc_hole) / 2",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            "-1*fc_pitch/2",
+            "1*fc_pitch/2",
+            "root_z-fc_t/2-fc_boss_h"
+          ],
+          "height": "fc_boss_h",
+          "id": 25,
+          "name": "Apoio_FC_inferior_2",
+          "operation": "join",
+          "param_names": [
+            "d31",
+            "d32"
+          ],
+          "participants": [
+            "Chassi"
+          ],
+          "radius": "(fc_boss_d) / 2",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            "-1*fc_pitch/2",
+            "1*fc_pitch/2",
+            "root_z-fc_t/2-fc_boss_h"
+          ],
+          "height": "fc_boss_h+fc_t+0.2 mm",
+          "id": 26,
+          "name": "Furo_FC_2",
+          "operation": "cut",
+          "param_names": [
+            "d33",
+            "d34"
+          ],
+          "participants": [
+            "Chassi"
+          ],
+          "radius": "(fc_hole) / 2",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            "-1*fc_pitch/2",
+            "-1*fc_pitch/2",
+            "root_z-fc_t/2-fc_boss_h"
+          ],
+          "height": "fc_boss_h",
+          "id": 27,
+          "name": "Apoio_FC_inferior_3",
+          "operation": "join",
+          "param_names": [
+            "d35",
+            "d36"
+          ],
+          "participants": [
+            "Chassi"
+          ],
+          "radius": "(fc_boss_d) / 2",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            "-1*fc_pitch/2",
+            "-1*fc_pitch/2",
+            "root_z-fc_t/2-fc_boss_h"
+          ],
+          "height": "fc_boss_h+fc_t+0.2 mm",
+          "id": 28,
+          "name": "Furo_FC_3",
+          "operation": "cut",
+          "param_names": [
+            "d37",
+            "d38"
+          ],
+          "participants": [
+            "Chassi"
+          ],
+          "radius": "(fc_hole) / 2",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            "1*fc_pitch/2",
+            "-1*fc_pitch/2",
+            "root_z-fc_t/2-fc_boss_h"
+          ],
+          "height": "fc_boss_h",
+          "id": 29,
+          "name": "Apoio_FC_inferior_4",
+          "operation": "join",
+          "param_names": [
+            "d39",
+            "d40"
+          ],
+          "participants": [
+            "Chassi"
+          ],
+          "radius": "(fc_boss_d) / 2",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            "1*fc_pitch/2",
+            "-1*fc_pitch/2",
+            "root_z-fc_t/2-fc_boss_h"
+          ],
+          "height": "fc_boss_h+fc_t+0.2 mm",
+          "id": 30,
+          "name": "Furo_FC_4",
+          "operation": "cut",
+          "param_names": [
+            "d41",
+            "d42"
+          ],
+          "participants": [
+            "Chassi"
+          ],
+          "radius": "(fc_hole) / 2",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "material.assign",
+      "params": {
+        "bodies": [
+          "Chassi"
+        ],
+        "material": "ABS_MD57"
+      }
+    }
+  ]
+}

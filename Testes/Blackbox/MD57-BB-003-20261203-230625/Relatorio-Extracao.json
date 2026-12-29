@@ -1,0 +1,63 @@
+{
+  "captured_at_utc": "2026-12-04T02:58:02+00:00",
+  "usb": {
+    "port": "/dev/ttyACM0",
+    "vid": "0483",
+    "pid": "5740",
+    "serial": "0x8000000"
+  },
+  "summary": {
+    "flags": 3,
+    "ready": true,
+    "supported": true,
+    "sectors": 128,
+    "total_bytes": 8388608,
+    "used_bytes": 8388608
+  },
+  "msp_summary_frames": [
+    {
+      "command": 1,
+      "tx_hex": "244d3c000101",
+      "rx_hex": "244d3e030100012d2e"
+    },
+    {
+      "command": 2,
+      "tx_hex": "244d3c000202",
+      "rx_hex": "244d3e04024254464c1a"
+    },
+    {
+      "command": 3,
+      "tx_hex": "244d3c000303",
+      "rx_hex": "244d3e030304040303"
+    },
+    {
+      "command": 4,
+      "tx_hex": "244d3c000404",
+      "rx_hex": "244d3e490453343131000002170953544d333246343131074a484546343131044a48454600000000000000000000000000000000000000000000000000000000000000000202401f00000000010066"
+    },
+    {
+      "command": 70,
+      "tx_hex": "244d3c004646",
+      "rx_hex": "244d3e0d4603800000000000800000008000c8"
+    }
+  ],
+  "read_1": {
+    "path": "~/Minidrone57/Testes/Blackbox/MD57-BB-003-20261203-230625/MD57-Flash-Externa-20261203-230625-Leitura01.BBL",
+    "bytes": 8388608,
+    "sha256": "8b651d5294af60c98d61b3f1228324ad737dc21d229f38f5c6c8e1acbd16e4fe",
+    "retry_count": 0
+  },
+  "read_2": {
+    "path": "~/Minidrone57/Testes/Blackbox/MD57-BB-003-20261203-230625/MD57-Flash-Externa-20261203-230625-Leitura02.BBL",
+    "bytes": 8388608,
+    "sha256": "8b651d5294af60c98d61b3f1228324ad737dc21d229f38f5c6c8e1acbd16e4fe",
+    "retry_count": 0
+  },
+  "integrity_equal": true,
+  "protocol": "MSPv1 command 71, block 128, no compression, address verified",
+  "write_commands_sent": false,
+  "erase_72_sent": false,
+  "save_sent": false,
+  "primary_file": "~/Minidrone57-Windows/Backup Flash Externa/MD57-BB-003-20261203-230625/MD57-Flash-Externa-20261203-230625.BBL",
+  "primary_sha256": "8b651d5294af60c98d61b3f1228324ad737dc21d229f38f5c6c8e1acbd16e4fe"
+}

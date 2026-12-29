@@ -1,0 +1,3 @@
+# Seleção manual PWM-08000. Não aplicar automaticamente; protocolo inalterado.
+set motor_pwm_rate = 8000
+save

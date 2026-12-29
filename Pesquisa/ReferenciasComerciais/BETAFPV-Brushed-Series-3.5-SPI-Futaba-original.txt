@@ -1,0 +1,28 @@
+# 此CLI可适配Betaflight_MATEKF411RX_3.5.1
+name BETAFPV
+serial 1 2048 115200 57600 0 115200
+aux 0 0 0 1300 2100 0 0
+aux 1 1 0 1300 2100 0 0
+set fpv_mix_degrees = 25
+set rx_spi_protocol = SFHSS
+set vbat_max_cell_voltage = 44
+set vbat_min_cell_voltage = 30
+set vbat_warning_cell_voltage = 31
+set current_meter = NONE
+set small_angle = 180
+set pid_process_denom = 2
+set osd_warn_core_temp = OFF
+set osd_vbat_pos = 2433
+set osd_rssi_pos = 2369
+set osd_tim_2_pos = 2455
+set osd_flymode_pos = 2423
+set osd_throttle_pos = 2401
+set osd_crosshairs_pos = 2285
+set osd_craft_name_pos = 2443
+set osd_warnings_pos = 2378
+set vtx_channel = 4
+set vtx_freq = 5800
+set vcd_video_system = NTSC
+set sfhss_spi_tx_id = 35,196
+set sfhss_spi_offset = 96
+save

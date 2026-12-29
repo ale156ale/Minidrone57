@@ -1,0 +1,215 @@
+[
+  {
+    "command": "solid.pattern.circular",
+    "params": {
+      "bodies": [
+        "Q1"
+      ],
+      "axis": "Z",
+      "count": 4,
+      "name": "TrueX_4_quadrantes"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "fc_size",
+      "width": "fc_size",
+      "height": "fc_t",
+      "center": [
+        0,
+        0,
+        "root_z"
+      ],
+      "operation": "join",
+      "name": "Plataforma_central_unica",
+      "body_name": "Chassi"
+    }
+  },
+  {
+    "command": "body.rename",
+    "params": {
+      "body": "Q1",
+      "name": "Chassi"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "fc_opening",
+      "width": "fc_opening",
+      "height": "fc_t+0.2 mm",
+      "center": [
+        0,
+        0,
+        "root_z"
+      ],
+      "operation": "cut",
+      "targets": [
+        "Chassi"
+      ],
+      "name": "Abertura_FC_20x20"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "diameter": "fc_boss_d",
+      "height": "fc_boss_h",
+      "base": [
+        "1*fc_pitch/2",
+        "1*fc_pitch/2",
+        "root_z-fc_t/2-fc_boss_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "Chassi"
+      ],
+      "name": "Apoio_FC_inferior_1"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "diameter": "fc_hole",
+      "height": "fc_boss_h+fc_t+0.2 mm",
+      "base": [
+        "1*fc_pitch/2",
+        "1*fc_pitch/2",
+        "root_z-fc_t/2-fc_boss_h"
+      ],
+      "operation": "cut",
+      "targets": [
+        "Chassi"
+      ],
+      "name": "Furo_FC_1"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "diameter": "fc_boss_d",
+      "height": "fc_boss_h",
+      "base": [
+        "-1*fc_pitch/2",
+        "1*fc_pitch/2",
+        "root_z-fc_t/2-fc_boss_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "Chassi"
+      ],
+      "name": "Apoio_FC_inferior_2"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "diameter": "fc_hole",
+      "height": "fc_boss_h+fc_t+0.2 mm",
+      "base": [
+        "-1*fc_pitch/2",
+        "1*fc_pitch/2",
+        "root_z-fc_t/2-fc_boss_h"
+      ],
+      "operation": "cut",
+      "targets": [
+        "Chassi"
+      ],
+      "name": "Furo_FC_2"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "diameter": "fc_boss_d",
+      "height": "fc_boss_h",
+      "base": [
+        "-1*fc_pitch/2",
+        "-1*fc_pitch/2",
+        "root_z-fc_t/2-fc_boss_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "Chassi"
+      ],
+      "name": "Apoio_FC_inferior_3"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "diameter": "fc_hole",
+      "height": "fc_boss_h+fc_t+0.2 mm",
+      "base": [
+        "-1*fc_pitch/2",
+        "-1*fc_pitch/2",
+        "root_z-fc_t/2-fc_boss_h"
+      ],
+      "operation": "cut",
+      "targets": [
+        "Chassi"
+      ],
+      "name": "Furo_FC_3"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "diameter": "fc_boss_d",
+      "height": "fc_boss_h",
+      "base": [
+        "1*fc_pitch/2",
+        "-1*fc_pitch/2",
+        "root_z-fc_t/2-fc_boss_h"
+      ],
+      "operation": "join",
+      "targets": [
+        "Chassi"
+      ],
+      "name": "Apoio_FC_inferior_4"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "diameter": "fc_hole",
+      "height": "fc_boss_h+fc_t+0.2 mm",
+      "base": [
+        "1*fc_pitch/2",
+        "-1*fc_pitch/2",
+        "root_z-fc_t/2-fc_boss_h"
+      ],
+      "operation": "cut",
+      "targets": [
+        "Chassi"
+      ],
+      "name": "Furo_FC_4"
+    }
+  },
+  {
+    "command": "material.create",
+    "params": {
+      "name": "ABS_MD57",
+      "density_g_cm3": 1.04,
+      "color": "#edab38"
+    }
+  },
+  {
+    "command": "material.assign",
+    "params": {
+      "bodies": [
+        "Chassi"
+      ],
+      "material": "ABS_MD57"
+    }
+  },
+  {
+    "command": "measure",
+    "params": {}
+  },
+  {
+    "command": "edit.checkpoint",
+    "params": {}
+  }
+]

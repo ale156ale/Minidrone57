@@ -1,0 +1,184 @@
+{
+  "captured_at_utc": "2026-12-02T02:34:25+00:00",
+  "host": {
+    "name": "<host>",
+    "system": "Linux",
+    "release": "6.12.118+deb13-amd64",
+    "machine": "x86_64"
+  },
+  "serial_devices": [
+    {
+      "port": "/dev/ttyACM0",
+      "usb_identity": {
+        "port": "/dev/ttyACM0",
+        "associated": true,
+        "vid": "0483",
+        "pid": "5740",
+        "manufacturer": "Betaflight",
+        "product": "Betaflight STM32F411",
+        "serial": "0x8000000",
+        "sysfs_path": "/sys/devices/pci0000:00/0000:00:06.0/usb2/2-2"
+      },
+      "udev": {
+        "command": [
+          "udevadm",
+          "info",
+          "--query=property",
+          "--name",
+          "/dev/ttyACM0"
+        ],
+        "returncode": 0,
+        "stdout": "DEVPATH=/devices/pci0000:00/0000:00:06.0/usb2/2-2/2-2:1.0/tty/ttyACM0\nDEVNAME=/dev/ttyACM0\nMAJOR=166\nMINOR=0\nSUBSYSTEM=tty\nUSEC_INITIALIZED=4380767532\nID_BUS=usb\nID_MODEL=Betaflight_STM32F411\nID_MODEL_ENC=Betaflight\\x20STM32F411\nID_MODEL_ID=5740\nID_SERIAL=Betaflight_Betaflight_STM32F411_0x8000000\nID_SERIAL_SHORT=0x8000000\nID_VENDOR=Betaflight\nID_VENDOR_ENC=Betaflight\nID_VENDOR_ID=0483\nID_REVISION=0200\nID_TYPE=generic\nID_USB_MODEL=Betaflight_STM32F411\nID_USB_MODEL_ENC=Betaflight\\x20STM32F411\nID_USB_MODEL_ID=5740\nID_USB_SERIAL=Betaflight_Betaflight_STM32F411_0x8000000\nID_USB_SERIAL_SHORT=0x8000000\nID_USB_VENDOR=Betaflight\nID_USB_VENDOR_ENC=Betaflight\nID_USB_VENDOR_ID=0483\nID_USB_REVISION=0200\nID_USB_TYPE=generic\nID_USB_INTERFACES=:020201:0a0000:\nID_USB_INTERFACE_NUM=00\nID_USB_DRIVER=cdc_acm\nID_USB_CLASS_FROM_DATABASE=Communications\nID_USB_SUBCLASS_FROM_DATABASE=Abstract (modem)\nID_VENDOR_FROM_DATABASE=STMicroelectronics\nID_MODEL_FROM_DATABASE=Virtual COM Port\nID_PATH_WITH_USB_REVISION=pci-0000:00:06.0-usbv1-0:2:1.0\nID_PATH=pci-0000:00:06.0-usb-0:2:1.0\nID_PATH_TAG=pci-0000_00_06_0-usb-0_2_1_0\nID_MM_CANDIDATE=1\nDEVLINKS=/dev/serial/by-path/pci-0000:00:06.0-usb-0:2:1.0 /dev/serial/by-id/usb-Betaflight_Betaflight_STM32F411_0x8000000-if00 /dev/serial/by-path/pci-0000:00:06.0-usbv1-0:2:1.0\nTAGS=:systemd:\nCURRENT_TAGS=:systemd:\n",
+        "stderr": "",
+        "status": "success",
+        "properties": {
+          "DEVPATH": "/devices/pci0000:00/0000:00:06.0/usb2/2-2/2-2:1.0/tty/ttyACM0",
+          "DEVNAME": "/dev/ttyACM0",
+          "MAJOR": "166",
+          "MINOR": "0",
+          "SUBSYSTEM": "tty",
+          "USEC_INITIALIZED": "4380767532",
+          "ID_BUS": "usb",
+          "ID_MODEL": "Betaflight_STM32F411",
+          "ID_MODEL_ENC": "Betaflight\\x20STM32F411",
+          "ID_MODEL_ID": "5740",
+          "ID_SERIAL": "Betaflight_Betaflight_STM32F411_0x8000000",
+          "ID_SERIAL_SHORT": "0x8000000",
+          "ID_VENDOR": "Betaflight",
+          "ID_VENDOR_ENC": "Betaflight",
+          "ID_VENDOR_ID": "0483",
+          "ID_REVISION": "0200",
+          "ID_TYPE": "generic",
+          "ID_USB_MODEL": "Betaflight_STM32F411",
+          "ID_USB_MODEL_ENC": "Betaflight\\x20STM32F411",
+          "ID_USB_MODEL_ID": "5740",
+          "ID_USB_SERIAL": "Betaflight_Betaflight_STM32F411_0x8000000",
+          "ID_USB_SERIAL_SHORT": "0x8000000",
+          "ID_USB_VENDOR": "Betaflight",
+          "ID_USB_VENDOR_ENC": "Betaflight",
+          "ID_USB_VENDOR_ID": "0483",
+          "ID_USB_REVISION": "0200",
+          "ID_USB_TYPE": "generic",
+          "ID_USB_INTERFACES": ":020201:0a0000:",
+          "ID_USB_INTERFACE_NUM": "00",
+          "ID_USB_DRIVER": "cdc_acm",
+          "ID_USB_CLASS_FROM_DATABASE": "Communications",
+          "ID_USB_SUBCLASS_FROM_DATABASE": "Abstract (modem)",
+          "ID_VENDOR_FROM_DATABASE": "STMicroelectronics",
+          "ID_MODEL_FROM_DATABASE": "Virtual COM Port",
+          "ID_PATH_WITH_USB_REVISION": "pci-0000:00:06.0-usbv1-0:2:1.0",
+          "ID_PATH": "pci-0000:00:06.0-usb-0:2:1.0",
+          "ID_PATH_TAG": "pci-0000_00_06_0-usb-0_2_1_0",
+          "ID_MM_CANDIDATE": "1",
+          "DEVLINKS": "/dev/serial/by-path/pci-0000:00:06.0-usb-0:2:1.0 /dev/serial/by-id/usb-Betaflight_Betaflight_STM32F411_0x8000000-if00 /dev/serial/by-path/pci-0000:00:06.0-usbv1-0:2:1.0",
+          "TAGS": ":systemd:",
+          "CURRENT_TAGS": ":systemd:"
+        }
+      }
+    }
+  ],
+  "commands": [
+    {
+      "command": [
+        "lsusb"
+      ],
+      "returncode": 0,
+      "stdout": "Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub\nBus 002 Device 001: ID 1d6b:0001 Linux Foundation 1.1 root hub\nBus 002 Device 002: ID 80ee:0021 VirtualBox USB Tablet\nBus 002 Device 008: ID 0483:5740 STMicroelectronics Virtual COM Port\n",
+      "stderr": "",
+      "status": "success"
+    },
+    {
+      "command": [
+        "lsusb",
+        "-t"
+      ],
+      "returncode": 0,
+      "stdout": "/:  Bus 001.Port 001: Dev 001, Class=root_hub, Driver=ehci-pci/12p, 480M\n/:  Bus 002.Port 001: Dev 001, Class=root_hub, Driver=ohci-pci/12p, 12M\n    |__ Port 001: Dev 002, If 0, Class=Human Interface Device, Driver=usbhid, 12M\n    |__ Port 002: Dev 008, If 0, Class=Communications, Driver=cdc_acm, 12M\n    |__ Port 002: Dev 008, If 1, Class=CDC Data, Driver=cdc_acm, 12M\n",
+      "stderr": "",
+      "status": "success"
+    }
+  ],
+  "serial_ports_opened": false,
+  "status": "failed",
+  "device_status": "query_failed_or_incomplete",
+  "cli_mode": "explicit_readonly",
+  "cli": {
+    "port": "/dev/serial/by-id/usb-Betaflight_Betaflight_STM32F411_0x8000000-if00",
+    "status": "failed",
+    "opened": false,
+    "commands": [],
+    "partial_capture_preserved": true,
+    "safety": {
+      "no_configuration_or_write_commands": true,
+      "no_save_defaults_flash_reboot_dfu_or_swd": true,
+      "physical_safety_confirmed": true,
+      "device_identity_confirmed": true
+    },
+    "usb_identity": {
+      "port": "/dev/serial/by-id/usb-Betaflight_Betaflight_STM32F411_0x8000000-if00",
+      "associated": false,
+      "error": "sysfs_tty_missing"
+    },
+    "udev": {
+      "command": [
+        "udevadm",
+        "info",
+        "--query=property",
+        "--name",
+        "/dev/serial/by-id/usb-Betaflight_Betaflight_STM32F411_0x8000000-if00"
+      ],
+      "returncode": 0,
+      "stdout": "DEVPATH=/devices/pci0000:00/0000:00:06.0/usb2/2-2/2-2:1.0/tty/ttyACM0\nDEVNAME=/dev/ttyACM0\nMAJOR=166\nMINOR=0\nSUBSYSTEM=tty\nUSEC_INITIALIZED=4380767532\nID_BUS=usb\nID_MODEL=Betaflight_STM32F411\nID_MODEL_ENC=Betaflight\\x20STM32F411\nID_MODEL_ID=5740\nID_SERIAL=Betaflight_Betaflight_STM32F411_0x8000000\nID_SERIAL_SHORT=0x8000000\nID_VENDOR=Betaflight\nID_VENDOR_ENC=Betaflight\nID_VENDOR_ID=0483\nID_REVISION=0200\nID_TYPE=generic\nID_USB_MODEL=Betaflight_STM32F411\nID_USB_MODEL_ENC=Betaflight\\x20STM32F411\nID_USB_MODEL_ID=5740\nID_USB_SERIAL=Betaflight_Betaflight_STM32F411_0x8000000\nID_USB_SERIAL_SHORT=0x8000000\nID_USB_VENDOR=Betaflight\nID_USB_VENDOR_ENC=Betaflight\nID_USB_VENDOR_ID=0483\nID_USB_REVISION=0200\nID_USB_TYPE=generic\nID_USB_INTERFACES=:020201:0a0000:\nID_USB_INTERFACE_NUM=00\nID_USB_DRIVER=cdc_acm\nID_USB_CLASS_FROM_DATABASE=Communications\nID_USB_SUBCLASS_FROM_DATABASE=Abstract (modem)\nID_VENDOR_FROM_DATABASE=STMicroelectronics\nID_MODEL_FROM_DATABASE=Virtual COM Port\nID_PATH_WITH_USB_REVISION=pci-0000:00:06.0-usbv1-0:2:1.0\nID_PATH=pci-0000:00:06.0-usb-0:2:1.0\nID_PATH_TAG=pci-0000_00_06_0-usb-0_2_1_0\nID_MM_CANDIDATE=1\nDEVLINKS=/dev/serial/by-id/usb-Betaflight_Betaflight_STM32F411_0x8000000-if00 /dev/serial/by-path/pci-0000:00:06.0-usbv1-0:2:1.0 /dev/serial/by-path/pci-0000:00:06.0-usb-0:2:1.0\nTAGS=:systemd:\nCURRENT_TAGS=:systemd:\n",
+      "stderr": "",
+      "status": "success",
+      "properties": {
+        "DEVPATH": "/devices/pci0000:00/0000:00:06.0/usb2/2-2/2-2:1.0/tty/ttyACM0",
+        "DEVNAME": "/dev/ttyACM0",
+        "MAJOR": "166",
+        "MINOR": "0",
+        "SUBSYSTEM": "tty",
+        "USEC_INITIALIZED": "4380767532",
+        "ID_BUS": "usb",
+        "ID_MODEL": "Betaflight_STM32F411",
+        "ID_MODEL_ENC": "Betaflight\\x20STM32F411",
+        "ID_MODEL_ID": "5740",
+        "ID_SERIAL": "Betaflight_Betaflight_STM32F411_0x8000000",
+        "ID_SERIAL_SHORT": "0x8000000",
+        "ID_VENDOR": "Betaflight",
+        "ID_VENDOR_ENC": "Betaflight",
+        "ID_VENDOR_ID": "0483",
+        "ID_REVISION": "0200",
+        "ID_TYPE": "generic",
+        "ID_USB_MODEL": "Betaflight_STM32F411",
+        "ID_USB_MODEL_ENC": "Betaflight\\x20STM32F411",
+        "ID_USB_MODEL_ID": "5740",
+        "ID_USB_SERIAL": "Betaflight_Betaflight_STM32F411_0x8000000",
+        "ID_USB_SERIAL_SHORT": "0x8000000",
+        "ID_USB_VENDOR": "Betaflight",
+        "ID_USB_VENDOR_ENC": "Betaflight",
+        "ID_USB_VENDOR_ID": "0483",
+        "ID_USB_REVISION": "0200",
+        "ID_USB_TYPE": "generic",
+        "ID_USB_INTERFACES": ":020201:0a0000:",
+        "ID_USB_INTERFACE_NUM": "00",
+        "ID_USB_DRIVER": "cdc_acm",
+        "ID_USB_CLASS_FROM_DATABASE": "Communications",
+        "ID_USB_SUBCLASS_FROM_DATABASE": "Abstract (modem)",
+        "ID_VENDOR_FROM_DATABASE": "STMicroelectronics",
+        "ID_MODEL_FROM_DATABASE": "Virtual COM Port",
+        "ID_PATH_WITH_USB_REVISION": "pci-0000:00:06.0-usbv1-0:2:1.0",
+        "ID_PATH": "pci-0000:00:06.0-usb-0:2:1.0",
+        "ID_PATH_TAG": "pci-0000_00_06_0-usb-0_2_1_0",
+        "ID_MM_CANDIDATE": "1",
+        "DEVLINKS": "/dev/serial/by-id/usb-Betaflight_Betaflight_STM32F411_0x8000000-if00 /dev/serial/by-path/pci-0000:00:06.0-usbv1-0:2:1.0 /dev/serial/by-path/pci-0000:00:06.0-usb-0:2:1.0",
+        "TAGS": ":systemd:",
+        "CURRENT_TAGS": ":systemd:"
+      }
+    },
+    "identity_validation": {
+      "status": "failed",
+      "reason": "tty_without_associated_usb_device"
+    },
+    "error": "device_identity_not_validated"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "T60_M72_voo_sem_suporte": {
+    "parameters": 66,
+    "mismatches": [],
+    "classification": "REPROVADO SEM SUPORTES: regioes flutuantes"
+  },
+  "T60_M72_voo_suporte45": {
+    "parameters": 66,
+    "mismatches": [],
+    "classification": "EXPERIMENTAL COM SUPORTES: inspecao humana pendente"
+  },
+  "A60_M72_invertido_sem_suporte": {
+    "parameters": 66,
+    "mismatches": [],
+    "classification": "REPROVADO SEM SUPORTES: regioes flutuantes"
+  },
+  "L60_M72_invertido_suporte45": {
+    "parameters": 66,
+    "mismatches": [],
+    "classification": "EXPERIMENTAL COM SUPORTES: inspecao humana pendente"
+  },
+  "T60_M72_invertido_suporte45": {
+    "parameters": 66,
+    "mismatches": [],
+    "classification": "EXPERIMENTAL COM SUPORTES: inspecao humana pendente"
+  },
+  "A60_M72_voo_suporte45": {
+    "parameters": 66,
+    "mismatches": [],
+    "classification": "EXPERIMENTAL COM SUPORTES: inspecao humana pendente"
+  },
+  "L60_M72_voo_suporte45": {
+    "parameters": 66,
+    "mismatches": [],
+    "classification": "EXPERIMENTAL COM SUPORTES: inspecao humana pendente"
+  },
+  "T60_M72_invertido_sem_suporte": {
+    "parameters": 66,
+    "mismatches": [],
+    "classification": "REPROVADO SEM SUPORTES: regioes flutuantes"
+  },
+  "L60_M72_invertido_sem_suporte": {
+    "parameters": 66,
+    "mismatches": [],
+    "classification": "REPROVADO SEM SUPORTES: regioes flutuantes"
+  },
+  "L60_M72_voo_sem_suporte": {
+    "parameters": 66,
+    "mismatches": [],
+    "classification": "REPROVADO SEM SUPORTES: regioes flutuantes"
+  },
+  "A60_M72_voo_sem_suporte": {
+    "parameters": 66,
+    "mismatches": [],
+    "classification": "REPROVADO SEM SUPORTES: regioes flutuantes"
+  },
+  "A60_M72_invertido_suporte45": {
+    "parameters": 66,
+    "mismatches": [],
+    "classification": "EXPERIMENTAL COM SUPORTES: inspecao humana pendente"
+  }
+}
